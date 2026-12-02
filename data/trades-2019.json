@@ -1,1 +1,1003 @@
-[]
+[
+  {
+    "leftDate": "7/24/2019",
+    "rightDate": "7/23/2019",
+    "phase": "Post Annual Draft",
+    "teams": [
+      {
+        "name": "Braves",
+        "items": [
+          "Ender Inciarte (ATN)",
+          "Kyle Crick (PIN)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Kyle Wright (ATN)",
+          "Braves #1 (DP)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Tim Beckham (BAA)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Twins #4 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "7/15/2019",
+    "rightDate": "7/10/2019",
+    "phase": "Post Annual Draft",
+    "teams": [
+      {
+        "name": "Giants",
+        "items": [
+          "Bartolo Colon (TEX)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Mark Melancon (SFN)",
+          "Giants #6 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Orioles #10 (DP)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Jacob Nix (SDN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "7/8/2019",
+    "rightDate": "7/7/2019",
+    "phase": "Post Annual Draft",
+    "teams": [
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Aaron Sanchez (TOA)",
+          "Wil Myers (SDN)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Dwight Smith Jr. (TOA)",
+          "Pedro Severino (WAN)",
+          "Yangervis Solarte (SDN)"
+        ]
+      },
+      {
+        "name": "Braves",
+        "items": [
+          "A.J. Minter (ATN)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Corbin Burnes (MLN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "6/23/2019",
+    "rightDate": "6/23/2019",
+    "phase": "Post Annual Draft",
+    "teams": [
+      {
+        "name": "Cardinals",
+        "items": [
+          "Collin McHugh (HOA)",
+          "Andrew McCutchen (SFN/NYA)",
+          "Curtis Granderson (MIL/TOA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Robert Gsellman (NYN)",
+          "Stephen Piscotty (OAA)",
+          "Mikie Mahtook (DEA)",
+          "Dawel Lugo (DEA)",
+          "Cardinals #3 (DP)",
+          "Cardinals #8 (DP)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Corey Kluber (CLA)",
+          "Corey Knebel (MIL)",
+          "Gerardo Parra (CON)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Luke Weaver (SLN)",
+          "Tommy Pham (TBA/SLN)",
+          "Justin Anderson (LAA)",
+          "Cardinals #2 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "6/3/2019",
+    "rightDate": "5/14/2019",
+    "phase": "Post Annual Draft",
+    "teams": [
+      {
+        "name": "Pirates",
+        "items": [
+          "Jorge Bonifacio (KCA)"
+        ]
+      },
+      {
+        "name": "Royals",
+        "items": [
+          "Scott Alexander (LAN)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Kyle Crick (PIN)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Trevor Hildenberger (MIN)",
+          "Matt Magill (MIN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "4/15/2019",
+    "rightDate": "4/11/2019",
+    "phase": "Post Annual Draft",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Jed Lowrie (OAA)"
+        ]
+      },
+      {
+        "name": "Cubs",
+        "items": [
+          "Asdrubal Cabrera (PHN/NYN)",
+          "Joe Ross (WAN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Dodgers #2 (DP)",
+          "Dodgers #8 (DP)",
+          "Dodgers #10 (DP)"
+        ]
+      },
+      {
+        "name": "Dodgers",
+        "items": [
+          "Joakim Soria (MIL/CHA)",
+          "Peter O'Brien (MIA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "3/15/2019",
+    "rightDate": "3/15/2019",
+    "phase": "Post Annual Draft",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Nick Williams (PHN)",
+          "Phillies #3 (DP)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Gerardo Parra (CON)"
+        ]
+      },
+      {
+        "name": "Mariners",
+        "items": [
+          "Red Sox #10 (DP)"
+        ]
+      },
+      {
+        "name": "Red Sox",
+        "items": [
+          "Meibrys Viloria (KCA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "3/10/2019",
+    "rightDate": "3/2/2019",
+    "phase": "Post Annual Draft",
+    "teams": [
+      {
+        "name": "Phillies",
+        "items": [
+          "Justus Sheffield (SEA)",
+          "Emelio Pagan (OAA)",
+          "Yankees #1 (DP)"
+        ]
+      },
+      {
+        "name": "Yankees",
+        "items": [
+          "Nelson Cruz (SEA)",
+          "Gary Sanchez (NYA)",
+          "Phillies #4 (DP)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Ronald Guzman (TEA)"
+        ]
+      },
+      {
+        "name": "Rockies",
+        "items": [
+          "Brad Peacock (HON)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "2/26/2019",
+    "rightDate": "2/4/2019",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Padres #5 (DP)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Mets #4 (2020) (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Joakim Soria (MIL/CHA)"
+        ]
+      },
+      {
+        "name": "Tigers",
+        "items": [
+          "Mets #3 (2020) (DP)",
+          "Mets #7 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "2/1/2019",
+    "rightDate": "1/29/2019",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Tyson Ross (SLN/SDN)",
+          "Blue Jays #10 (2020) (DP)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Mets #1 (2020) (DP)",
+          "Mets #6 (2020) (DP)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Max Scherzer (WAN)",
+          "Manny Machado (LAN/BAA)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Noah Syndergaard (NYN)",
+          "Paul Dejong (SLN)",
+          "Harrison Bader (SLN)",
+          "Carson Kelly (SLN)",
+          "Sandy Alcantara (MIA)",
+          "Cardinals #1 (DP)",
+          "Cardinals #1 (2020) (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/29/2019",
+    "rightDate": "1/26/2019",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Nationals",
+        "items": [
+          "Jake Arrieta (PHN)",
+          "Michael Taylor (WAN)",
+          "Tim Beckham (BAA)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Aaron Sanchez (TOA)",
+          "Wil Myers (SDN)",
+          "Nationals #1 (2020) (DP)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Scott Schebler (CIN)"
+        ]
+      },
+      {
+        "name": "Cubs",
+        "items": [
+          "Matt Kemp (LAN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/25/2019",
+    "rightDate": "1/15/2019",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Nationals",
+        "items": [
+          "Brian Dozier (MIN/LAN)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Ian Kinsler (BOA/LAA)",
+          "Justin Upton (LAA)",
+          "Kyle Crick (PIN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Evan Longoria (SFN)",
+          "Giants #7 (DP)",
+          "Giants # 10 (2020) (DP)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Wilmer Flores (NYN)",
+          "Mets #2 (2020) (DP)",
+          "Mets #5 (2020) (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/15/2019",
+    "rightDate": "1/13/2019",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Athletics",
+        "items": [
+          "Mets #1 (DP)"
+        ]
+      },
+      {
+        "name": "Cubs",
+        "items": [
+          "Jed Lowrie (OAA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Aaron Hicks (NYA)",
+          "Danny Valencia (BAA)"
+        ]
+      },
+      {
+        "name": "Tigers",
+        "items": [
+          "Jeimer Candelario (DEA)",
+          "Michael Wacha (SLN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/11/2019",
+    "rightDate": "",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Giants",
+        "items": [
+          "Billy Hamilton (CIN)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Ty Blach (SFN)",
+          "Giants #3 (DP)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  },
+  {
+    "leftDate": "12/26/2018",
+    "rightDate": "12/26/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Red Sox",
+        "items": [
+          "Eduardo Nunez (BOA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Red Sox #5 (DP)",
+          "Red Sox #10 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Michael Wacha (SLN)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Royals #3 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/19/2018",
+    "rightDate": "12/19/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Jeimer Candelario (DEA)"
+        ]
+      },
+      {
+        "name": "Braves",
+        "items": [
+          "Athletics #3 (DP)"
+        ]
+      },
+      {
+        "name": "Dodgers",
+        "items": [
+          "Nick Pivetta (PHN)",
+          "Braves #9 (DP)"
+        ]
+      },
+      {
+        "name": "Braves",
+        "items": [
+          "Dodgers #2 (DP)",
+          "Dodgers #4 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/18/2018",
+    "rightDate": "12/4/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Cubs",
+        "items": [
+          "Scott Schebler (CIN)",
+          "Angels #1 (DP)",
+          "Angels #2 (DP)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Starlin Castro (MIA)",
+          "David Peralta (ARN)",
+          "Cubs #1 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Carlos Santana (DEA)"
+        ]
+      },
+      {
+        "name": "Indians",
+        "items": [
+          "Yonder Alonzo (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/14/2018",
+    "rightDate": "11/11/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Gorkys Hernandez (DEA)"
+        ]
+      },
+      {
+        "name": "Royals",
+        "items": [
+          "Mets #9 (DP)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Khris Davis (OAA)",
+          "Blue Jays #5 (DP)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Teoscar Hernandez (TOA)",
+          "Derek Holland (SFN)",
+          "Miguel Rojas (MIA)",
+          "Lewis Brinson (MIA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/11/2018",
+    "rightDate": "11/9/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Tigers",
+        "items": [
+          "Miguel Cabrera (DEA)",
+          "Daniel Norris (DEA)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Tigers #3 (DP)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Roberto Osuna (HOA/TOA)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Aledmys Diaz (TOA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/9/2018",
+    "rightDate": "11/6/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Alex Cobb (BAA)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Jake Lamb (ARN)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Mike Montgomery (CHN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Collin McHugh (HOA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/5/2018",
+    "rightDate": "11/5/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Jordan Zimmerman (DEA)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Blue Jays #4 (DP)"
+        ]
+      },
+      {
+        "name": "Royals",
+        "items": [
+          "Ben Zobrist (CHN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Eduardo Nunez (BOA)",
+          "Mike Montgomery (CHN)",
+          "Royals #3 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/3/2018",
+    "rightDate": "11/3/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Rockies",
+        "items": [
+          "Ian Desmond (CON)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Rockies #3 (DP)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Tyson Ross (SLN/SDN)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Blue Jays #3 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/3/2018",
+    "rightDate": "11/1/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Blue Jays",
+        "items": [
+          "J.T. Riddle (MIA)",
+          "Ryan Tepera (TOA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Seth Lugo (NYN)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Adam Frazier (PIN)",
+          "Mariners #4 (DP)"
+        ]
+      },
+      {
+        "name": "Mariners",
+        "items": [
+          "Max Kepler (MIN)",
+          "Mets #6 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/30/2018",
+    "rightDate": "10/26/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Indians",
+        "items": [
+          "Chad Bettis (CON)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Ryan Tepera (TOA)"
+        ]
+      },
+      {
+        "name": "Rockies",
+        "items": [
+          "A.J. Pollack (ARN)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Steven Matz (NYN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/26/2018",
+    "rightDate": "10/26/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Nationals",
+        "items": [
+          "Justin Upton (LAA)",
+          "Adam Eaton (WAN)",
+          "Kyle Crick (PIN)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Marcel Ozuna (SLN)",
+          "Evan Longoria (SFN)",
+          "Nationals #2 (DP)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Giants #5 (DP)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Steven Souza (ARN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/26/2018",
+    "rightDate": "10/26/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Nationals",
+        "items": [
+          "Justin Bour (CHA)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Nationals #4 (MIL)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Yolmer Sanchez (CHA)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Corey Knebel (MIL)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/25/2018",
+    "rightDate": "10/25/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Athletics",
+        "items": [
+          "Blake Treinen (OAA)",
+          "Dodgers #1 (DP)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Josh Donaldson (CLA/TOA)",
+          "Sean Doolittle (WAN)"
+        ]
+      },
+      {
+        "name": "Athletics",
+        "items": [
+          "Yusmeiro Petit (OAA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Athletics #3 (DP)",
+          "Athletics #9 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/24/2018",
+    "rightDate": "10/22/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Pirates",
+        "items": [
+          "Wilson Ramos (PHN/TBA)",
+          "Orioles #3 (DP)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Tyler Glasnow (TBA/PIN)",
+          "Tim Beckham (BAA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Kevin Plawecki (NYN)",
+          "Pirates #10 (DP)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Mets #6 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/18/2018",
+    "rightDate": "10/10/2018",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Padres",
+        "items": [
+          "Yoan Moncado (CHA)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Jose Peraza (CIN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Devin Mesoraco (NYN/CIN)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Mets #8 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/10/2018",
+    "rightDate": "",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Junior Guerra (MIL)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Mets #10 (DP)",
+          "Matt Strahm (SDN)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  }
+]

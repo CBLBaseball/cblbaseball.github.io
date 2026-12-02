@@ -1,1 +1,154 @@
-[]
+[
+  {
+    "leftDate": "11/8/2021",
+    "rightDate": "11/7/2021",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Orioles",
+        "items": [
+          "Kolten Wong (MIL)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Stephen Duggar (SFN)",
+          "Orioles #2 (DP)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Jahmai Jones (BAA)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Dylan Bundy (LAA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/4/2021",
+    "rightDate": "10/27/2021",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mariners",
+        "items": [
+          "Jake Fraley (SEA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Yandy Diaz (TBA)"
+        ]
+      },
+      {
+        "name": "Indians",
+        "items": [
+          "Andres Gimenez"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Indians #5 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/21/2021",
+    "rightDate": "10/15/2021",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Freddy Galvis (BAA/PHN)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Tyler Duffey (MIN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Aaron Loup (NYN)"
+        ]
+      },
+      {
+        "name": "White Sox",
+        "items": [
+          "Ryan Tepera (CHN/CHA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/13/2021",
+    "rightDate": "10/12/2021",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Reds",
+        "items": [
+          "Padres #4 (DP)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Jurickson Profar (SDN)"
+        ]
+      },
+      {
+        "name": "Athletics",
+        "items": [
+          "Joc Pederson (CHN/ATN)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Brett Anderson (MIL)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/10/2021",
+    "rightDate": "",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Twins",
+        "items": [
+          "Dodgers #3 (DP)"
+        ]
+      },
+      {
+        "name": "Dodgers",
+        "items": [
+          "Jake Odorizzi (HOA)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  }
+]

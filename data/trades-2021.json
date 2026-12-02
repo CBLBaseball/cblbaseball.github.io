@@ -1,1 +1,715 @@
-[]
+[
+  {
+    "leftDate": "5/28/2021",
+    "rightDate": "5/24/2021",
+    "phase": "In Season Trades",
+    "teams": [
+      {
+        "name": "Red Sox",
+        "items": [
+          "Nick Pivetta (PHN/BOA)",
+          "Padres #5 (DP)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Rich Hill (MIN)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Jordan Yamamoto (NYN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Daniel Robertson (SFN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "5/14/2021",
+    "rightDate": "4/29/2021",
+    "phase": "In Season Trades",
+    "teams": [
+      {
+        "name": "Dodgers",
+        "items": [
+          "Kole Calhoun (ARN)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Joc Pederson (LAN)",
+          "Dodgers #1 (DP)"
+        ]
+      },
+      {
+        "name": "Braves",
+        "items": [
+          "Will Smith (ATN)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Zach Britton (NYA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "3/12/2021",
+    "rightDate": "3/3/2021",
+    "phase": "Post Draft",
+    "teams": [
+      {
+        "name": "Phillies",
+        "items": [
+          "J.D. Martinez (BOA)",
+          "Jamison Taillon"
+        ]
+      },
+      {
+        "name": "Yankees",
+        "items": [
+          "Zack Greinke (HOA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Matt Wieters (SLN)",
+          "Tomas Nido (NYN)"
+        ]
+      },
+      {
+        "name": "Indians",
+        "items": [
+          "Carson Kelly (ARN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "3/2/2021",
+    "rightDate": "3/1/2021",
+    "phase": "Post Draft",
+    "teams": [
+      {
+        "name": "Cardinals",
+        "items": [
+          "Jonathan Villar (MIA)",
+          "Giants #3 (DP)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Kolten Wong (SLN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Giovanny Gallegos (SLN)",
+          "Cardinals #8 (DP)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Mets #1 (DP)",
+          "Mets #4 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "2/28/2021",
+    "rightDate": "",
+    "phase": "Post Draft",
+    "teams": [
+      {
+        "name": "Rockies",
+        "items": [
+          "Giants #1 (DP)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Diego Castillo (TBA)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  },
+  {
+    "leftDate": "2/27/2021",
+    "rightDate": "2/21/2021",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Mitch Moreland (PIN)",
+          "Red Sox #10 (2022) (DP)"
+        ]
+      },
+      {
+        "name": "Red Sox",
+        "items": [
+          "Garrett Hampson (CON)",
+          "Mets #5 (2022) (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Garret Hampson (CON)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Amed Rosario (NYN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "2/21/2021",
+    "rightDate": "2/11/2021",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Phillies",
+        "items": [
+          "Stephen Brault (PIN)"
+        ]
+      },
+      {
+        "name": "Red Sox",
+        "items": [
+          "James Paxton (NYA)",
+          "Jose Urena (MIA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Didi Gregorious (PHN)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Adam Duvall (ATN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/31/2021",
+    "rightDate": "1/28/2021",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Martin Maldanado (HOA)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Mets #6 (DP)",
+          "Mets #2 (2022) (DP)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Kevin Kiermaier (DP)"
+        ]
+      },
+      {
+        "name": "White Sox",
+        "items": [
+          "Nationals #2 (DP)",
+          "Mets #3 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/27/2021",
+    "rightDate": "1/26/2021",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Nationals",
+        "items": [
+          "Mets #3 (DP)",
+          "Twins #5 (DP)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Josh Donaldson (MIN)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Austin Meadows (TBA)",
+          "Yoan Moncada (CHA)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Bryce Harper (PHN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/21/2021",
+    "rightDate": "1/1/2021",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Nationals",
+        "items": [
+          "Luke Weaver (ARN)",
+          "Mariners #3 (DP)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Archie Bradley (ARN/CIN)",
+          "Nationals #8 (DP)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Luis Patino (SDN)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Drew Pomeranz (SDN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/30/2020",
+    "rightDate": "12/30/2020",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Dodgers",
+        "items": [
+          "Cardinals #5 (DP)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Justin Verlander (HOA)",
+          "Edwin Encarnacion (CHA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Blue Jays #7 (DP)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Pedro Baez (LAN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/30/2020",
+    "rightDate": "12/30/2020",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Giants",
+        "items": [
+          "Anthony Descalfani (CIN)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Giants #9 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Todd Frazier (TEA/NYN)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Dodgers #7 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/29/2020",
+    "rightDate": "12/29/2020",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Nationals",
+        "items": [
+          "Josh Bell (PIN)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Carlos Santana (CLA)",
+          "Dylan Moore (SEA)",
+          "Dylan Floro (LAN)"
+        ]
+      },
+      {
+        "name": "Dodgers",
+        "items": [
+          "Starlin Castro (WAN)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Dodgers #2 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/29/2020",
+    "rightDate": "12/19/2020",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Giants",
+        "items": [
+          "Kirby Yates (SDN)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Giants #10 (DP)"
+        ]
+      },
+      {
+        "name": "Mariners",
+        "items": [
+          "JP Crawford (SEA)",
+          "Mitch Haniger",
+          "Justin Dunn (SEA)",
+          "Justus Sheffield (SEA)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Brandon Nimmo (NYN)",
+          "Zach Eflin (PHN)",
+          "James Paxton (NYA)",
+          "Mariners #3 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/19/2020",
+    "rightDate": "11/19/2020",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Cubs",
+        "items": [
+          "Alec Mills (CHN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "J.A. Happ (NYA)"
+        ]
+      },
+      {
+        "name": "Dodgers",
+        "items": [
+          "Ty France (SDN/SEA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Chris Martin (ATN)",
+          "Dodgers #7 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/18/2020",
+    "rightDate": "10/31/2020",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Athletics",
+        "items": [
+          "Brandon Crawford (SFN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Adam Duvall (ATN)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Zack Greinke (HOA)",
+          "Jose Trevino (TEA)"
+        ]
+      },
+      {
+        "name": "Royals",
+        "items": [
+          "Maikel Franco (KCA)",
+          "Phillies #3 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/31/2020",
+    "rightDate": "10/30/2020",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Brandon Crawford (SFN)",
+          "Tyler Duffey (MIN)",
+          "Royals #4 (DP)"
+        ]
+      },
+      {
+        "name": "Royals",
+        "items": [
+          "Josh Reddick (HOA)",
+          "Oliver Perez (CLA)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Yoan Moncada (CHA)",
+          "Maurcio Dubon (SFN)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Blue Jays #1 (DP)",
+          "Giants #5 (DP)",
+          "Jonathan Loaisiga (NYA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/28/2020",
+    "rightDate": "10/28/2020",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Orioles",
+        "items": [
+          "Blue Jays #3 (DP)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Avisail Garcia (MIL)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Athletics #4 (DP)"
+        ]
+      },
+      {
+        "name": "Athletics",
+        "items": [
+          "Ross Stripling (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/28/2020",
+    "rightDate": "10/21/2020",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Phillies",
+        "items": [
+          "Twins #7 (DP)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Jake Odorizzi (MIN)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Austin Meadows (TBA)",
+          "Blue Jays #1 (DP)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Hyun-Jin Ryu (TOA)",
+          "Giants #4 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/20/2020",
+    "rightDate": "10/20/2020",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Carson Kelly (ARN)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "DJ Stewart (BAA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Jeremy Jeffress (CHN)",
+          "Nationals #9 (DP)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Carlos Santana (CLA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/19/2020",
+    "rightDate": "10/18/2020",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Orioles",
+        "items": [
+          "Nationals #1 (DP)",
+          "Nationals #5 (DP)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Jonathan Schoop (DEA)",
+          "Noah Syndergaard"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Freddy Peralta (MIL)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Kevin Gausman (SFN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/18/2020",
+    "rightDate": "",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Dominic Smith (NYN)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Taijuan Walker (SEA/TOA)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  }
+]

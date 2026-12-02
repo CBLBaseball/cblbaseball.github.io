@@ -1,1 +1,1053 @@
-[]
+[
+  {
+    "leftDate": "5/20/2014",
+    "rightDate": "5/2/2014",
+    "phase": "In-Season • Source note: picks are for 2015 draft",
+    "teams": [
+      {
+        "name": "Phillies",
+        "items": [
+          "Ike Davis (NYN/PIN)",
+          "Jesse Chavez (OAA)",
+          "Caleb Gindl (MLN)",
+          "David Ross (BOA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Dionner Navarro (TOA)",
+          "Chad Qualls (HON)",
+          "Casey Fein (MNA)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Casey Fein (MNA)",
+          "Matt Tuiasosopo (TOA)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Kevin Frandsen (WAN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "5/2/2014",
+    "rightDate": "",
+    "phase": "In-Season • Source note: picks are for 2015 draft",
+    "teams": [
+      {
+        "name": "Phillies",
+        "items": [
+          "Angel Pagan (SFN)",
+          "Mets #2"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Shane Victorino (BOA)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  },
+  {
+    "leftDate": "3/10/2014",
+    "rightDate": "2/27/2014",
+    "phase": "Post Cut Down • Source note: picks are for 2015 draft",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Nationals #10 (DP)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Scott Atchison (NYN)"
+        ]
+      },
+      {
+        "name": "Rockies",
+        "items": [
+          "Dexter Fowler (CON)",
+          "Wilin Rosario (CON)",
+          "Chris Young (OAA)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Hunter Pence (SFN)",
+          "Chris Archer (TBA)",
+          "Rockies #3 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "2/20/2014",
+    "rightDate": "2/19/2014",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Cubs",
+        "items": [
+          "Mets #3 2015 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Cubs #7 (DP)",
+          "Mets #7 (DP)"
+        ]
+      },
+      {
+        "name": "Tigers",
+        "items": [
+          "Zach McAllister (CLA)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Kendrys Morales (SEA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "2/12/2014",
+    "rightDate": "",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Orioles",
+        "items": [
+          "Twins #1 (DP)",
+          "Nationals #3 (DP)",
+          "Nationals #4 (DP)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Addison Reed (CHA)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  },
+  {
+    "leftDate": "2/7/2014",
+    "rightDate": "",
+    "phase": "Post Cut Down • 3-team trade",
+    "teams": [
+      {
+        "name": "Twins",
+        "items": [
+          "Ricky Nolasco (MIN/LAN)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Domonic Brown (PHN)"
+        ]
+      },
+      {
+        "name": "Yankees",
+        "items": [
+          "Adeiny Hecchevaria (MIN)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  },
+  {
+    "leftDate": "2/6/2014",
+    "rightDate": "1/26/2014",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Phillies",
+        "items": [
+          "Adeiny Hecchevaria (MIN)",
+          "Zach McAllister (CLA)",
+          "Giants #2 (DP)",
+          "Giants #3 (DP)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Jose Bautista (TOA)",
+          "R.A. Dickey (TOA)",
+          "Phillies #3 2015 (DP)"
+        ]
+      },
+      {
+        "name": "Athletics",
+        "items": [
+          "Hanley Ramirez (LAN)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Carlos Gonzalez (CON)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/22/2014",
+    "rightDate": "1/22/2014",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Orioles",
+        "items": [
+          "Joe Nathan (BAA)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "O's #2 (DP)",
+          "White Sox #3 (DP)",
+          "Orioles #1 2015 (DP)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Rafael Soriano (WAN)"
+        ]
+      },
+      {
+        "name": "Tigers",
+        "items": [
+          "Nationals #1 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/21/2014",
+    "rightDate": "1/18/2014",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "James Loney (TBA)"
+        ]
+      },
+      {
+        "name": "Red Sox",
+        "items": [
+          "Mike Napoli (BOA)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Zach Wheeler (NYN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Jarrod Paker (OAA)",
+          "LaTroy Hawkins (NYN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/16/2014",
+    "rightDate": "1/12/2014",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Twins",
+        "items": [
+          "Jake Ordozzi (TBA)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Twins #2 (DP)"
+        ]
+      },
+      {
+        "name": "Yankees",
+        "items": [
+          "Wily Peralta (MLN)",
+          "Mets #1 2015 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "A.J. Burnett (NYN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/8/2014",
+    "rightDate": "1/7/2014",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Angels",
+        "items": [
+          "A.J Pierzynski (TEA)",
+          "Yankees #1 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Mike Napoli (BOA)",
+          "Angels #5 (DP)"
+        ]
+      },
+      {
+        "name": "White Sox",
+        "items": [
+          "Cubs #1 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "A.J. Pierzynski (TEA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/4/2014",
+    "rightDate": "",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Royals",
+        "items": [
+          "Wei-Yen Chen (BAA)",
+          "Giants #1 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Jason Grilli (PIN)",
+          "Angel Pagan (SFN)",
+          "Royals #5 (DP)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  },
+  {
+    "leftDate": "12/30/2013",
+    "rightDate": "12/30/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mariners",
+        "items": [
+          "Rockies #2 (DP)",
+          "Rockies #5 (DP)"
+        ]
+      },
+      {
+        "name": "Rockies",
+        "items": [
+          "Carl Crawford (LAN)",
+          "Jorge De La Rosa (CON)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Bud Norris (HON/BAA)",
+          "Nationals #6 (DP)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Padres #4 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/30/2013",
+    "rightDate": "12/29/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Twins",
+        "items": [
+          "Chris Carter (HON)",
+          "Nationals #2 (DP)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Twins #1 (DP)"
+        ]
+      },
+      {
+        "name": "Cubs",
+        "items": [
+          "Edwin Jackson (CHN)",
+          "Orioles #1 (DP)",
+          "Padres #3 (DP)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Andrew Cashner (SDN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/29/2013",
+    "rightDate": "12/29/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mariners",
+        "items": [
+          "Angels #2 (DP)",
+          "Dodgers #4 (DP)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Corey Kluber (CLA)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Justin Grimm (TEA/CHN)"
+        ]
+      },
+      {
+        "name": "Braves",
+        "items": [
+          "Reds #5 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/28/2013",
+    "rightDate": "12/27/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Yankees",
+        "items": [
+          "Michael Young (PHN/LAN)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Kevin Frandsen (PHN)"
+        ]
+      },
+      {
+        "name": "Yankees",
+        "items": [
+          "Wil Nieves (ARN)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Yankees #9 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/25/2013",
+    "rightDate": "12/25/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Justin Ruggiano (MIN)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Mets #6 (DP)"
+        ]
+      },
+      {
+        "name": "Cubs",
+        "items": [
+          "Carlos Villanueva (CHN)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Brett Cecil (TOA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/25/2013",
+    "rightDate": "12/25/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Orioles",
+        "items": [
+          "White Sox #3 (DP)"
+        ]
+      },
+      {
+        "name": "White Sox",
+        "items": [
+          "Nate Jones (CHA)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Chris Nelson (CON/NYA/LAA)"
+        ]
+      },
+      {
+        "name": "White Sox",
+        "items": [
+          "Angels #10 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/23/2013",
+    "rightDate": "12/23/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Red Sox",
+        "items": [
+          "Mets #9 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Scott Atchinson (NYN)"
+        ]
+      },
+      {
+        "name": "Cubs",
+        "items": [
+          "Twins #4 (DP)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Anthony Swarzak (MNA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/17/2013",
+    "rightDate": "12/17/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Orioles",
+        "items": [
+          "LAA #4 (DP)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Alfredo Simon (CIN)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Jason Kubel (CLA/ARN)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "MNA #6 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/13/2013",
+    "rightDate": "12/13/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Padres",
+        "items": [
+          "Tyson Ross (SDN)",
+          "Athletics #10 (DP)"
+        ]
+      },
+      {
+        "name": "Athletics",
+        "items": [
+          "Padres #2 (DP)",
+          "Padres #6 (DP)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Wil Venable (SDN)",
+          "Orioles #1 (DP)",
+          "Orioles #8 (DP)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Adam Eaton (ARN)",
+          "Padres #1 (DP)",
+          "Padres #4 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/13/2013",
+    "rightDate": "12/11/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Padres",
+        "items": [
+          "Ian Kennedy (SDN)",
+          "Scott Feldman (CHN/BAA)",
+          "Padres #10 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Bartolo Colon (OAA)",
+          "Eric Stults (SDN)",
+          "Mets #5 (DP)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Chris Heisey (CIN)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Phillies #5 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/10/2013",
+    "rightDate": "12/9/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Phillies",
+        "items": [
+          "Dioner Navarro (CHN)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Nationals #1 (DP)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Kyle Kendrick (PHN)"
+        ]
+      },
+      {
+        "name": "Indians",
+        "items": [
+          "Dallas Keuchel (HON)",
+          "Phillies #3 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/6/2013",
+    "rightDate": "12/5/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Orioles",
+        "items": [
+          "Pirates #4 (DP)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Donovan Solano (MIN)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Juan Francisco (ATN/MLN)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Rajai Davis (TOA)",
+          "Reds #6 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/26/2013",
+    "rightDate": "11/25/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Giants",
+        "items": [
+          "Wil Venable (SDN)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Melky Cabrera (TOA)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Jake Peavy (CHA/BOA)",
+          "Giants #7 (DP)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Dexter Fowler (CON)",
+          "Nationals #8 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/16/2013",
+    "rightDate": "11/12/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Ryan Doumit (MNA)",
+          "Pirates #8 (DP)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Omar Quintanilla (NYN)",
+          "Mets #3 (DP)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Carlos Beltran (SLN)",
+          "Giants #4 (DP)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Chris Young (OAA)",
+          "Orioles #1 (DP)",
+          "Orioles #8 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/8/2013",
+    "rightDate": "10/29/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Scott Feldman (CHN/BAA)",
+          "Cubs #1 (DP)",
+          "Cubs #10 (DP)"
+        ]
+      },
+      {
+        "name": "Cubs",
+        "items": [
+          "Torii Hunter (DEA)",
+          "Phillies #4 (DP)",
+          "Mets #7 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Eric Young (NYN)",
+          "Jeremy Hefner (NYN)"
+        ]
+      },
+      {
+        "name": "Athletics",
+        "items": [
+          "Mets #1 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/28/2013",
+    "rightDate": "10/28/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Orioles",
+        "items": [
+          "Carlos Quentin (SDN)",
+          "Joaquin Benoit (DEA)",
+          "Rockies #10 (DP)"
+        ]
+      },
+      {
+        "name": "Rockies",
+        "items": [
+          "Tyler Chatwood (CON)",
+          "Mark Reynolds (CLA/NYA)",
+          "Orioles #7 (DP)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Brian Roberts (BAA)"
+        ]
+      },
+      {
+        "name": "Dodgers",
+        "items": [
+          "Jason Frasor (TEA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/28/2013",
+    "rightDate": "10/27/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Rockies",
+        "items": [
+          "Jonathan Herrera (CON)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Daisuke Matsuzaka (NYN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Ian Kennedy (SDN)",
+          "Yankees #1 (DP)",
+          "Phillies #4 (DP)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "R.A. Dickey (TOA)",
+          "John Jaso (OAA)",
+          "Rob Brantly (MIA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/27/2013",
+    "rightDate": "10/24/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Wily Peralta (MLN)",
+          "Mets #1 (DP)",
+          "Padres #10 (DP)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Bartolo Colon (OAA)",
+          "Craig Breslow (BOA)",
+          "Padres #8 (DP)"
+        ]
+      },
+      {
+        "name": "Royals",
+        "items": [
+          "Will Smith (KCA)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Jake Odorizzi (TBA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/24/2013",
+    "rightDate": "10/24/2013",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Royals",
+        "items": [
+          "Emilio Bonifacio (KCA)",
+          "Jose Quintana (CHA)",
+          "Randall Delgado (ARN)",
+          "Braves #4 (DP)"
+        ]
+      },
+      {
+        "name": "Braves",
+        "items": [
+          "Royals #1 (DP)",
+          "Royals #2",
+          "Royals #4"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Angels #2 (DP)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Erick Aybar (LAA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/24/2013",
+    "rightDate": "",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Cardinals",
+        "items": [
+          "Dodgers #4 (DP)"
+        ]
+      },
+      {
+        "name": "Dodgers",
+        "items": [
+          "Skip Schumaker (LAN)",
+          "Cardinals #8 (DP)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  }
+]

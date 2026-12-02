@@ -1,8 +1,8 @@
 [
   {
-    "leftDate": "11/27/2007",
-    "rightDate": "11/27/2007",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
     "teams": [
       {
         "name": "Orioles",
@@ -35,9 +35,9 @@
     ]
   },
   {
-    "leftDate": "11/27/2007",
-    "rightDate": "11/27/2007",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
     "teams": [
       {
         "name": "Nationals",
@@ -67,106 +67,156 @@
     ]
   },
   {
-    "leftDate": "11/27/2007",
-    "rightDate": "11/27/2007",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
     "teams": [
-      {
-        "name": "",
-        "items": [
-          "Indians",
-          "Nyy # 1 (DP)",
-          "Bal # 1 (DP)",
-          "Cardinals",
-          "Young,Chris (Ari)"
-        ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Padres",
-          "Kouzmanoff,Kevin (SD)",
-          "Cle # 2 (DP)",
-          "Tigers",
-          "Hudson,Tim (Atl)"
-        ]
-      },
       {
         "name": "Pirates",
         "items": [
-          "KC # 3 (DP)",
-          "Nationals",
-          "Johnson,Nick (Was)",
-          "SD # 8 (DP)"
+          "KC # 3 (DP)"
         ]
       },
       {
         "name": "Royals",
         "items": [
-          "Grudzielanek,Mark (KC)",
-          "Padres",
-          "Was # 2 (DP)"
+          "Grudzielanek,Mark (KC)"
+        ]
+      },
+      {
+        "name": "Indians",
+        "items": [
+          "Nyy # 1 (DP)",
+          "Bal # 1 (DP)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Kouzmanoff,Kevin (SD)",
+          "Cle # 2 (DP)"
         ]
       }
     ]
   },
   {
-    "leftDate": "11/27/2007",
-    "rightDate": "11/27/2007",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
     "teams": [
       {
-        "name": "",
+        "name": "Nationals",
         "items": [
-          "Indians",
-          "Hooper,Norris (Cin)",
-          "Reds",
+          "Johnson,Nick (Was)",
+          "SD # 8 (DP)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Was # 2 (DP)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Young,Chris (Ari)"
+        ]
+      },
+      {
+        "name": "Tigers",
+        "items": [
+          "Hudson,Tim (Atl)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
+    "teams": [
+      {
+        "name": "Cubs",
+        "items": [
+          "Wilson,Chris (Tex)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Conine,Jeff (Cin)"
+        ]
+      },
+      {
+        "name": "Indians",
+        "items": [
+          "Hooper,Norris (Cin)"
+        ]
+      },
+      {
+        "name": "Mariners",
+        "items": [
+          "Pelfrey,Mike (Nym)",
+          "Bal # 1 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
+    "teams": [
+      {
+        "name": "Red Sox",
+        "items": [
+          "Posada,Jorge (Nyy)",
+          "Schilling,Curt (Bos)"
+        ]
+      },
+      {
+        "name": "Mariners",
+        "items": [
+          "Berkman,Lance (Htn)",
+          "Hirsh,Jason (Col)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
           "Hatteberg,Scott (Cin)",
           "Davis,Doug (Ari)",
           "NYY # 1 (DP)"
         ]
       },
       {
-        "name": "",
+        "name": "Indians",
         "items": [
-          "Mariners",
-          "Pelfrey,Mike (Nym)",
-          "Bal # 1 (DP)",
-          "Indians",
           "Stairs,Matt (Tor)",
           "Cin # 1 (DP)",
           "Cin # 3 (DP)"
-        ]
-      },
-      {
-        "name": "Cubs",
-        "items": [
-          "Wilson,Chris (Tex)",
-          "Red Sox",
-          "Posada,Jorge (Nyy)",
-          "Schilling,Curt (Bos)",
-          "A's",
-          "Stl # 5 (DP)"
-        ]
-      },
-      {
-        "name": "Reds",
-        "items": [
-          "Conine,Jeff (Cin)",
-          "Mariners",
-          "Berkman,Lance (Htn)",
-          "Hirsh,Jason (Col)",
-          "Padres",
-          "Jackson,Edwin (TB)"
         ]
       }
     ]
   },
   {
-    "leftDate": "11/27/2007",
-    "rightDate": "11/27/2007",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
     "teams": [
+      {
+        "name": "A's",
+        "items": [
+          "Stl # 5 (DP)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Jackson,Edwin (TB)"
+        ]
+      },
       {
         "name": "Cardinals",
         "items": [
@@ -181,7 +231,14 @@
           "Carpenter,Chris (Stl)",
           "Varitek,Jason (Bos)"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
+    "teams": [
       {
         "name": "Phillies",
         "items": [
@@ -194,27 +251,6 @@
         "items": [
           "Gonzalez,Luis (LA)",
           "Phi # 6 (DP)"
-        ]
-      }
-    ]
-  },
-  {
-    "leftDate": "11/27/2007",
-    "rightDate": "11/27/2007",
-    "phase": "Pre-Draft",
-    "teams": [
-      {
-        "name": "",
-        "items": [
-          "Cubs",
-          "Trachsel,Steve (Chc)"
-        ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Dodgers",
-          "Scutaro,Marcus (Oak)"
         ]
       },
       {
@@ -232,22 +268,20 @@
     ]
   },
   {
-    "leftDate": "11/27/2007",
-    "rightDate": "11/27/2007",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
     "teams": [
       {
-        "name": "",
+        "name": "Cubs",
         "items": [
-          "Indians",
-          "Hart,Corey (Mil)"
+          "Trachsel,Steve (Chc)"
         ]
       },
       {
-        "name": "",
+        "name": "Dodgers",
         "items": [
-          "Astros",
-          "Cle # 1 (DP)"
+          "Scutaro,Marcus (Oak)"
         ]
       },
       {
@@ -266,10 +300,22 @@
     ]
   },
   {
-    "leftDate": "11/27/2007",
-    "rightDate": "11/27/2007",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
     "teams": [
+      {
+        "name": "Indians",
+        "items": [
+          "Hart,Corey (Mil)"
+        ]
+      },
+      {
+        "name": "Astros",
+        "items": [
+          "Cle # 1 (DP)"
+        ]
+      },
       {
         "name": "Phillies",
         "items": [
@@ -281,7 +327,14 @@
         "items": [
           "Wheeler,Dan (Htn)"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
+    "teams": [
       {
         "name": "Twins",
         "items": [
@@ -293,14 +346,7 @@
         "items": [
           "Min # 1 (DP)"
         ]
-      }
-    ]
-  },
-  {
-    "leftDate": "11/27/2007",
-    "rightDate": "11/27/2007",
-    "phase": "Pre-Draft",
-    "teams": [
+      },
       {
         "name": "Mets",
         "items": [
@@ -315,29 +361,44 @@
           "Nixon,Trot (Cle)",
           "Nym # 8 (DP)"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
+    "teams": [
       {
         "name": "Indians",
         "items": [
-          "Hernandez,Orlando (Nym)",
-          "Dodgers",
-          "Hendrickson,Mark (LA)"
+          "Hernandez,Orlando (Nym)"
         ]
       },
       {
         "name": "Braves",
         "items": [
-          "Cin # 1 (DP)",
-          "Blue Jays",
+          "Cin # 1 (DP)"
+        ]
+      },
+      {
+        "name": "Dodgers",
+        "items": [
+          "Hendrickson,Mark (LA)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
           "LA # 5 (DP)"
         ]
       }
     ]
   },
   {
-    "leftDate": "11/27/2007",
-    "rightDate": "11/27/2007",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
     "teams": [
       {
         "name": "Cubs",
@@ -352,40 +413,67 @@
         ]
       },
       {
-        "name": "",
+        "name": "Nationals",
         "items": [
-          "Nationals",
           "Castillo,Luis (Nym)"
         ]
       },
       {
-        "name": "",
+        "name": "Angels",
         "items": [
-          "Angels",
           "Saunders,Joe (Ana)"
         ]
       }
     ]
   },
   {
-    "leftDate": "11/27/2007",
-    "rightDate": "11/27/2007",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
     "teams": [
       {
         "name": "Astros",
         "items": [
-          "Phi # 1 (DP)",
-          "Red Sox",
-          "Lowell,Mike (Bos)",
-          "Stl # 4 (DP)"
+          "Phi # 1 (DP)"
         ]
       },
       {
         "name": "Phillies",
         "items": [
-          "Pettitte,Andy (Nyy)",
-          "Cardinals",
+          "Pettitte,Andy (Nyy)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Hafner,Travis (Cle)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Myers,Bret (Phi)",
+          "Gonzalez,Mike (Atl)",
+          "Pit # 2 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
+    "teams": [
+      {
+        "name": "Red Sox",
+        "items": [
+          "Lowell,Mike (Bos)",
+          "Stl # 4 (DP)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
           "Jimenez,Ubaldo (Col)",
           "Bos # 1 (DP)",
           "Bos # 2 (DP)",
@@ -393,44 +481,34 @@
         ]
       },
       {
-        "name": "",
+        "name": "Mets",
         "items": [
-          "Pirates",
-          "Hafner,Travis (Cle)",
-          "Mets",
           "Rogers,Kenny (Det)"
         ]
       },
       {
-        "name": "",
+        "name": "Yankees",
         "items": [
-          "Phillies",
-          "Myers,Bret (Phi)",
-          "Gonzalez,Mike (Atl)",
-          "Pit # 2 (DP)",
-          "Yankees",
           "Molina,Jose (Nyy)"
         ]
       }
     ]
   },
   {
-    "leftDate": "11/27/2007",
-    "rightDate": "11/27/2007",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 1 dated 11/27/2007 (individual dates not recorded)",
     "teams": [
       {
         "name": "Dodgers",
         "items": [
-          "Broussard,Ben (Sea)",
-          "Pre-Draft"
+          "Broussard,Ben (Sea)"
         ]
       },
       {
         "name": "Twins",
         "items": [
-          "LA # 4 (DP)",
-          "Trades"
+          "LA # 4 (DP)"
         ]
       },
       {
@@ -444,16 +522,15 @@
         "name": "Braves",
         "items": [
           "Rolen,Scott (Stl)",
-          "Gonzalez,Mike (Atl)",
-          "Shown is what each team received:"
+          "Gonzalez,Mike (Atl)"
         ]
       }
     ]
   },
   {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
     "teams": [
       {
         "name": "Pirates",
@@ -482,9 +559,9 @@
     ]
   },
   {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
     "teams": [
       {
         "name": "Phillies",
@@ -513,9 +590,9 @@
     ]
   },
   {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
     "teams": [
       {
         "name": "Phillies",
@@ -545,24 +622,10 @@
     ]
   },
   {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
     "teams": [
-      {
-        "name": "",
-        "items": [
-          "Orioles",
-          "Hernandez,Ramon (Bal)"
-        ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Indians",
-          "Bal # 3 (DP)"
-        ]
-      },
       {
         "name": "Orioles",
         "items": [
@@ -574,105 +637,122 @@
         "items": [
           "Bal # 2 (DP)"
         ]
-      }
-    ]
-  },
-  {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
-    "teams": [
-      {
-        "name": "",
-        "items": [
-          "Astros",
-          "Was # 1 (DP)",
-          "Nym # 1 (DP)"
-        ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Nationals",
-          "Htn # 1 (DP)"
-        ]
       },
       {
         "name": "Orioles",
         "items": [
-          "Hardy,J.J. (Mil)",
-          "Astros",
-          "Santana,Ervin (Ana)"
+          "Hernandez,Ramon (Bal)"
+        ]
+      },
+      {
+        "name": "Indians",
+        "items": [
+          "Bal # 3 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
+    "teams": [
+      {
+        "name": "Orioles",
+        "items": [
+          "Hardy,J.J. (Mil)"
         ]
       },
       {
         "name": "Astros",
         "items": [
-          "Beltre,Adrian (Sea)",
-          "Angels",
-          "Phi # 1 (DP)"
+          "Beltre,Adrian (Sea)"
+        ]
+      },
+      {
+        "name": "Astros",
+        "items": [
+          "Was # 1 (DP)",
+          "Nym # 1 (DP)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Htn # 1 (DP)"
         ]
       }
     ]
   },
   {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
     "teams": [
+      {
+        "name": "Astros",
+        "items": [
+          "Santana,Ervin (Ana)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Phi # 1 (DP)"
+        ]
+      },
       {
         "name": "Giants",
         "items": [
-          "Frandsen,Kevin (SF)",
-          "Reds",
-          "Pierre,Juan (LA)"
+          "Frandsen,Kevin (SF)"
         ]
       },
       {
         "name": "Red Sox",
         "items": [
-          "SF # 3 (DP)",
-          "Angels",
-          "Nyy # 1 (DP)"
-        ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Giants",
-          "Castillo,Luis (NYM)",
-          "SD # 8 (DP)"
-        ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Nationals",
-          "Lopez,Felipe (Was)",
-          "SF # 2 (DP)"
+          "SF # 3 (DP)"
         ]
       }
     ]
   },
   {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
     "teams": [
       {
-        "name": "",
+        "name": "Giants",
         "items": [
-          "Orioles",
-          "Springer,Russ (Stl)"
+          "Castillo,Luis (NYM)",
+          "SD # 8 (DP)"
         ]
       },
       {
-        "name": "",
+        "name": "Nationals",
         "items": [
-          "Mariners",
-          "Stl # 2 (DP)"
+          "Lopez,Felipe (Was)",
+          "SF # 2 (DP)"
         ]
       },
+      {
+        "name": "Reds",
+        "items": [
+          "Pierre,Juan (LA)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Nyy # 1 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
+    "teams": [
       {
         "name": "Braves",
         "items": [
@@ -684,28 +764,26 @@
         "items": [
           "Edmonds,Jim (Stl)"
         ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Springer,Russ (Stl)"
+        ]
+      },
+      {
+        "name": "Mariners",
+        "items": [
+          "Stl # 2 (DP)"
+        ]
       }
     ]
   },
   {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
     "teams": [
-      {
-        "name": "",
-        "items": [
-          "Astros",
-          "Bal # 7 (DP)"
-        ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Orioles",
-          "Olivo,Miguel (Fla)"
-        ]
-      },
       {
         "name": "Dodgers",
         "items": [
@@ -717,29 +795,26 @@
         "items": [
           "Gutierrez,Franklin (Cle)"
         ]
+      },
+      {
+        "name": "Astros",
+        "items": [
+          "Bal # 7 (DP)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Olivo,Miguel (Fla)"
+        ]
       }
     ]
   },
   {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
     "teams": [
-      {
-        "name": "",
-        "items": [
-          "Mets",
-          "Graffanino,Tony (Mil)",
-          "LA # 8 (DP)"
-        ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Dodgers",
-          "Nym # 6 (DP)"
-        ]
-      },
       {
         "name": "Twins",
         "items": [
@@ -752,28 +827,27 @@
         "items": [
           "Hunter,Tori (Min)"
         ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Graffanino,Tony (Mil)",
+          "LA # 8 (DP)"
+        ]
+      },
+      {
+        "name": "Dodgers",
+        "items": [
+          "Nym # 6 (DP)"
+        ]
       }
     ]
   },
   {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
     "teams": [
-      {
-        "name": "",
-        "items": [
-          "Mets",
-          "Roberts,Dave (SF)"
-        ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Pirates",
-          "Gregg,Kevin (Fla)"
-        ]
-      },
       {
         "name": "Twins",
         "items": [
@@ -787,41 +861,48 @@
         "items": [
           "Bartlett,Jason (Min)"
         ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Roberts,Dave (SF)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Gregg,Kevin (Fla)"
+        ]
       }
     ]
   },
   {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
     "teams": [
       {
         "name": "Nationals",
         "items": [
-          "KC # 6 (DP)",
-          "Astros",
-          "Williams,Woody (Htn)"
+          "KC # 6 (DP)"
         ]
       },
       {
         "name": "Royals",
         "items": [
-          "Logan,Nook (Was)",
-          "Htn # 5 (DP)"
+          "Logan,Nook (Was)"
         ]
       },
       {
-        "name": "",
+        "name": "Phillies",
         "items": [
-          "Phillies",
           "Taveras,Willy (Col)",
           "Sheets,Ben (Mil)"
         ]
       },
       {
-        "name": "",
+        "name": "Yankees",
         "items": [
-          "Yankees",
           "Griffey,Ken (Cin)",
           "Pettitte,Andy (Nyy)",
           "Martinez,Pedro (Nym)"
@@ -830,10 +911,22 @@
     ]
   },
   {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
     "teams": [
+      {
+        "name": "Astros",
+        "items": [
+          "Williams,Woody (Htn)"
+        ]
+      },
+      {
+        "name": "Royals",
+        "items": [
+          "Htn # 5 (DP)"
+        ]
+      },
       {
         "name": "Nationals",
         "items": [
@@ -845,7 +938,14 @@
         "items": [
           "Wood,Kerry (Chc)"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
+    "teams": [
       {
         "name": "Indians",
         "items": [
@@ -857,14 +957,7 @@
         "items": [
           "Lugo,Julio (Bos)"
         ]
-      }
-    ]
-  },
-  {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
-    "teams": [
+      },
       {
         "name": "Cubs",
         "items": [
@@ -878,7 +971,14 @@
           "Damon,Johnny (Nyy)",
           "Clemens,Roger (Nyy)"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
+    "teams": [
       {
         "name": "Mets",
         "items": [
@@ -889,27 +989,6 @@
         "name": "Tigers",
         "items": [
           "Rogers,Kenny (Det)"
-        ]
-      }
-    ]
-  },
-  {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
-    "teams": [
-      {
-        "name": "",
-        "items": [
-          "Reds",
-          "Valentin,Javier (Cin)"
-        ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Tigers",
-          "Cin # 5 (DP)"
         ]
       },
       {
@@ -927,23 +1006,20 @@
     ]
   },
   {
-    "leftDate": "1/15/2008",
-    "rightDate": "1/15/2008",
-    "phase": "Pre-Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
     "teams": [
       {
-        "name": "",
+        "name": "Reds",
         "items": [
-          "Tigers",
-          "KC # 2 (DP)"
+          "Valentin,Javier (Cin)"
         ]
       },
       {
-        "name": "",
+        "name": "Tigers",
         "items": [
-          "Royals",
-          "Speier,Justin (Ana)",
-          "Det # 7 (DP)"
+          "Cin # 5 (DP)"
         ]
       },
       {
@@ -961,9 +1037,37 @@
     ]
   },
   {
-    "leftDate": "3/18/2008",
-    "rightDate": "3/18/2008",
-    "phase": "Post Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Pre-Draft • Page 2 dated 1/15/2008 (individual dates not recorded)",
+    "teams": [
+      {
+        "name": "Tigers",
+        "items": [
+          "KC # 2 (DP)"
+        ]
+      },
+      {
+        "name": "Royals",
+        "items": [
+          "Speier,Justin (Ana)",
+          "Det # 7 (DP)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Post Draft • Page 1 dated 3/18/2008 (individual dates not recorded) • Source note: picks are for 2009 draft",
     "teams": [
       {
         "name": "Mets",
@@ -999,25 +1103,10 @@
     ]
   },
   {
-    "leftDate": "3/18/2008",
-    "rightDate": "3/18/2008",
-    "phase": "Post Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Post Draft • Page 1 dated 3/18/2008 (individual dates not recorded) • Source note: picks are for 2009 draft",
     "teams": [
-      {
-        "name": "",
-        "items": [
-          "Cubs",
-          "Sampson,Chris (Htn)",
-          "Johnson,Dan (Oak)"
-        ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Indians",
-          "Murphy,David (Tex)"
-        ]
-      },
       {
         "name": "Tigers",
         "items": [
@@ -1030,29 +1119,27 @@
         "items": [
           "Furcal,Rafael (LA)"
         ]
+      },
+      {
+        "name": "Cubs",
+        "items": [
+          "Sampson,Chris (Htn)",
+          "Johnson,Dan (Oak)"
+        ]
+      },
+      {
+        "name": "Indians",
+        "items": [
+          "Murphy,David (Tex)"
+        ]
       }
     ]
   },
   {
-    "leftDate": "3/18/2008",
-    "rightDate": "3/18/2008",
-    "phase": "Post Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Post Draft • Page 1 dated 3/18/2008 (individual dates not recorded) • Source note: picks are for 2009 draft",
     "teams": [
-      {
-        "name": "",
-        "items": [
-          "Cubs",
-          "Dempster,Ryan (Chc)"
-        ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Astros",
-          "Chc # 3 (DP)",
-          "Chc # 8 (DP)"
-        ]
-      },
       {
         "name": "Orioles",
         "items": [
@@ -1067,13 +1154,26 @@
           "Bal # 1 (DP)",
           "Bal # 6 (DP)"
         ]
+      },
+      {
+        "name": "Cubs",
+        "items": [
+          "Dempster,Ryan (Chc)"
+        ]
+      },
+      {
+        "name": "Astros",
+        "items": [
+          "Chc # 3 (DP)",
+          "Chc # 8 (DP)"
+        ]
       }
     ]
   },
   {
-    "leftDate": "3/18/2008",
-    "rightDate": "3/18/2008",
-    "phase": "Post Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Post Draft • Page 1 dated 3/18/2008 (individual dates not recorded) • Source note: picks are for 2009 draft",
     "teams": [
       {
         "name": "Orioles",
@@ -1093,26 +1193,34 @@
       {
         "name": "Nationals",
         "items": [
-          "Smith,Joe (Nym)",
-          "Reds",
-          "Wolfe,Brian (Tor)"
+          "Smith,Joe (Nym)"
         ]
       },
       {
         "name": "Phillies",
         "items": [
-          "Was # 8 (DP)",
-          "Pirates",
-          "Cin # 3 (DP)"
+          "Was # 8 (DP)"
         ]
       }
     ]
   },
   {
-    "leftDate": "3/18/2008",
-    "rightDate": "3/18/2008",
-    "phase": "Post Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Post Draft • Page 1 dated 3/18/2008 (individual dates not recorded) • Source note: picks are for 2009 draft",
     "teams": [
+      {
+        "name": "Reds",
+        "items": [
+          "Wolfe,Brian (Tor)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Cin # 3 (DP)"
+        ]
+      },
       {
         "name": "Phillies",
         "items": [
@@ -1124,28 +1232,26 @@
         "items": [
           "Phi # 3 (DP)"
         ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Yankees",
-          "Metcalf,Travis (Tex)"
-        ]
-      },
-      {
-        "name": "",
-        "items": [
-          "Twins",
-          "Clemens,Roger (Nyy)"
-        ]
       }
     ]
   },
   {
-    "leftDate": "3/18/2008",
-    "rightDate": "3/18/2008",
-    "phase": "Post Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Post Draft • Page 1 dated 3/18/2008 (individual dates not recorded) • Source note: picks are for 2009 draft",
     "teams": [
+      {
+        "name": "Yankees",
+        "items": [
+          "Metcalf,Travis (Tex)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Clemens,Roger (Nyy)"
+        ]
+      },
       {
         "name": "Angels",
         "items": [
@@ -1161,32 +1267,30 @@
           "Mench,Kevin (Mil)",
           "Ana # 1 (DP)"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Post Draft • Page 1 dated 3/18/2008 (individual dates not recorded) • Source note: picks are for 2009 draft",
+    "teams": [
       {
-        "name": "",
+        "name": "Phillies",
         "items": [
-          "Phillies",
           "Biggio,Craig (Htn)",
           "Lidge,Brad (Htn)",
           "Willingham,Josh (Fla)"
         ]
       },
       {
-        "name": "",
+        "name": "Astros",
         "items": [
-          "Astros",
           "Bourn,Michael (Phi)",
           "Phi # 1 (DP)",
           "Phi # 8 (DP)"
         ]
-      }
-    ]
-  },
-  {
-    "leftDate": "3/18/2008",
-    "rightDate": "3/18/2008",
-    "phase": "Post Draft",
-    "teams": [
+      },
       {
         "name": "Cardinals",
         "items": [
@@ -1203,7 +1307,14 @@
           "Taguchi,So (Stl)",
           "Encarnacion,Juan (Stl)"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Post Draft • Page 1 dated 3/18/2008 (individual dates not recorded) • Source note: picks are for 2009 draft",
+    "teams": [
       {
         "name": "Mets",
         "items": [
@@ -1218,44 +1329,50 @@
           "Ensberg,Morgan (SD)",
           "Kotasy,Mark (Oak)"
         ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Gregg,Kevin (Fla)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "SF # 1 (DP)"
+        ]
       }
     ]
   },
   {
-    "leftDate": "3/18/2008",
-    "rightDate": "3/18/2008",
-    "phase": "Post Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Post Draft • Page 1 dated 3/18/2008 (individual dates not recorded) • Source note: picks are for 2009 draft",
     "teams": [
       {
-        "name": "",
+        "name": "Cardinals",
         "items": [
-          "Cardinals",
           "Drew,Stephen (Ari)",
           "Bal # 2 (DP)"
         ]
       },
       {
-        "name": "",
+        "name": "Orioles",
         "items": [
-          "Orioles",
           "Isringhausen,Jason (Stl)",
           "Jimenez,Ubaldo (Col)",
           "Stl # 1 (DP)"
         ]
       },
       {
-        "name": "Giants",
+        "name": "Cardinals",
         "items": [
-          "Gregg,Kevin (Fla)",
-          "Cardinals",
           "Harris,Brendan (TB)"
         ]
       },
       {
-        "name": "Pirates",
+        "name": "Giants",
         "items": [
-          "SF # 1 (DP)",
-          "Giants",
           "Eckstein,David (Stl)",
           "Balentien,Wladimir (Sea)"
         ]
@@ -1263,9 +1380,9 @@
     ]
   },
   {
-    "leftDate": "3/18/2008",
-    "rightDate": "3/18/2008",
-    "phase": "Post Draft",
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Post Draft • Page 1 dated 3/18/2008 (individual dates not recorded) • Source note: picks are for 2009 draft",
     "teams": [
       {
         "name": "Pirates",
@@ -1285,22 +1402,43 @@
         ]
       },
       {
-        "name": "",
+        "name": "Pirates",
         "items": [
-          "Pirates",
-          "Min # 4 (DP)",
-          "Indians",
+          "Min # 4 (DP)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Boone,Aaron (Fla)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "",
+    "rightDate": "",
+    "phase": "Post Draft • Page 1 dated 3/18/2008 (individual dates not recorded) • Source note: picks are for 2009 draft",
+    "teams": [
+      {
+        "name": "Indians",
+        "items": [
           "Chc # 4 (DP)"
         ]
       },
       {
-        "name": "",
+        "name": "Cubs",
         "items": [
-          "Phillies",
-          "Boone,Aaron (Fla)",
-          "Cubs",
           "Seanez,Rudy (LA)"
         ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
       }
     ]
   }

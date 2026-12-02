@@ -1,1 +1,1049 @@
-[]
+[
+  {
+    "leftDate": "7/27/2016",
+    "rightDate": "7/27/2016",
+    "phase": "In Season Trades",
+    "teams": [
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Miguel Gonzalez (TEA)",
+          "Yunel Escobar (DEA)",
+          "Nationals #1 (DP)",
+          "Nationals #2 (DP)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Evan Longoria (LAA)",
+          "Dan Haren"
+        ]
+      },
+      {
+        "name": "Mariners",
+        "items": [
+          "Leony Martin (TEA)",
+          "Shane Greene (DEA)",
+          "Giants #4 (DP)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Hector Santiago (LAA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "7/26/2016",
+    "rightDate": "7/22/2016",
+    "phase": "In Season Trades",
+    "teams": [
+      {
+        "name": "Reds",
+        "items": [
+          "Daniel Castro (ATN)",
+          "Giants #5 (DP)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Yan Gomes (CLA)"
+        ]
+      },
+      {
+        "name": "Mariners",
+        "items": [
+          "Aaron Barrett (WAN)",
+          "Ryan Pressley (MNA)",
+          "Dodgers #3 (DP)",
+          "Dodgers #6 (DP)"
+        ]
+      },
+      {
+        "name": "Dodgers",
+        "items": [
+          "Antonio Bastardo (PIN)",
+          "Carson Smith (SEA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "7/8/2016",
+    "rightDate": "",
+    "phase": "In Season Trades",
+    "teams": [
+      {
+        "name": "Braves",
+        "items": [
+          "Joe Kelly (BOA)",
+          "Giants #2 (DP)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Shelby Miller (ARN)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  },
+  {
+    "leftDate": "3/22/2016",
+    "rightDate": "3/22/2016",
+    "phase": "Post Annual Draft",
+    "teams": [
+      {
+        "name": "Reds",
+        "items": [
+          "Cubs #6 (DP)"
+        ]
+      },
+      {
+        "name": "Cubs",
+        "items": [
+          "Homer Bailey (CIN)"
+        ]
+      },
+      {
+        "name": "Yankees",
+        "items": [
+          "Brad Miller (SEA)",
+          "Jeanmar Gomez (PHN)",
+          "Tim Lincecum (SFN)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "C.C. Sabathia (NYA)",
+          "Alexi Amarista (SDN)",
+          "Gary Sanchez (NYA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "3/7/2016",
+    "rightDate": "3/7/2016",
+    "phase": "Post Annual Draft",
+    "teams": [
+      {
+        "name": "Orioles",
+        "items": [
+          "Freddy Galvis (PHN)",
+          "Mikie Mahtook (TBA)"
+        ]
+      },
+      {
+        "name": "Rockies",
+        "items": [
+          "Orioles #1 (DP)",
+          "Orioles #5 (DP)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Mets #6 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Ivan DeJesus Jr. (CIN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "3/7/2016",
+    "rightDate": "",
+    "phase": "Post Annual Draft",
+    "teams": [
+      {
+        "name": "Reds",
+        "items": [
+          "Ryan Vogelsong (SFN)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Sandy Leon (BOA)",
+          "Reds #5 (DP)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  },
+  {
+    "leftDate": "2/11/2016",
+    "rightDate": "2/5/2016",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Mets #5 (2017) (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Jose Reyes (TOA/CON)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Chris Iannetta (LAA)",
+          "White Sox #6 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Yangervis Solarte (SDN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "2/4/2016",
+    "rightDate": "2/4/2016",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Padres",
+        "items": [
+          "Jordy Mercer (PIN)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Jason Castro (HOA)",
+          "Padres #9 (2017)"
+        ]
+      },
+      {
+        "name": "Dodgers",
+        "items": [
+          "Daniel Murphy (NYN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Francisco Cervelli (PIN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "2/2/2016",
+    "rightDate": "1/31/2016",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Reds",
+        "items": [
+          "Eugenio Suarez (CIN)"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Didi Gregorius (NYA)"
+        ]
+      },
+      {
+        "name": "White Sox",
+        "items": [
+          "Kelly Johnson (NYN/ATN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "White Sox #6 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/27/2016",
+    "rightDate": "1/24/2016",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Tigers",
+        "items": [
+          "Mets #4 (2017) (DP)",
+          "Mets #8 (2017) (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Alex Avila (DEA)"
+        ]
+      },
+      {
+        "name": "Yankees",
+        "items": [
+          "Brian McCann (NYA)"
+        ]
+      },
+      {
+        "name": "Braves",
+        "items": [
+          "Yankees #1 (2017) (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/18/2016",
+    "rightDate": "1/16/2016",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Ender Inciarte (ARN)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Ben Revere (TOA/PHN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Josh Reddick (OAA)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Mets #1 (2017) (DP)",
+          "Mets #2 (2017) (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/14/2016",
+    "rightDate": "1/11/2016",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Mitch Moreland (TEA)",
+          "Reds #3 (DP)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Michael Conforto (NYN)"
+        ]
+      },
+      {
+        "name": "Red Sox",
+        "items": [
+          "Nick Markakis (ATN)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Jacoby Ellsbury (NYA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/10/2016",
+    "rightDate": "1/8/2016",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Tigers",
+        "items": [
+          "Adam Lind (MLN)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Alcides Escobar (KCA)"
+        ]
+      },
+      {
+        "name": "Royals",
+        "items": [
+          "Wade Davis (KCA)",
+          "Mets #3 (DP)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Brandon Finnegan (CIN/KCA)",
+          "Royals #1 (DP)",
+          "Royals #5 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/6/2016",
+    "rightDate": "1/5/2016",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Chris Ianneta (TOA)"
+        ]
+      },
+      {
+        "name": "Angels",
+        "items": [
+          "Mets #3 (2017) (DP)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Andrew Susac (PHN)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Giants #1 (DP)",
+          "Reds #5 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/5/2016",
+    "rightDate": "1/4/2016",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "R.A. Dickey (TOA)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Ben Revere (TOA/PHN)"
+        ]
+      },
+      {
+        "name": "Yankees",
+        "items": [
+          "Chase Headley (NYA)"
+        ]
+      },
+      {
+        "name": "Braves",
+        "items": [
+          "Yankees #1 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/4/2016",
+    "rightDate": "1/4/2016",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Padres",
+        "items": [
+          "Mike Leake (CIN)",
+          "Brandon Phillips (CIN)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Padres #1 (DP)",
+          "Padres #2 (DP)",
+          "Padres #3 (DP)",
+          "Yu Darvish"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Cole Hamels (PHN)",
+          "Mets #4 (DP)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Khris Davis (MLN)",
+          "Jarrett Parker (SFN)",
+          "Nationals #1 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "1/4/2016",
+    "rightDate": "",
+    "phase": "Post Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Ken Giles (PHN)",
+          "Ben Revere (TOA/PHN)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Steven Matz (NYN)",
+          "Matt Garza (MLN)"
+        ]
+      },
+      {
+        "name": "—",
+        "items": []
+      },
+      {
+        "name": "—",
+        "items": []
+      }
+    ]
+  },
+  {
+    "leftDate": "12/30/2015",
+    "rightDate": "12/29/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Tigers",
+        "items": [
+          "Victor Martinez (DEA)"
+        ]
+      },
+      {
+        "name": "Mariners",
+        "items": [
+          "Austin Jackson (CHN/SEA)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Jeanmar Gomez (PHN)"
+        ]
+      },
+      {
+        "name": "Indians",
+        "items": [
+          "Phillies #10 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/29/2015",
+    "rightDate": "12/29/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Athletics",
+        "items": [
+          "Jake Smolinski (OAA/TEA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Athletics #10 (DP)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Jon Jay (SLN)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Padres #7 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/24/2015",
+    "rightDate": "12/23/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Cubs",
+        "items": [
+          "Pedro Strop (CHN)"
+        ]
+      },
+      {
+        "name": "Dodgers",
+        "items": [
+          "Cubs #4 (DP)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Hank Conger (HON)",
+          "Wade Davis (KCA)"
+        ]
+      },
+      {
+        "name": "Mariners",
+        "items": [
+          "Mets #1 (DP)",
+          "Phillies #5 (DP)",
+          "James Paxton (SEA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/23/2015",
+    "rightDate": "12/17/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Cardinals",
+        "items": [
+          "Anthony Gose (DEA)",
+          "Jed Gyorko (SDN)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Cardinals #3 (DP)",
+          "Cardinals #5 (DP)"
+        ]
+      },
+      {
+        "name": "Twins",
+        "items": [
+          "Zach Cozart (CIN)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Twins #3 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/12/2015",
+    "rightDate": "12/11/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Justin Smoak (TOA)"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Mets #9 (DP)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Chase Utley (PHN/LAN)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Padres #9 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/6/2015",
+    "rightDate": "11/24/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Dodgers",
+        "items": [
+          "Colby Lewis (TEA)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Dodgers #3 (DP)",
+          "Dodgers #5 (DP)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Nick Ahmed (ARN)",
+          "Curtis Grandeson (NYN)"
+        ]
+      },
+      {
+        "name": "Tigers",
+        "items": [
+          "Tom Koehler (MMN)",
+          "Zack Wheeler",
+          "Blaine Hardy (DEA)",
+          "Cardinals #1 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/20/2015",
+    "rightDate": "11/19/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Athletics",
+        "items": [
+          "Giants #2 (DP)",
+          "Giants #6 (DP)"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "Gio Gonzalez (WAN)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Melvin Upton (SDN)"
+        ]
+      },
+      {
+        "name": "Cubs",
+        "items": [
+          "Chris Denorfia (CHN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/16/2015",
+    "rightDate": "11/16/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Athletics",
+        "items": [
+          "Jean Segura (MLN)"
+        ]
+      },
+      {
+        "name": "Mariners",
+        "items": [
+          "Derrik Norris (SDN)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Colby Rasmus (HOA)"
+        ]
+      },
+      {
+        "name": "Jays",
+        "items": [
+          "Nationals #3 (DP)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/14/2015",
+    "rightDate": "11/12/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Athletics",
+        "items": [
+          "Jesse Chavez (NYA)",
+          "Red Sox #4 (DP)"
+        ]
+      },
+      {
+        "name": "Red Sox",
+        "items": [
+          "Hanley Ramirez (CIN/KCA)",
+          "A's #8 (DP)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Patrick Corbin (ARN)"
+        ]
+      },
+      {
+        "name": "Jays",
+        "items": [
+          "Reds #6 (CIN/KCA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/12/2015",
+    "rightDate": "11/11/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Yankees",
+        "items": [
+          "C.C. Sabathia (NYA)"
+        ]
+      },
+      {
+        "name": "Indians",
+        "items": [
+          "Yankees #4 (DP)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Steven Souza (TBA)",
+          "Cubs #1 (DP)",
+          "Twins #2 (DP)"
+        ]
+      },
+      {
+        "name": "Cubs",
+        "items": [
+          "Johnny Cueto (CIN/KCA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/6/2015",
+    "rightDate": "11/3/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Jon Niese (NYN)",
+          "Zach Wheeler"
+        ]
+      },
+      {
+        "name": "Pirates",
+        "items": [
+          "Jeff Smardzjia (CHA)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Brett Lawrie (OAA)",
+          "Ian Kinsler (DEA)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Evan Longoria (TBA)",
+          "Ryan Goins (TOA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "11/2/2015",
+    "rightDate": "10/29/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Ben Zobrist (OAA/KCA)",
+          "Cardinals #1 (DP)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Brandon Crawford (SFN)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Cameron Rupp (PHN)"
+        ]
+      },
+      {
+        "name": "Royals",
+        "items": [
+          "Jimmy Rollins (KCA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/28/2015",
+    "rightDate": "10/28/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Giants",
+        "items": [
+          "Anthony Rendon (WAN)",
+          "Jake Peavy (SFN)",
+          "Hunter Strickland (SFN)",
+          "Nationals #1 (DP)",
+          "Nationals #8 (DP)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Chris Archer (TBA)",
+          "Jed Gyorko (SDN)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Anthony Gose (DEA)",
+          "Casey Janssen (WAN)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Miguel Montero (CHN)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/27/2015",
+    "rightDate": "10/23/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Nationals",
+        "items": [
+          "Yunel Escobar (WAN)",
+          "Ryan Goins (TOA)",
+          "Matt Thornton (WAN)",
+          "Royals #3 (DP)"
+        ]
+      },
+      {
+        "name": "Royals",
+        "items": [
+          "Howie Kendrick (LAN)",
+          "David Robertson (CHA)",
+          "Nationals #2 (DP)"
+        ]
+      },
+      {
+        "name": "Padres",
+        "items": [
+          "Carlos Carrasco (CLA)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Evan Longoria (TBA)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "10/13/2015",
+    "rightDate": "10/9/2015",
+    "phase": "Pre Cut Down",
+    "teams": [
+      {
+        "name": "Mets",
+        "items": [
+          "Kelly Johnson (NYN/ATN)"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Dioner Navarro (TOA)"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "Tom Koehler (MMN)"
+        ]
+      },
+      {
+        "name": "Phillies",
+        "items": [
+          "Ken Giles (PHN)"
+        ]
+      }
+    ]
+  }
+]
