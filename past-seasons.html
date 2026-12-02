@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>CBL Past Seasons • 1985–2025</title>
+<title>CBL Past Seasons • 1985–2026</title>
 <style>
 body{margin:0;font-family:Georgia,serif;background:#f4efe3;color:#111;}
 header{text-align:center;padding:40px 20px;border-bottom:4px double #333;}
@@ -28,13 +28,14 @@ footer{text-align:center;padding:30px;font-size:12px;color:#666;}
 <body>
 <header>
 <h1>CBL Past Seasons</h1>
-<div class="sub">Champions Archive • 1985–2025</div>
+<div class="sub">Champions Archive • 1985–2026</div>
 </header>
 <div class="grid" id="grid"></div>
 <footer>Continental Baseball League Historical Archive</footer>
 
 <script>
 const seasons = [
+{"year": 2026, "team": null, "owner": null, "titles": 0, "dynasty": null, "href": "/past-seasons/2026CB/index.html", "logo": null},
 {"year": 2025, "team": "San Diego Padres", "owner": "Jeremiah Petrowski", "titles": 1, "dynasty": null, "href": "/past-seasons/2025CB/index.html", "logo": "/team-logos/SanDiego.png"},
 {"year": 2024, "team": "New York Mets", "owner": "Matt Slippy", "titles": 1, "dynasty": null, "href": "/past-seasons/2024CB/index.html", "logo": "/team-logos/NYMets.png"},
 {"year": 2023, "team": "Atlanta Braves", "owner": "Don Decker", "titles": 1, "dynasty": null, "href": "/past-seasons/2023CB/index.html", "logo": "/team-logos/Atlanta.png"},
@@ -58,6 +59,11 @@ let streak = 0;
 const streakAtYear = new Map();  // year -> streak number (1,2,3...) by owner
 
 for (const s of chrono) {
+  if (!s.team || !s.owner) {
+    prevOwner = null;
+    streak = 0;
+    continue;
+  }
   // cumulative titles by owner
   const cur = ownerTitles.get(s.owner) || 0;
   const next = cur + 1;
@@ -76,6 +82,28 @@ for (const s of chrono) {
 
 // Render newest first (seasons is already newest->oldest in your data)
 for (const s of seasons) {
+  if (!s.team || !s.owner) {
+    const card = document.createElement("div");
+    card.className = "card";
+    card.innerHTML = `
+      <div class="top-badges">
+        <a href="playoffs/${s.year}/${s.year}CBLPlayoffs.html" title="View ${s.year} Playoffs"><span class="pill navy">Champion TBD</span></a>
+      </div>
+      <a href="${s.href}">
+        <div class="year">${s.year}</div>
+        <div class="champ">
+          <div class="logo" aria-label="Champion not yet determined">—</div>
+          <div class="meta">
+            <div><strong>To Be Determined</strong></div>
+            <div class="owner">Championship pending</div>
+          </div>
+        </div>
+      </a>
+    `;
+    grid.appendChild(card);
+    continue;
+  }
+
   const titles = titlesAtYear.get(s.year) || 1;
   const streakN = streakAtYear.get(s.year) || 1;
 
