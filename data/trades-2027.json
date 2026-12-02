@@ -1,0 +1,21 @@
+[
+  {
+    "leftDate": "12/1/2026",
+    "rightDate": "",
+    "phase": "",
+    "teams": [
+      {
+        "name": "Royals",
+        "items": [
+          "Nick Gonzales"
+        ]
+      },
+      {
+        "name": "Blue Jays",
+        "items": [
+          "Nathan Lukes"
+        ]
+      }
+    ]
+  }
+]
