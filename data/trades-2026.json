@@ -1,5 +1,74 @@
 [
   {
+    "leftDate": "7/30/2026",
+    "rightDate": "7/27/2026",
+    "phase": "B4",
+    "teams": [
+      {
+        "name": "Reds",
+        "items": [
+          "Leody Tavares"
+        ]
+      },
+      {
+        "name": "Guardians",
+        "items": [
+          "CIN DP (8th)"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "Jorge Soler"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "CIN DP (4th)"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "7/24/2026",
+    "rightDate": "7/23/2026",
+    "phase": "B4",
+    "teams": [
+      {
+        "name": "Reds",
+        "items": [
+          "CLA DP (1st)",
+          "CLA DP (2nd)",
+          "Logan Evans"
+        ]
+      },
+      {
+        "name": "Guardians",
+        "items": [
+          "Andrew Abbott",
+          "Felix Bautista"
+        ]
+      },
+      {
+        "name": "Tigers",
+        "items": [
+          "Trent Grisham",
+          "Carlos Estevez"
+        ]
+      },
+      {
+        "name": "Mets",
+        "items": [
+          "DEA DP (1st)",
+          "DEA DP (6th)",
+          "Evan Carter",
+          "Mason Montgomery"
+        ]
+      }
+    ]
+  },
+  {
     "leftDate": "4/14/2026",
     "rightDate": "3/10/2026",
     "phase": "",
