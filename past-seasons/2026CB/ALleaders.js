@@ -1,228 +1,228 @@
-leaderName0 = new Array( "G.Springer", "J.Ramirez", "A.Call", "M.Chapman", "N.Kurtz", "J.Wilson", "B.Bichette", "S.Ohtani", "A.Burleson", "V.Guerrero Jr" );
-leaderTeam0 = new Array( "CLA", "CLA", "TOA", "OAA", "OAA", "OAA", "TOA", "LAA", "BAA", "TOA" );
-leaderData0 = new Array( ".364", ".352", ".349", ".340", ".337", ".336", ".336", ".333", ".328", ".325" );
+leaderName0 = new Array( "J.Wilson", "B.Bichette", "A.Judge", "N.Kurtz", "G.Springer", "S.Langeliers", "Y.Diaz", "G.Henderson", "K.Tucker", "B.Witt Jr" );
+leaderTeam0 = new Array( "OAA", "TOA", "NYA", "OAA", "CLA", "OAA", "LAA", "BAA", "BAA", "KCA" );
+leaderData0 = new Array( ".352", ".337", ".313", ".304", ".303", ".299", ".297", ".296", ".294", ".290" );
 
-leaderName1 = new Array( "S.Kwan", "J.Ramirez", "L.Arraez", "G.Springer", "F.Lindor", "R.Greene", "J.Naylor", "B.Buxton", "P.Alonso", "A.Burleson" );
-leaderTeam1 = new Array( "CLA", "CLA", "MNA", "CLA", "CLA", "DEA", "CLA", "MNA", "BAA", "BAA" );
-leaderData1 = new Array( "128", "128", "126", "121", "119", "119", "118", "118", "116", "116" );
+leaderName1 = new Array( "S.Kwan", "J.Duran", "J.Rodriguez", "B.Witt Jr", "F.Lindor", "P.Alonso", "J.Ramirez", "M.Betts", "S.Ohtani", "V.Pasquantino" );
+leaderTeam1 = new Array( "CLA", "BOA", "SEA", "KCA", "CLA", "BAA", "CLA", "BOA", "LAA", "KCA" );
+leaderData1 = new Array( "656", "648", "643", "641", "632", "627", "620", "618", "616", "602" );
 
-leaderName2 = new Array( "G.Springer", "N.Kurtz", "S.Ohtani", "A.Judge", "V.Guerrero Jr", "F.Lindor", "J.Ramirez", "C.Carroll", "B.Bichette", "B.Turang" );
-leaderTeam2 = new Array( "CLA", "OAA", "LAA", "NYA", "TOA", "CLA", "CLA", "KCA", "TOA", "TOA" );
-leaderData2 = new Array( "34", "26", "24", "22", "22", "21", "21", "21", "21", "20" );
+leaderName2 = new Array( "A.Judge", "C.Carroll", "B.Witt Jr", "C.Raleigh", "G.Springer", "T.Friedl", "S.Ohtani", "J.Duran", "F.Lindor", "B.Turang" );
+leaderTeam2 = new Array( "NYA", "KCA", "KCA", "DEA", "CLA", "NYA", "LAA", "BOA", "CLA", "TOA" );
+leaderData2 = new Array( "115", "111", "110", "105", "102", "102", "99", "98", "97", "96" );
 
-leaderName3 = new Array( "J.Ramirez", "G.Springer", "J.Wilson", "B.Bichette", "A.Burleson", "V.Guerrero Jr", "S.Kwan", "J.Chourio", "S.Ohtani", "M.Chapman" );
-leaderTeam3 = new Array( "CLA", "CLA", "OAA", "TOA", "BAA", "TOA", "CLA", "KCA", "LAA", "OAA" );
-leaderData3 = new Array( "45", "44", "39", "39", "38", "37", "36", "35", "35", "33" );
+leaderName3 = new Array( "B.Bichette", "B.Witt Jr", "A.Judge", "J.Ramirez", "G.Henderson", "S.Kwan", "J.Wilson", "M.Betts", "B.Turang", "S.Ohtani" );
+leaderTeam3 = new Array( "TOA", "KCA", "NYA", "CLA", "BAA", "CLA", "OAA", "BOA", "TOA", "LAA" );
+leaderData3 = new Array( "200", "186", "177", "176", "174", "173", "171", "167", "166", "165" );
 
-leaderName4 = new Array( "B.Bichette", "R.Jeffers", "J.Duran", "J.Ramirez", "G.Springer", "J.India", "V.Guerrero Jr", "P.Alonso", "A.Burleson", "C.Narvaez" );
-leaderTeam4 = new Array( "TOA", "MNA", "BOA", "CLA", "CLA", "KCA", "TOA", "BAA", "BAA", "BOA" );
-leaderData4 = new Array( "13", "10", "9", "9", "9", "9", "9", "8", "8", "8" );
+leaderName4 = new Array( "B.Witt Jr", "J.Duran", "J.Polanco", "B.Bichette", "R.Devers", "J.Ramirez", "P.Alonso", "M.Garcia", "A.Judge", "G.Henderson" );
+leaderTeam4 = new Array( "KCA", "BOA", "SEA", "TOA", "BOA", "CLA", "BAA", "KCA", "NYA", "BAA" );
+leaderData4 = new Array( "55", "42", "42", "42", "41", "41", "40", "40", "38", "36" );
 
-leaderName5 = new Array( "M.Garcia", "S.Ohtani", "C.Rafaela", "J.Sanoja", "K.Carpenter", "C.Carroll", "B.Buxton", "A.Barger", "J.Meyers", "C.Cowser" );
-leaderTeam5 = new Array( "KCA", "LAA", "BOA", "BOA", "DEA", "KCA", "MNA", "NYA", "SEA", "BAA" );
-leaderData5 = new Array( "3", "3", "2", "2", "2", "2", "2", "2", "2", "1" );
+leaderName5 = new Array( "C.Carroll", "S.Ohtani", "J.Sanoja", "M.Garcia", "J.Duran", "C.Rafaela", "J.Sanchez", "B.Buxton", "A.Volpe", "K.Carpenter" );
+leaderTeam5 = new Array( "KCA", "LAA", "BOA", "KCA", "BOA", "BOA", "CHA", "MNA", "NYA", "DEA" );
+leaderData5 = new Array( "17", "12", "8", "8", "6", "6", "6", "6", "6", "5" );
 
-leaderName6 = new Array( "S.Ohtani", "A.Judge", "R.Greene", "C.Raleigh", "J.Ramirez", "J.Chourio", "K.Clemens", "N.Kurtz", "P.Alonso", "K.Stowers" );
-leaderTeam6 = new Array( "LAA", "NYA", "DEA", "DEA", "CLA", "KCA", "MNA", "OAA", "BAA", "LAA" );
-leaderData6 = new Array( "12", "11", "10", "10", "9", "9", "9", "9", "8", "8" );
+leaderName6 = new Array( "C.Raleigh", "A.Judge", "S.Ohtani", "P.Alonso", "J.Adell", "B.Buxton", "S.Langeliers", "R.Greene", "J.Ramirez", "F.Lindor" );
+leaderTeam6 = new Array( "DEA", "NYA", "LAA", "BAA", "LAA", "MNA", "OAA", "DEA", "CLA", "CLA" );
+leaderData6 = new Array( "69", "56", "44", "35", "35", "35", "35", "34", "31", "30" );
 
-leaderName7 = new Array( "J.Ramirez", "J.Naylor", "S.Ohtani", "J.Wilson", "P.Alonso", "A.Burleson", "V.Guerrero Jr", "T.Story", "F.Lindor", "C.Carroll" );
-leaderTeam7 = new Array( "CLA", "CLA", "LAA", "OAA", "BAA", "BAA", "TOA", "TOA", "CLA", "KCA" );
-leaderData7 = new Array( "29", "28", "26", "25", "24", "24", "23", "22", "21", "20" );
+leaderName7 = new Array( "C.Raleigh", "A.Judge", "S.Ohtani", "S.Langeliers", "P.Alonso", "J.Naylor", "G.Henderson", "J.Ramirez", "B.Bichette", "R.Devers" );
+leaderTeam7 = new Array( "DEA", "NYA", "LAA", "OAA", "BAA", "CLA", "BAA", "CLA", "TOA", "BOA" );
+leaderData7 = new Array( "141", "117", "112", "110", "107", "104", "103", "103", "103", "94" );
 
-leaderName8 = new Array( "C.Raleigh", "R.Jeffers", "A.Judge", "K.Tucker", "R.Anthony", "G.Springer", "N.Kurtz", "M.Olson", "I.Collins", "A.Rutschman" );
-leaderTeam8 = new Array( "DEA", "MNA", "NYA", "BAA", "BOA", "CLA", "OAA", "OAA", "TOA", "BAA" );
-leaderData8 = new Array( "25", "23", "22", "20", "17", "17", "17", "16", "16", "15" );
+leaderName8 = new Array( "A.Judge", "M.Olson", "R.Devers", "S.Ohtani", "C.Raleigh", "T.Grisham", "T.Friedl", "K.Tucker", "M.Trout", "K.Marte" );
+leaderTeam8 = new Array( "NYA", "OAA", "BOA", "LAA", "DEA", "***", "NYA", "BAA", "DEA", "SEA" );
+leaderData8 = new Array( "106", "101", "99", "94", "90", "80", "80", "77", "75", "75" );
 
-leaderName9 = new Array( "J.Naylor", "J.Duran", "C.Raleigh", "B.Witt Jr", "S.Ohtani", "J.Sanoja", "M.Olson", "T.Hernandez", "R.Gonzalez", "S.Kwan" );
-leaderTeam9 = new Array( "CLA", "BOA", "DEA", "KCA", "LAA", "BOA", "OAA", "SEA", "BOA", "CLA" );
-leaderData9 = new Array( "5", "4", "4", "4", "4", "3", "3", "3", "2", "2" );
+leaderName9 = new Array( "J.Naylor", "B.Bichette", "M.Olson", "C.Raleigh", "B.Witt Jr", "S.Ohtani", "A.Judge", "M.Betts", "S.Kwan", "J.Aranda" );
+leaderTeam9 = new Array( "CLA", "TOA", "OAA", "DEA", "KCA", "LAA", "NYA", "BOA", "CLA", "NYA" );
+leaderData9 = new Array( "17", "15", "13", "12", "12", "12", "11", "10", "10", "10" );
 
-leaderName10 = new Array( "C.Cowser", "R.Devers", "W.Langford", "B.Lowe", "A.Volpe", "C.Smith", "A.Judge", "R.Laureano", "M.Olson", "P.Alonso" );
-leaderTeam10 = new Array( "BAA", "BOA", "CHA", "MNA", "NYA", "MNA", "NYA", "OAA", "OAA", "BAA" );
-leaderData10 = new Array( "40", "40", "39", "38", "36", "35", "35", "35", "35", "34" );
+leaderName10 = new Array( "C.Raleigh", "T.Story", "S.Ohtani", "R.Greene", "Z.Neto", "R.Devers", "P.Alonso", "J.Duran", "M.Olson", "A.Judge" );
+leaderTeam10 = new Array( "DEA", "TOA", "LAA", "DEA", "LAA", "BOA", "BAA", "BOA", "OAA", "NYA" );
+leaderData10 = new Array( "199", "197", "190", "183", "181", "180", "172", "172", "172", "167" );
 
-leaderName11 = new Array( "P.Alonso", "J.Realmuto", "J.Adell", "Z.Neto", "J.Aranda", "T.Friedl", "F.Lindor", "J.India", "C.Durbin", "J.Caballero" );
-leaderTeam11 = new Array( "BAA", "CLA", "LAA", "LAA", "NYA", "NYA", "CLA", "KCA", "LAA", "BAA" );
-leaderData11 = new Array( "5", "5", "5", "5", "5", "5", "4", "4", "4", "3" );
+leaderName11 = new Array( "C.Durbin", "T.Friedl", "P.Alonso", "L.Raley", "F.Lindor", "Z.Neto", "J.Adell", "L.Hicks", "J.Rodriguez", "J.Aranda" );
+leaderTeam11 = new Array( "LAA", "NYA", "BAA", "TOA", "CLA", "LAA", "LAA", "MNA", "SEA", "NYA" );
+leaderData11 = new Array( "28", "27", "23", "23", "22", "18", "17", "15", "15", "14" );
 
-leaderName12 = new Array( "B.Turang", "A.Hedges", "K.Isbel", "J.Caballero", "C.Rafaela", "J.Sanoja", "J.Jung", "J.Sanchez", "J.Altuve", "C.Mullins" );
-leaderTeam12 = new Array( "TOA", "CHA", "KCA", "BAA", "BOA", "BOA", "CHA", "CHA", "***", "CLA" );
-leaderData12 = new Array( "6", "4", "4", "3", "3", "3", "3", "3", "2", "2" );
+leaderName12 = new Array( "B.Turang", "K.Isbel", "C.Meidroth", "C.Mullins", "T.Friedl", "J.Caballero", "M.Straw", "C.Rafaela", "D.Hill", "E.Clement" );
+leaderTeam12 = new Array( "TOA", "KCA", "CHA", "CLA", "NYA", "BAA", "TOA", "BOA", "CHA", "TOA" );
+leaderData12 = new Array( "21", "18", "14", "12", "12", "10", "10", "9", "9", "9" );
 
-leaderName13 = new Array( "J.Ramirez", "J.Caballero", "J.Duran", "C.Carroll", "F.Lindor", "S.Kwan", "J.Chourio", "C.Mullins", "E.Carter", "B.Witt Jr" );
-leaderTeam13 = new Array( "CLA", "BAA", "BOA", "KCA", "CLA", "CLA", "KCA", "CLA", "DEA", "KCA" );
-leaderData13 = new Array( "14", "9", "9", "9", "8", "7", "7", "6", "6", "6" );
+leaderName13 = new Array( "J.Ramirez", "C.Carroll", "J.Caballero", "F.Lindor", "J.Duran", "J.Chisholm", "B.Witt Jr", "J.Rodriguez", "C.Mullins", "J.Naylor" );
+leaderTeam13 = new Array( "CLA", "KCA", "BAA", "CLA", "BOA", "NYA", "KCA", "SEA", "CLA", "CLA" );
+leaderData13 = new Array( "52", "47", "45", "44", "41", "41", "38", "34", "29", "29" );
 
-leaderName14 = new Array( "C.Cowser", "W.Abreu", "J.Duran", "X.Edwards", "M.Chapman", "E.Clement", "D.Hamilton", "C.Mullins", "G.Henderson", "L.Arraez" );
-leaderTeam14 = new Array( "BAA", "BOA", "BOA", "LAA", "OAA", "TOA", "TOA", "CLA", "BAA", "MNA" );
-leaderData14 = new Array( "1.00", "1.00", "1.00", "1.00", "1.00", "1.00", "1.00", ".86", ".83", ".83" );
+leaderName14 = new Array( "J.Duran", "J.Rodriguez", "S.Kwan", "J.Chourio", "L.Keaschall", "K.Tucker", "F.Lindor", "C.Rafaela", "C.Mullins", "G.Henderson" );
+leaderTeam14 = new Array( "BOA", "SEA", "CLA", "KCA", "***", "BAA", "CLA", "BOA", "CLA", "BAA" );
+leaderData14 = new Array( ".93", ".89", ".84", ".82", ".82", ".82", ".80", ".79", ".78", ".78" );
 
-leaderName15 = new Array( "R.Greene", "B.Bichette", "S.Perez", "J.Wilson", "A.Burleson", "J.Sanoja", "T.Hernandez", "V.Guerrero Jr", "A.Kirk", "G.Henderson" );
-leaderTeam15 = new Array( "DEA", "TOA", "KCA", "OAA", "BAA", "BOA", "SEA", "TOA", "TOA", "BAA" );
-leaderData15 = new Array( "7", "7", "6", "6", "5", "5", "5", "5", "5", "4" );
+leaderName15 = new Array( "T.Soderstrom", "B.Bichette", "A.Burleson", "J.Naylor", "M.Betts", "B.Rice", "R.Devers", "J.Ramirez", "F.Lindor", "J.Wilson" );
+leaderTeam15 = new Array( "OAA", "TOA", "BAA", "CLA", "BOA", "NYA", "BOA", "CLA", "CLA", "OAA" );
+leaderData15 = new Array( "27", "22", "21", "21", "20", "20", "18", "18", "17", "17" );
 
-leaderName16 = new Array( "J.India", "J.Altuve", "A.Vaughn", "C.Carroll", "J.Adell", "S.Ohtani", "K.Stowers", "L.Arraez", "M.Chapman", "N.Kurtz" );
-leaderTeam16 = new Array( "KCA", "***", "CHA", "KCA", "LAA", "LAA", "LAA", "MNA", "OAA", "OAA" );
-leaderData16 = new Array( "4", "3", "3", "3", "3", "3", "3", "3", "3", "3" );
+leaderName16 = new Array( "J.Wilson", "J.Rodriguez", "J.Altuve", "J.Naylor", "A.Judge", "R.Laureano", "C.Rafaela", "T.Larnach", "S.Ohtani", "M.Chapman" );
+leaderTeam16 = new Array( "OAA", "SEA", "***", "CLA", "NYA", "OAA", "BOA", "LAA", "LAA", "OAA" );
+leaderData16 = new Array( "8", "7", "6", "6", "6", "6", "5", "5", "5", "5" );
 
-leaderName17 = new Array( "G.Stanton", "A.Call", "A.Kirk", "C.Thomas", "M.Andujar", "A.Martinez", "J.Baez", "Z.Dezenzo", "L.Keaschall", "R.Gonzalez" );
-leaderTeam17 = new Array( "NYA", "TOA", "TOA", "TOA", "OAA", "CLA", "DEA", "DEA", "MNA", "BOA" );
-leaderData17 = new Array( ".500", ".500", ".400", ".400", ".375", ".250", ".250", ".250", ".222", ".200" );
+leaderName17 = new Array( "N.Schanuel", "M.Andujar", "R.Refsnyder", "I.Herrera", "J.Ortiz", "R.Gonzalez", "G.Torres", "A.Canario", "W.Castro", "B.Buxton" );
+leaderTeam17 = new Array( "LAA", "OAA", "BOA", "NYA", "SEA", "BOA", "NYA", "MNA", "DEA", "MNA" );
+leaderData17 = new Array( ".400", ".333", ".286", ".286", ".286", ".273", ".273", ".250", ".242", ".238" );
 
-leaderName18 = new Array( "S.Ohtani", "N.Kurtz", "J.Ramirez", "J.Chourio", "A.Judge", "M.Chapman", "K.Stowers", "V.Guerrero Jr", "G.Springer", "B.Bichette" );
-leaderTeam18 = new Array( "LAA", "OAA", "CLA", "KCA", "NYA", "OAA", "LAA", "TOA", "CLA", "TOA" );
-leaderData18 = new Array( ".762", ".696", ".633", ".625", ".611", ".608", ".607", ".605", ".603", ".578" );
+leaderName18 = new Array( "A.Judge", "C.Raleigh", "N.Kurtz", "S.Langeliers", "S.Ohtani", "B.Bichette", "B.Buxton", "J.Polanco", "J.Wilson", "C.Carroll" );
+leaderTeam18 = new Array( "NYA", "DEA", "OAA", "OAA", "LAA", "TOA", "MNA", "SEA", "OAA", "KCA" );
+leaderData18 = new Array( ".678", ".639", ".574", ".569", ".563", ".561", ".542", ".534", ".531", ".517" );
 
-leaderName19 = new Array( "N.Kurtz", "G.Springer", "A.Call", "M.Chapman", "R.Jeffers", "V.Guerrero Jr", "S.Ohtani", "M.Trout", "A.Judge", "J.Ramirez" );
-leaderTeam19 = new Array( "OAA", "CLA", "TOA", "OAA", "MNA", "TOA", "LAA", "DEA", "NYA", "CLA" );
-leaderData19 = new Array( ".440", ".440", ".436", ".429", ".405", ".405", ".400", ".398", ".394", ".388" );
+leaderName19 = new Array( "A.Judge", "J.Wilson", "N.Kurtz", "B.Bichette", "G.Springer", "K.Tucker", "M.Olson", "R.Devers", "C.Raleigh", "M.Trout" );
+leaderTeam19 = new Array( "NYA", "OAA", "OAA", "TOA", "CLA", "BAA", "OAA", "BOA", "DEA", "DEA" );
+leaderData19 = new Array( ".430", ".412", ".393", ".392", ".391", ".390", ".377", ".376", ".369", ".366" );
 
-leaderName20 = new Array( "N.Kurtz", "S.Ohtani", "G.Springer", "M.Chapman", "J.Ramirez", "V.Guerrero Jr", "J.Chourio", "K.Stowers", "A.Judge", "M.Trout" );
-leaderTeam20 = new Array( "OAA", "LAA", "CLA", "OAA", "CLA", "TOA", "KCA", "LAA", "NYA", "DEA" );
-leaderData20 = new Array( "13.3", "11.7", "11.6", "10.9", " 9.1", " 8.8", " 8.7", " 8.4", " 8.1", " 8.0" );
+leaderName20 = new Array( "A.Judge", "N.Kurtz", "C.Raleigh", "J.Wilson", "K.Tucker", "B.Bichette", "S.Ohtani", "G.Springer", "S.Langeliers", "R.Devers" );
+leaderTeam20 = new Array( "NYA", "OAA", "DEA", "OAA", "BAA", "TOA", "LAA", "CLA", "OAA", "BOA" );
+leaderData20 = new Array( "11.1", " 9.2", " 8.4", " 8.3", " 7.8", " 7.7", " 7.6", " 7.4", " 7.1", " 6.6" );
 
-leaderName21 = new Array( "N.Kurtz", "S.Ohtani", "G.Springer", "M.Chapman", "J.Ramirez", "J.Chourio", "A.Judge", "V.Guerrero Jr", "K.Stowers", "C.Carroll" );
-leaderTeam21 = new Array( "OAA", "LAA", "CLA", "OAA", "CLA", "KCA", "NYA", "TOA", "LAA", "KCA" );
-leaderData21 = new Array( "1.328", "1.292", "1.192", "1.182", "1.156", "1.076", "1.059", "1.037", "1.016", ".977" );
+leaderName21 = new Array( "A.Judge", "C.Raleigh", "N.Kurtz", "S.Ohtani", "K.Tucker", "C.Carroll", "J.Wilson", "B.Bichette", "S.Langeliers", "G.Springer" );
+leaderTeam21 = new Array( "NYA", "DEA", "OAA", "LAA", "BAA", "KCA", "OAA", "TOA", "OAA", "CLA" );
+leaderData21 = new Array( "1.253", "1.098", "1.042", ".976", ".967", ".952", ".943", ".934", ".910", ".898" );
 
-leaderName22 = new Array( "J.Ramirez", "S.Ohtani", "G.Springer", "J.Chourio", "V.Guerrero Jr", "B.Bichette", "A.Judge", "N.Kurtz", "C.Carroll", "J.Wilson" );
-leaderTeam22 = new Array( "CLA", "LAA", "CLA", "KCA", "TOA", "TOA", "NYA", "OAA", "KCA", "OAA" );
-leaderData22 = new Array( "81", "80", "73", "70", "69", "67", "66", "64", "63", "63" );
+leaderName22 = new Array( "A.Judge", "C.Raleigh", "S.Ohtani", "B.Bichette", "J.Ramirez", "B.Witt Jr", "P.Alonso", "C.Carroll", "R.Greene", "V.Pasquantino" );
+leaderTeam22 = new Array( "NYA", "DEA", "LAA", "TOA", "CLA", "KCA", "BAA", "KCA", "DEA", "KCA" );
+leaderData22 = new Array( "383", "374", "347", "333", "312", "311", "300", "294", "293", "291" );
 
-leaderName23 = new Array( "S.Langeliers", "J.Wilson", "M.Andujar", "G.Springer", "O.Cabrera", "B.Bichette", "T.Heineman", "R.Gonzalez", "A.Vaughn", "C.Raleigh" );
-leaderTeam23 = new Array( "OAA", "OAA", "OAA", "CLA", "CLA", "TOA", "TOA", "BOA", "CHA", "DEA" );
-leaderData23 = new Array( ".500", ".488", ".481", ".447", ".385", ".371", ".368", ".360", ".355", ".344" );
+leaderName23 = new Array( "J.Wilson", "E.Quero", "S.Langeliers", "M.Andujar", "J.Polanco", "C.Raleigh", "B.Witt Jr", "B.Bichette", "J.Chisholm", "B.Turang" );
+leaderTeam23 = new Array( "OAA", "CHA", "OAA", "OAA", "SEA", "DEA", "KCA", "TOA", "NYA", "TOA" );
+leaderData23 = new Array( ".410", ".386", ".381", ".379", ".364", ".363", ".358", ".353", ".337", ".335" );
 
-leaderName24 = new Array( "J.Bleday", "C.Raleigh", "S.Langeliers", "A.Judge", "J.Wilson", "T.Story", "S.Ohtani", "A.Volpe", "N.Kurtz", "B.Bichette" );
-leaderTeam24 = new Array( "BAA", "DEA", "OAA", "NYA", "OAA", "TOA", "LAA", "NYA", "OAA", "TOA" );
-leaderData24 = new Array( "5", "5", "5", "4", "4", "4", "3", "3", "3", "3" );
+leaderName24 = new Array( "C.Raleigh", "A.Judge", "B.Bichette", "J.Bleday", "S.Ohtani", "K.Tucker", "P.Alonso", "B.Buxton", "F.Lindor", "J.Chourio" );
+leaderTeam24 = new Array( "DEA", "NYA", "TOA", "BAA", "LAA", "BAA", "BAA", "MNA", "CLA", "KCA" );
+leaderData24 = new Array( "21", "17", "17", "13", "13", "12", "11", "10", "9", "9" );
 
-leaderName25 = new Array( "M.Chapman", "A.Call", "J.Ramirez", "N.Kurtz", "L.Arraez", "A.Burleson", "S.Ohtani", "I.Kiner-Falefa", "G.Springer", "V.Guerrero Jr" );
-leaderTeam25 = new Array( "OAA", "TOA", "CLA", "OAA", "MNA", "BAA", "LAA", "MNA", "CLA", "TOA" );
-leaderData25 = new Array( ".379", ".364", ".360", ".351", ".338", ".333", ".333", ".333", ".325", ".325" );
+leaderName25 = new Array( "J.Wilson", "A.Judge", "B.Bichette", "G.Springer", "Y.Diaz", "G.Henderson", "L.Arraez", "N.Kurtz", "A.Burleson", "J.Realmuto" );
+leaderTeam25 = new Array( "OAA", "NYA", "TOA", "CLA", "LAA", "BAA", "MNA", "OAA", "BAA", "CLA" );
+leaderData25 = new Array( ".333", ".332", ".330", ".320", ".318", ".313", ".313", ".311", ".304", ".304" );
 
-leaderName26 = new Array( "R.Greene", "J.Chourio", "S.Ohtani", "K.Clemens", "J.Ramirez", "K.Stowers", "C.Carroll", "A.Judge", "P.Alonso", "R.Devers" );
-leaderTeam26 = new Array( "DEA", "KCA", "LAA", "MNA", "CLA", "LAA", "KCA", "NYA", "BAA", "BOA" );
-leaderData26 = new Array( "10", "9", "9", "9", "8", "8", "7", "7", "6", "6" );
+leaderName26 = new Array( "C.Raleigh", "A.Judge", "R.Greene", "S.Ohtani", "W.Abreu", "J.Adell", "G.Stanton", "J.Ramirez", "K.Carpenter", "S.Perez" );
+leaderTeam26 = new Array( "DEA", "NYA", "DEA", "LAA", "BOA", "LAA", "NYA", "CLA", "DEA", "KCA" );
+leaderData26 = new Array( "48", "39", "31", "31", "29", "29", "27", "26", "26", "26" );
 
-leaderName27 = new Array( "J.Taillon", "N.Eovaldi", "C.Rea", "E.Uceta", "D.Rasmussen", "B.Falter", "C.Rodon", "A.Houser", "G.Crochet", "K.Allard" );
-leaderTeam27 = new Array( "BAA", "BOA", "BOA", "CLA", "DEA", "LAA", "NYA", "OAA", "CHA", "CLA" );
-leaderData27 = new Array( "4", "4", "4", "4", "4", "4", "4", "4", "3", "3" );
+leaderName27 = new Array( "C.Rodon", "D.Rasmussen", "T.Skubal", "T.Bibee", "G.Crochet", "B.Bello", "Y.Kikuchi", "M.Wacha", "N.Eovaldi", "N.Pivetta" );
+leaderTeam27 = new Array( "NYA", "DEA", "DEA", "CLA", "CHA", "NYA", "TOA", "TOA", "BOA", "BOA" );
+leaderData27 = new Array( "20", "19", "16", "15", "14", "14", "14", "14", "13", "13" );
 
-leaderName28 = new Array( "T.Bradley", "C.Povich", "F.Valdez", "K.Gausman", "E.Rodriguez", "L.Giolito", "C.Sale", "S.Burke", "D.Cease", "G.Crochet" );
-leaderTeam28 = new Array( "MNA", "MNA", "NYA", "TOA", "BAA", "BOA", "BOA", "CHA", "CHA", "CHA" );
-leaderData28 = new Array( "4", "4", "4", "4", "3", "3", "3", "3", "3", "3" );
+leaderName28 = new Array( "S.Alcantara", "E.Rodriguez", "B.Ober", "F.Valdez", "C.Rea", "L.Giolito", "L.Webb", "A.Abbott", "C.Povich", "C.Morton" );
+leaderTeam28 = new Array( "BAA", "BAA", "MNA", "NYA", "BOA", "BOA", "SEA", "***", "***", "LAA" );
+leaderData28 = new Array( "16", "15", "15", "15", "14", "13", "13", "12", "12", "11" );
 
-leaderName29 = new Array( "J.Cantillo", "P.Lopez", "B.Bello", "J.Berrios", "L.Varland", "J.Taillon", "N.Eovaldi", "E.Uceta", "D.Rasmussen", "B.Falter" );
-leaderTeam29 = new Array( "CLA", "MNA", "NYA", "TOA", "TOA", "BAA", "BOA", "CLA", "DEA", "LAA" );
-leaderData29 = new Array( "1.000", "1.000", "1.000", "1.000", "1.000", ".800", ".800", ".800", ".800", ".800" );
+leaderName29 = new Array( "D.Rasmussen", "N.Eovaldi", "C.Rodon", "B.Bello", "N.Cameron", "L.Allen", "T.Skubal", "M.Wacha", "W.Buehler", "Y.Kikuchi" );
+leaderTeam29 = new Array( "DEA", "BOA", "NYA", "NYA", "KCA", "CLA", "DEA", "TOA", "BOA", "TOA" );
+leaderData29 = new Array( ".826", ".765", ".741", ".737", ".688", ".684", ".640", ".636", ".632", ".609" );
 
-leaderName30 = new Array( "N.Pivetta", "K.Allard", "J.Berrios", "J.Taillon", "J.Cantillo", "Q.Priester", "N.Eovaldi", "J.Ryan", "M.Perez", "K.Hendricks" );
-leaderTeam30 = new Array( "BOA", "CLA", "TOA", "BAA", "CLA", "KCA", "BOA", "MNA", "CLA", "LAA" );
-leaderData30 = new Array( " 1.11", " 1.30", " 1.45", " 1.46", " 1.53", " 1.72", " 1.82", " 1.95", " 2.02", " 2.23" );
+leaderName30 = new Array( "N.Pivetta", "B.Woo", "T.Skubal", "J.Ryan", "M.Wacha", "C.Bassitt", "L.Webb", "K.Gausman", "Y.Kikuchi", "G.Williams" );
+leaderTeam30 = new Array( "BOA", "SEA", "DEA", "MNA", "TOA", "OAA", "SEA", "TOA", "TOA", "CLA" );
+leaderData30 = new Array( " 2.57", " 2.86", " 2.90", " 3.12", " 3.31", " 3.43", " 3.50", " 3.50", " 3.64", " 3.78" );
 
-leaderName31 = new Array( "L.Castillo", "C.Rodon", "L.Gilbert", "N.Pivetta", "D.Martin", "N.Eovaldi", "S.Smith", "F.Valdez", "C.Bassitt", "K.Gausman" );
-leaderTeam31 = new Array( "SEA", "NYA", "SEA", "BOA", "CHA", "BOA", "CHA", "NYA", "OAA", "TOA" );
-leaderData31 = new Array( " 42.1", " 42.0", " 41.1", " 40.2", " 40.2", " 39.2", " 39.2", " 39.2", " 39.2", " 39.0" );
+leaderName31 = new Array( "G.Crochet", "L.Webb", "T.Skubal", "F.Valdez", "C.Rodon", "K.Gausman", "B.Woo", "N.Pivetta", "L.Castillo", "Y.Kikuchi" );
+leaderTeam31 = new Array( "CHA", "SEA", "DEA", "NYA", "NYA", "TOA", "SEA", "BOA", "SEA", "TOA" );
+leaderData31 = new Array( "213.1", "203.1", "202.0", "201.1", "200.1", "198.0", "195.1", "189.1", "188.0", "185.2" );
 
-leaderName32 = new Array( "G.Crochet", "C.Rodon", "F.Valdez", "L.Castillo", "S.Smith", "L.Gilbert", "L.Webb", "G.Kirby", "W.Warren", "D.Cease" );
-leaderTeam32 = new Array( "CHA", "NYA", "NYA", "SEA", "CHA", "SEA", "SEA", "SEA", "TOA", "CHA" );
-leaderData32 = new Array( "177", "172", "172", "171", "170", "169", "168", "164", "164", "162" );
+leaderName32 = new Array( "G.Crochet", "L.Webb", "F.Valdez", "C.Rodon", "K.Gausman", "L.Castillo", "Y.Kikuchi", "T.Skubal", "N.Pivetta", "B.Woo" );
+leaderTeam32 = new Array( "CHA", "SEA", "NYA", "NYA", "TOA", "SEA", "TOA", "DEA", "BOA", "SEA" );
+leaderData32 = new Array( "878", "853", "849", "832", "821", "807", "805", "799", "780", "768" );
 
-leaderName33 = new Array( "K.Allard", "H.Gaddis", "E.Uceta", "M.Vasil", "J.Sterner", "R.Henriquez", "G.Anderson", "F.Cruz", "S.Okert", "W.Vest" );
-leaderTeam33 = new Array( "CLA", "CLA", "CLA", "CHA", "OAA", "DEA", "BAA", "BAA", "BOA", "DEA" );
-leaderData33 = new Array( "20", "20", "19", "16", "16", "15", "14", "14", "14", "14" );
+leaderName33 = new Array( "C.Smith", "E.Uceta", "J.Hoffman", "A.Chapman", "S.Okert", "C.Estevez", "S.Dominguez", "E.Diaz", "H.Gaddis", "T.Hill" );
+leaderTeam33 = new Array( "CLA", "***", "TOA", "BOA", "BOA", "***", "KCA", "SEA", "CLA", "KCA" );
+leaderData33 = new Array( "67", "63", "63", "60", "60", "60", "59", "59", "56", "56" );
 
-leaderName34 = new Array( "S.Alcantara", "T.Glasnow", "E.Rodriguez", "T.Rogers", "J.Taillon", "N.Eovaldi", "L.Giolito", "N.Pivetta", "C.Rea", "C.Sale" );
-leaderTeam34 = new Array( "BAA", "BAA", "BAA", "BAA", "BAA", "BOA", "BOA", "BOA", "BOA", "BOA" );
-leaderData34 = new Array( "6", "6", "6", "6", "6", "6", "6", "6", "6", "6" );
+leaderName34 = new Array( "L.Webb", "C.Rodon", "G.Crochet", "S.Gray", "S.Alcantara", "G.Williams", "T.Skubal", "F.Valdez", "K.Gausman", "Y.Kikuchi" );
+leaderTeam34 = new Array( "SEA", "NYA", "CHA", "OAA", "BAA", "CLA", "DEA", "NYA", "TOA", "TOA" );
+leaderData34 = new Array( "34", "33", "32", "32", "31", "31", "31", "31", "31", "31" );
 
-leaderName35 = new Array( "L.Castillo", "C.Rodon", "K.Gausman", "Y.Kikuchi", "M.Wacha", "", "", "", "", "" );
-leaderTeam35 = new Array( "SEA", "NYA", "TOA", "TOA", "TOA", "", "", "", "", "" );
-leaderData35 = new Array( "2", "1", "1", "1", "1", "", "", "", "", "" );
+leaderName35 = new Array( "G.Crochet", "L.Allen", "T.Bibee", "A.Abbott", "L.Castillo", "M.Wacha", "F.Valdez", "B.Miller", "L.Webb", "S.Burke" );
+leaderTeam35 = new Array( "CHA", "CLA", "CLA", "***", "SEA", "TOA", "NYA", "SEA", "SEA", "CHA" );
+leaderData35 = new Array( "3", "3", "3", "3", "3", "3", "2", "2", "2", "1" );
 
-leaderName36 = new Array( "E.Diaz", "T.Megill", "J.Hoffman", "M.Vasil", "A.Uribe", "J.Topa", "J.Duran", "S.Dominguez", "C.Sands", "C.Smith" );
-leaderTeam36 = new Array( "SEA", "BAA", "TOA", "CHA", "DEA", "MNA", "NYA", "KCA", "MNA", "CLA" );
-leaderData36 = new Array( "13", "10", "10", "9", "9", "9", "9", "8", "8", "7" );
+leaderName36 = new Array( "J.Hoffman", "A.Chapman", "E.Diaz", "J.Duran", "S.Dominguez", "C.Smith", "C.Estevez", "M.Vasil", "T.Megill", "J.Topa" );
+leaderTeam36 = new Array( "TOA", "BOA", "SEA", "NYA", "KCA", "CLA", "***", "CHA", "BAA", "MNA" );
+leaderData36 = new Array( "59", "57", "54", "52", "51", "50", "48", "41", "38", "36" );
 
-leaderName37 = new Array( "T.Megill", "E.Diaz", "J.Duran", "J.Hoffman", "A.Chapman", "A.Uribe", "S.Dominguez", "C.Smith", "M.Miller", "J.Adam" );
-leaderTeam37 = new Array( "BAA", "SEA", "NYA", "TOA", "BOA", "DEA", "KCA", "CLA", "OAA", "CHA" );
-leaderData37 = new Array( "10", "9", "8", "6", "5", "5", "5", "4", "4", "3" );
+leaderName37 = new Array( "A.Chapman", "E.Diaz", "J.Duran", "J.Hoffman", "C.Estevez", "M.Miller", "S.Dominguez", "M.Vasil", "T.Megill", "C.Smith" );
+leaderTeam37 = new Array( "BOA", "SEA", "NYA", "TOA", "***", "OAA", "KCA", "CHA", "BAA", "CLA" );
+leaderData37 = new Array( "44", "42", "38", "36", "32", "28", "26", "22", "20", "19" );
 
-leaderName38 = new Array( "A.Chapman", "J.Adam", "A.Saalfrank", "J.Dreyer", "A.Uribe", "S.Dominguez", "T.Megill", "E.Diaz", "J.Duran", "J.Hoffman" );
-leaderTeam38 = new Array( "BOA", "CHA", "CLA", "DEA", "DEA", "KCA", "BAA", "SEA", "NYA", "TOA" );
-leaderData38 = new Array( "1.000", "1.000", "1.000", "1.000", "1.000", "1.000", ".909", ".900", ".889", ".857" );
+leaderName38 = new Array( "A.Chapman", "E.Diaz", "J.Dreyer", "J.Duran", "S.Dominguez", "J.Adam", "M.Miller", "M.Vasil", "J.Hoffman", "T.Megill" );
+leaderTeam38 = new Array( "BOA", "SEA", "DEA", "NYA", "KCA", "CHA", "OAA", "CHA", "TOA", "BAA" );
+leaderData38 = new Array( ".957", ".894", ".875", ".864", ".839", ".824", ".824", ".815", ".766", ".714" );
 
-leaderName39 = new Array( "C.Rodon", "", "", "", "", "", "", "", "", "" );
-leaderTeam39 = new Array( "NYA", "", "", "", "", "", "", "", "", "" );
-leaderData39 = new Array( "1", "", "", "", "", "", "", "", "", "" );
+leaderName39 = new Array( "D.Cease", "G.Crochet", "L.Allen", "H.Dobbins", "T.Skubal", "C.Rodon", "F.Valdez", "L.Webb", "M.McGreevy", "" );
+leaderTeam39 = new Array( "CHA", "CHA", "CLA", "DEA", "DEA", "NYA", "NYA", "SEA", "TOA", "" );
+leaderData39 = new Array( "1", "1", "1", "1", "1", "1", "1", "1", "1", "" );
 
-leaderName40 = new Array( "G.Crochet", "D.Cease", "G.Kirby", "E.Rodriguez", "L.Webb", "F.Valdez", "M.Spence", "S.Gray", "L.Gilbert", "C.Mize" );
-leaderTeam40 = new Array( "CHA", "CHA", "SEA", "BAA", "SEA", "NYA", "OAA", "OAA", "SEA", "DEA" );
-leaderData40 = new Array( "49", "46", "45", "42", "42", "41", "41", "39", "39", "38" );
+leaderName40 = new Array( "L.Webb", "S.Gray", "C.Rea", "E.Rodriguez", "G.Crochet", "F.Valdez", "T.Bibee", "L.Castillo", "C.Povich", "Y.Kikuchi" );
+leaderTeam40 = new Array( "SEA", "OAA", "BOA", "BAA", "CHA", "NYA", "CLA", "SEA", "***", "TOA" );
+leaderData40 = new Array( "208", "205", "202", "201", "186", "186", "185", "182", "175", "175" );
 
-leaderName41 = new Array( "S.Gray", "D.Cease", "G.Crochet", "T.Bradley", "M.Spence", "F.Valdez", "R.Gusto", "S.Bivens", "G.Kirby", "E.Rodriguez" );
-leaderTeam41 = new Array( "OAA", "CHA", "CHA", "MNA", "OAA", "NYA", "KCA", "MNA", "SEA", "BAA" );
-leaderData41 = new Array( "32", "28", "27", "27", "27", "25", "23", "21", "21", "20" );
+leaderName41 = new Array( "S.Gray", "E.Rodriguez", "C.Rea", "F.Valdez", "G.Crochet", "C.Povich", "B.Ober", "C.Rodon", "L.Castillo", "T.Bibee" );
+leaderTeam41 = new Array( "OAA", "BAA", "BOA", "NYA", "CHA", "***", "MNA", "NYA", "SEA", "CLA" );
+leaderData41 = new Array( "120", "112", "107", "105", "100", "100", "97", "93", "91", "87" );
 
-leaderName42 = new Array( "S.Gray", "D.Cease", "G.Crochet", "T.Bradley", "M.Spence", "F.Valdez", "R.Gusto", "G.Kirby", "S.Bivens", "S.Burke" );
-leaderTeam42 = new Array( "OAA", "CHA", "CHA", "MNA", "OAA", "NYA", "KCA", "SEA", "MNA", "CHA" );
-leaderData42 = new Array( "32", "27", "27", "26", "26", "24", "23", "21", "20", "19" );
+leaderName42 = new Array( "S.Gray", "E.Rodriguez", "F.Valdez", "C.Rea", "B.Ober", "C.Povich", "G.Crochet", "C.Rodon", "L.Castillo", "A.Heaney" );
+leaderTeam42 = new Array( "OAA", "BAA", "NYA", "BOA", "MNA", "***", "CHA", "NYA", "SEA", "LAA" );
+leaderData42 = new Array( "116", "109", "100", "96", "93", "91", "90", "88", "87", "84" );
 
-leaderName43 = new Array( "C.Mize", "C.Rodon", "M.Spence", "M.Lorenzen", "D.Cease", "S.Smith", "S.Lugo", "T.Bradley", "B.Bello", "F.Valdez" );
-leaderTeam43 = new Array( "DEA", "NYA", "OAA", "LAA", "CHA", "CHA", "KCA", "MNA", "NYA", "NYA" );
-leaderData43 = new Array( "10", "10", "10", "9", "8", "8", "8", "8", "8", "8" );
+leaderName43 = new Array( "S.Gray", "C.Mize", "A.Heaney", "C.Rodon", "K.Hendricks", "B.Woo", "J.Taillon", "G.Crochet", "S.Alcantara", "C.Rea" );
+leaderTeam43 = new Array( "OAA", "DEA", "LAA", "NYA", "LAA", "SEA", "BAA", "CHA", "BAA", "BOA" );
+leaderData43 = new Array( "38", "36", "32", "32", "31", "31", "30", "29", "27", "27" );
 
-leaderName44 = new Array( "J.Cantillo", "G.Williams", "J.Kochanowicz", "C.Povich", "T.Glasnow", "S.Smith", "M.Perez", "C.Morton", "C.Rodon", "C.Schlittler" );
-leaderTeam44 = new Array( "CLA", "CLA", "OAA", "MNA", "BAA", "CHA", "CLA", "LAA", "NYA", "NYA" );
-leaderData44 = new Array( "21", "21", "21", "19", "18", "18", "18", "18", "18", "18" );
+leaderName44 = new Array( "D.Cease", "G.Williams", "C.Rodon", "Y.Kikuchi", "C.Morton", "R.Vasquez", "C.Povich", "F.Valdez", "B.Bello", "C.Bassitt" );
+leaderTeam44 = new Array( "CHA", "CLA", "NYA", "TOA", "LAA", "LAA", "***", "NYA", "NYA", "OAA" );
+leaderData44 = new Array( "89", "89", "87", "80", "78", "78", "72", "70", "69", "69" );
 
-leaderName45 = new Array( "L.Gilbert", "C.Rodon", "J.Cantillo", "T.Skubal", "D.Cease", "G.Crochet", "L.Webb", "F.Valdez", "C.Sale", "L.Castillo" );
-leaderTeam45 = new Array( "SEA", "NYA", "CLA", "DEA", "CHA", "CHA", "SEA", "NYA", "BOA", "SEA" );
-leaderData45 = new Array( "49", "48", "47", "47", "46", "46", "45", "43", "42", "41" );
+leaderName45 = new Array( "G.Crochet", "T.Skubal", "D.Cease", "L.Webb", "C.Rodon", "B.Woo", "K.Gausman", "F.Valdez", "S.Gray", "J.Ryan" );
+leaderTeam45 = new Array( "CHA", "DEA", "CHA", "SEA", "NYA", "SEA", "TOA", "NYA", "OAA", "MNA" );
+leaderData45 = new Array( "244", "229", "223", "221", "200", "193", "191", "190", "190", "187" );
 
-leaderName46 = new Array( "C.Povich", "Y.Kikuchi", "T.Scott", "T.Skubal", "L.Erceg", "B.Falter", "L.Bachar", "F.Cruz", "N.Eovaldi", "G.Crochet" );
-leaderTeam46 = new Array( "MNA", "TOA", "BAA", "DEA", "KCA", "LAA", "BAA", "BAA", "BOA", "CHA" );
-leaderData46 = new Array( "4", "4", "3", "3", "3", "3", "2", "2", "2", "2" );
+leaderName46 = new Array( "F.Valdez", "B.Falter", "C.Povich", "Y.Kikuchi", "L.Evans", "C.Estevez", "M.Lorenzen", "S.Bivens", "A.Houser", "S.Alcantara" );
+leaderTeam46 = new Array( "NYA", "LAA", "***", "TOA", "***", "***", "LAA", "MNA", "OAA", "BAA" );
+leaderData46 = new Array( "11", "10", "10", "10", "9", "8", "8", "8", "8", "7" );
 
-leaderName47 = new Array( "C.Bassitt", "T.Glasnow", "E.Rodriguez", "D.Martin", "E.Uceta", "B.Burke", "T.Bradley", "A.Houser", "M.Miller", "K.Gausman" );
-leaderTeam47 = new Array( "OAA", "BAA", "BAA", "CHA", "CLA", "LAA", "MNA", "OAA", "OAA", "TOA" );
-leaderData47 = new Array( "3", "1", "1", "1", "1", "1", "1", "1", "1", "1" );
+leaderName47 = new Array( "C.Schmidt", "G.Crochet", "M.Meyer", "C.Smith", "E.Uceta", "C.Bassitt", "T.Glasnow", "M.Festa", "M.Vasil", "A.Civale" );
+leaderTeam47 = new Array( "NYA", "CHA", "BAA", "CLA", "***", "OAA", "BAA", "CHA", "CHA", "CLA" );
+leaderData47 = new Array( "6", "4", "3", "3", "3", "3", "2", "2", "2", "2" );
 
-leaderName48 = new Array( "J.Taillon", "N.Pivetta", "D.Cease", "G.Crochet", "D.Martin", "G.Williams", "C.Mize", "R.Olson", "D.Rasmussen", "N.Cameron" );
-leaderTeam48 = new Array( "BAA", "BOA", "CHA", "CHA", "CHA", "CLA", "DEA", "DEA", "DEA", "KCA" );
-leaderData48 = new Array( "1.00", "1.00", "1.00", "1.00", "1.00", "1.00", "1.00", "1.00", "1.00", "1.00" );
+leaderName48 = new Array( "G.Crochet", "T.Bibee", "G.Williams", "T.Skubal", "C.Rodon", "B.Woo", "K.Gausman", "D.Cease", "S.Gray", "J.Ryan" );
+leaderTeam48 = new Array( "CHA", "CLA", "CLA", "DEA", "NYA", "SEA", "TOA", "CHA", "OAA", "MNA" );
+leaderData48 = new Array( "1.00", "1.00", "1.00", "1.00", "1.00", "1.00", "1.00", ".88", ".83", ".80" );
 
-leaderName49 = new Array( "K.Hendricks", "C.Sale", "S.Smith", "S.Alcantara", "M.Vasil", "R.Henriquez", "R.Vasquez", "J.Ryan", "D.Pomeranz", "C.Martin" );
-leaderTeam49 = new Array( "LAA", "BOA", "CHA", "BAA", "CHA", "DEA", "LAA", "MNA", "LAA", "NYA" );
-leaderData49 = new Array( "10", "8", "8", "7", "7", "7", "7", "7", "6", "6" );
+leaderName49 = new Array( "S.Alcantara", "K.Hendricks", "W.Buehler", "C.Sale", "J.Ryan", "B.Miller", "R.Henriquez", "R.Vasquez", "B.Bello", "F.Valdez" );
+leaderTeam49 = new Array( "BAA", "LAA", "BOA", "BOA", "MNA", "SEA", "DEA", "LAA", "NYA", "NYA" );
+leaderData49 = new Array( "44", "32", "26", "26", "25", "25", "24", "22", "20", "20" );
 
-leaderName50 = new Array( "E.Rodriguez", "C.Bassitt", "C.Rodon", "D.Martin", "D.Cease", "S.Alcantara", "J.Ryan", "C.Schlittler", "L.Gilbert", "L.Webb" );
-leaderTeam50 = new Array( "BAA", "OAA", "NYA", "CHA", "CHA", "BAA", "MNA", "NYA", "SEA", "SEA" );
-leaderData50 = new Array( ".20", ".29", ".50", ".60", ".67", ".70", ".70", ".71", ".71", ".71" );
+leaderName50 = new Array( "L.Webb", "E.Rodriguez", "C.Bassitt", "S.Burke", "C.Rodon", "G.Crochet", "J.Wentz", "B.Hurter", "E.Diaz", "M.Vasil" );
+leaderTeam50 = new Array( "SEA", "BAA", "OAA", "CHA", "NYA", "CHA", "CHA", "LAA", "SEA", "CHA" );
+leaderData50 = new Array( ".62", ".63", ".68", ".71", ".71", ".71", ".71", ".71", ".71", ".73" );
 
-leaderName51 = new Array( "D.Rasmussen", "C.Mize", "", "", "", "", "", "", "", "" );
-leaderTeam51 = new Array( "DEA", "DEA", "", "", "", "", "", "", "", "" );
-leaderData51 = new Array( ".500", ".250", "", "", "", "", "", "", "", "" );
+leaderName51 = new Array( "", "", "", "", "", "", "", "", "", "" );
+leaderTeam51 = new Array( "", "", "", "", "", "", "", "", "", "" );
+leaderData51 = new Array( "", "", "", "", "", "", "", "", "", "" );
 
 leaderName52 = new Array( "", "", "", "", "", "", "", "", "", "" );
 leaderTeam52 = new Array( "", "", "", "", "", "", "", "", "", "" );
 leaderData52 = new Array( "", "", "", "", "", "", "", "", "", "" );
 
-leaderName53 = new Array( "N.Pivetta", "T.Rogers", "D.Rasmussen", "M.Perez", "J.Ryan", "J.Taillon", "Q.Priester", "B.Woo", "J.Cantillo", "G.Williams" );
-leaderTeam53 = new Array( "BOA", "BAA", "DEA", "CLA", "MNA", "BAA", "KCA", "SEA", "CLA", "CLA" );
-leaderData53 = new Array( " 4.2", " 4.5", " 4.5", " 4.5", " 5.0", " 5.4", " 5.5", " 5.6", " 6.1", " 6.3" );
+leaderName53 = new Array( "J.Ryan", "B.Woo", "G.Williams", "N.Pivetta", "T.Skubal", "C.Rodon", "M.Wacha", "K.Gausman", "G.Crochet", "D.Cease" );
+leaderTeam53 = new Array( "MNA", "SEA", "CLA", "BOA", "DEA", "NYA", "TOA", "TOA", "CHA", "CHA" );
+leaderData53 = new Array( " 6.2", " 6.5", " 6.6", " 6.9", " 7.0", " 7.3", " 7.7", " 7.8", " 7.8", " 8.0" );
 
-leaderName54 = new Array( "K.Allard", "T.Sugano", "C.Sale", "L.Gilbert", "N.Eovaldi", "B.Woo", "G.Kirby", "J.Taillon", "J.Ryan", "K.Hendricks" );
-leaderTeam54 = new Array( "CLA", "OAA", "BOA", "SEA", "BOA", "SEA", "SEA", "BAA", "MNA", "LAA" );
-leaderData54 = new Array( " 0.3", " 0.5", " 1.4", " 1.7", " 1.8", " 1.9", " 1.9", " 1.9", " 1.9", " 2.0" );
+leaderName54 = new Array( "S.Gray", "T.Skubal", "M.Wacha", "G.Crochet", "B.Woo", "T.Bibee", "L.Webb", "K.Gausman", "J.Ryan", "N.Pivetta" );
+leaderTeam54 = new Array( "OAA", "DEA", "TOA", "CHA", "SEA", "CLA", "SEA", "TOA", "MNA", "BOA" );
+leaderData54 = new Array( " 1.9", " 1.9", " 2.1", " 2.2", " 2.2", " 2.6", " 2.6", " 2.7", " 2.9", " 3.0" );
 
-leaderName55 = new Array( "J.Cantillo", "D.Cease", "T.Skubal", "G.Crochet", "L.Gilbert", "L.Webb", "C.Rodon", "C.Sale", "G.Williams", "F.Valdez" );
-leaderTeam55 = new Array( "CLA", "CHA", "DEA", "CHA", "SEA", "SEA", "NYA", "BOA", "CLA", "NYA" );
-leaderData55 = new Array( "12.0", "11.8", "11.3", "11.0", "10.7", "10.6", "10.3", "10.1", "10.1", " 9.8" );
+leaderName55 = new Array( "D.Cease", "G.Crochet", "T.Skubal", "S.Gray", "J.Ryan", "L.Webb", "C.Rodon", "Y.Kikuchi", "B.Woo", "G.Williams" );
+leaderTeam55 = new Array( "CHA", "CHA", "DEA", "OAA", "MNA", "SEA", "NYA", "TOA", "SEA", "CLA" );
+leaderData55 = new Array( "11.4", "10.3", "10.2", "10.1", " 9.9", " 9.8", " 9.0", " 9.0", " 8.9", " 8.7" );
 
-leaderName56 = new Array( "J.Cantillo", "T.Skubal", "C.Bassitt", "N.Pivetta", "B.Lively", "M.Vasil", "M.Perez", "K.Allard", "Q.Priester", "C.Schlittler" );
-leaderTeam56 = new Array( "CLA", "DEA", "OAA", "BOA", "CLA", "CHA", "CLA", "CLA", "KCA", "NYA" );
-leaderData56 = new Array( " 0.00", " 0.00", " 0.00", " 0.22", " 0.28", " 0.30", " 0.50", " 0.52", " 0.57", " 0.58" );
+leaderName56 = new Array( "L.Webb", "Y.Kikuchi", "T.Skubal", "M.Wacha", "C.Bassitt", "K.Gausman", "N.Pivetta", "L.Castillo", "F.Valdez", "D.Cease" );
+leaderTeam56 = new Array( "SEA", "TOA", "DEA", "TOA", "OAA", "TOA", "BOA", "SEA", "NYA", "CHA" );
+leaderData56 = new Array( " 0.58", " 0.82", " 0.89", " 0.90", " 0.91", " 0.91", " 1.05", " 1.10", " 1.12", " 1.13" );
 
