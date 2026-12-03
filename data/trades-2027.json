@@ -1,7 +1,7 @@
 [
   {
     "leftDate": "12/3/2026",
-    "rightDate": "",
+    "rightDate": "12/1/2026",
     "phase": "",
     "teams": [
       {
@@ -15,14 +15,7 @@
         "items": [
           "BAA DP (7th)"
         ]
-      }
-    ]
-  },
-  {
-    "leftDate": "12/1/2026",
-    "rightDate": "",
-    "phase": "",
-    "teams": [
+      },
       {
         "name": "Royals",
         "items": [
