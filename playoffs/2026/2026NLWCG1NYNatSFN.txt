@@ -1,0 +1,140 @@
+[1]BOXSCORE: 2026 New York (NL) Mets At 2026 San Francisco Giants      9/30/2025
+Updated W/L Records: New York (NL)(0-1) San Francisco(1-0)
+
+[1]  Mets               AB  R  H RBI AVG     Giants             AB  R  H RBI AVG
+  N.Castellanos RF    2  0  1  0 .500     R.Arozarena LF      4  0  0  0 .000  
+C-T.Taylor PH,RF      2  0  1  1 .500     M.Ozuna DH          4  1  1  2 .250  
+  C.Bellinger LF      5  0  0  0 .000     B.Harper 1B         4  1  0  1 .000  
+  J.Altuve DH         4  0  1  0 .250     M.Machado 3B        3  1  1  0 .333  
+  J.McNeil 2B         5  0  2  0 .400     W.Adames SS         4  1  2  3 .500  
+  R.O'Hearn 1B        5  0  1  0 .200     J.Lee CF            3  0  0  0 .000  
+  B.Baty 3B           5  0  0  0 .000     L.Torrens C         2  0  0  0 .000  
+  B.Naylor C          2  0  0  0 .000   A-M.Yastrzemski PH    1  0  0  0 .000  
+D-L.Robert PH,CF      1  0  0  0 .000   B-P.Bailey C          1  0  0  0 .000  
+  E.Carter CF         3  1  0  0 .000     M.Semien 2B         2  1  0  0 .000  
+E-F.Alvarez C         0  0  0  0 ----     H.Ramos RF          4  1  2  0 .500  
+  T.Walls SS          3  2  2  2 .667                                          
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      37  3  8  3                 Totals      32  6  6  6
+
+A-Pinch Hit For Torrens In 6th Inning
+B-Subbed Defensively (C ) For Yastrzemski In 7th Inning
+C-Pinch Hit For Castellanos In 7th Inning
+D-Pinch Hit For Naylor In 9th Inning
+E-Subbed Defensively (C ) For Carter In 9th Inning
+
+Mets............ 0 0 1  0 0 0  2 0 0  0 -  3  8  0
+Giants.......... 0 0 3  0 0 0  0 0 0  3 -  6  6  1
+
+[1]Mets (0-1)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+D.Peterson                   5 1/3   3   3   3   4   5   0   5.06  A1 C6
+P.Maton                      1 2/3   0   0   0   0   1   0   0.00  C7 D2
+S.Matz                       1 2/3   2   0   0   0   0   0   0.00  D3 E1
+M.Kelly LOSS(0-1)            0 1/3   1   3   3   1   0   1  81.00  E2
+[1]Totals                    9       6   6   6   5   6   1
+
+[1]Giants (1-0)             IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+Z.Wheeler                    6 2/3   5   3   3   3  11   1   4.05  A1 C9
+T.Rogers BS(1st)             1 1/3   3   0   0   0   0   0   0.00  D1 D6
+C.Doval                      0 1/3   0   0   0   1   1   0   0.00  D7 D9
+T.Phillips WIN(1-0)          1 2/3   0   0   0   1   2   0   0.00  E1
+[1]Totals                   10       8   3   3   5  14   1
+
+ATTENDANCE- 38,722 DATE- Tuesday, September 30th 2025 TIME- Night 
+UMPIRES- Paul Emmel, Andy Fletcher, Mike Muchlinski, Jansen Visconti
+T- 2:54
+LEFT ON BASE- Mets: 9  Giants: 8
+DOUBLE PLAYS- Mets: 0  Giants: 2
+ERRORS- M.Machado
+DOUBLES- N.Castellanos(1st), T.Walls(1st), M.Ozuna(1st), W.Adames(1st)
+HOME RUNS- T.Walls(1st), W.Adames(1st)
+RBIs- T.Taylor(1st), T.Walls-2(2nd), M.Ozuna-2(2nd), B.Harper(1st),
+      W.Adames-3(3rd)
+STOLEN BASES- E.Carter(1st)
+SACRIFICE HITS- J.Lee
+WALKS- N.Castellanos, J.Altuve, B.Naylor, E.Carter, T.Walls, M.Ozuna, B.Harper,
+       M.Machado, M.Semien-2
+HIT BY PITCH- R.Arozarena, M.Machado, W.Adames
+STRIKE OUTS- C.Bellinger, J.Altuve, J.McNeil-2, R.O'Hearn-2, B.Baty-4, B.Naylor,
+             L.Robert, E.Carter-2, M.Machado, W.Adames-2, L.Torrens,
+             M.Yastrzemski, H.Ramos
+GIDP- B.Baty, T.Walls
+BALKS- C.Doval
+WILD PITCHES- T.Phillips
+2-out RBI- T.Walls, T.Taylor
+RLISP 2-out- J.McNeil, R.O'Hearn, M.Semien-2, J.Lee, C.Bellinger, M.Ozuna,
+             B.Baty
+TEAM RISP- Mets: 1 for 11  Giants: 2 for 8
+
+Zack Wheeler reeled off a total of 11 strikeouts and shortstop Willy Adames
+cracked a homer and had 3 RBI at Oracle Park where the San Francisco Giants
+beat the New York (NL) Mets in 10 innings 6 to 3.
+
+The game was deadlocked at 3 after nine full innings.  San Francisco won it in
+the 10th inning.  Bryce Harper led off and started the rally when he drew a
+walk.  Manny Machado followed and he was hit by a pitch.  Adames then smacked
+a three-run homer giving San Francisco the win much to the delight of the
+home town crowd.  San Francisco finished with just 6 hits in the victory.
+
+The victory went to Tyler Phillips(1-0) who went 1 and 2/3 innings, allowing
+no runs. Michael Kelly(0-1) took the loss in relief.  He allowed 1 hit and 1
+walk in 1/3 of an inning.
+[2]
+[1]SCORESHEET: 2026 New York (NL) Mets at 2026 San Francisco Giants
+N.Castel-A1  A1:Do      B1:G/43    *6*:W>b1   D1:Si>2#   E1:P/6
+T.Taylor-D1                                              
+                                                         
+C.Bellin-A1  A2:F/7     B2:K       C2:F/9     D2:G/63    E2:G/31
+                                                         
+                                                         
+J.Altuve-A1  A3:G/53    *4*:Si     C3:K       *8*:F/8    *10*:W>b1
+                                                         
+                                                         
+J.McNeil-A1  A4:K       B4:K       C4:Si>12   D4:Si      E4:WP>12
+                                                         G/3>23
+                                                         
+R.O'Hear-A1  *2*:G/43   B5:Force/  C5:K       D5:Si>12   E5:K
+                        46>1o b1                         
+                                                         
+B.Baty-A1    A6:K       B6:K       *7*:K      D6:G-DP/4  E6:K
+                                              63>1o      
+                                                         
+B.Naylor-A1  A7:G/53    *5*:W>b1   C7:K       *9*:K
+L.Robert-D7                                   
+                                              
+E.Carter-A1  *3*:K      B8:K       C8:W>b1    D8:E/5
+F.Alvare-E3                                   
+                                              
+T.Walls-A1   A9:HR>b#   B9:G-DP/3  C9:Do>1#   D9:Bk>12
+                        63>1o                 SB>23 W>b
+                                              1
+
+R.Arozar-A1  A1:G/43    B1:L/6     *5*:F/8    D1:G/43    E1:HBP>12
+                                                         
+                                                         
+M.Ozuna-A1   A2:W>b1    B2:Do>3#   C2:F/7     D2:G/43    E2:G/63
+                        1#                               
+                                                         
+B.Harper-A1  A3:L/4     B3:G/53>3  C3:L/4     *8*:F/9    *10*:W>b1
+                        #                                
+                                                         
+M.Machad-A1  A4:K       B4:Si      *6*:W>b1   D4:F/7     E4:HBP>12
+                                                         
+                                                         
+W.Adames-A1  *2*:K      B5:K       C5:HBP>12  D5:Do      E5:HR>2#
+                                                         1# b#
+                                                         
+J.Lee-A1     A6:F/7     *4*:G/53   C6:Sac/34  D6:G/53
+                                   >23 12     
+                                              
+L.Torren-A1  A7:L/6     B7:K       C7:K       *9*:G/53
+M.Yastrz-C7                                   
+P.Bailey-C9                                   
+M.Semien-A1  *3*:W>b1   B8:W>b1    C8:G/63    D8:F/9
+                                              
+                                              
+H.Ramos-A1   A9:Si>13   B9:K       *7*:G/63   D9:Si
+                                              
+                                              
+
+

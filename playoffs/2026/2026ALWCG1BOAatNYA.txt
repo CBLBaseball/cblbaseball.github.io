@@ -1,0 +1,144 @@
+[1]BOXSCORE: 2026 Boston Red Sox At 2026 New York (AL) Yankees         9/30/2025
+Updated W/L Records: Boston(1-0) New York (AL)(0-1)
+
+[1]  Red Sox            AB  R  H RBI AVG     Yankees            AB  R  H RBI AVG
+  J.Duran LF          4  1  1  0 .250     T.Friedl CF         3  0  0  0 .000  
+  R.Gonzalez 2B       4  0  1  1 .250     A.Judge RF          3  0  0  0 .000  
+D-N.Eaton PR          0  0  0  0 ----     J.Aranda 1B         4  0  0  0 .000  
+F-J.Sanoja 2B         0  0  0  0 ----     B.Rice C            2  0  1  0 .500  
+  R.Refsnyder RF      2  0  0  1 .000   I-A.Wells C           1  0  0  0 .000  
+E-W.Abreu PH,RF       1  0  0  0 .000     G.Stanton DH        2  0  0  0 .000  
+  R.Devers DH         3  0  1  0 .333   C-D.Canzone PH,DH     1  0  0  0 .000  
+  J.Burger 1B         4  0  0  0 .000   K-Z.Short PH          1  0  0  0 .000  
+  C.Correa 3B         4  0  0  0 .000     J.Chisholm 2B,3B    4  0  0  0 .000  
+  A.Jackson C         2  0  0  0 .000     A.Barger 3B         2  0  0  0 .000  
+A-R.Anthony PH        1  0  0  0 .000   G-G.Torres PH,2B      0  1  0  0 ----  
+B-C.Narvaez C         1  0  0  0 .000     A.Volpe SS          3  0  1  0 .333  
+  M.Betts SS          2  0  0  0 .000     J.Dominguez LF      2  0  0  0 .000  
+  C.Rafaela CF        2  1  0  0 .000   H-I.Herrera PH        1  0  0  0 .000  
+                                        J-D.Waters LF         0  0  0  0 ----  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      30  2  3  2                 Totals      29  1  2  0
+
+A-Pinch Hit For Jackson In 7th Inning
+B-Subbed Defensively (C ) For Anthony In 7th Inning
+C-Pinch Hit For Stanton In 7th Inning
+D-Pinch Ran For Gonzalez In 8th Inning
+E-Pinch Hit For Refsnyder In 8th Inning
+F-Subbed Defensively (2B) For Eaton In 8th Inning
+G-Pinch Hit For Barger In 8th Inning
+H-Pinch Hit For Dominguez In 8th Inning
+I-Subbed Defensively (C ) For Rice In 9th Inning
+J-Subbed Defensively (LF) For Herrera In 9th Inning
+K-Pinch Hit For Canzone In 9th Inning
+
+Red Sox......... 1 0 0  0 0 0  0 1 0  -  2  3  1
+Yankees......... 0 0 0  0 0 0  0 1 0  -  1  2  1
+
+[1]Red Sox (1-0)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+N.Eovaldi WIN(1-0)           7       1   0   0   1   9   0   0.00  A1 C6
+S.Okert HOLD(1st)            1       1   1   1   1   2   0   9.00  C7 D3
+A.Chapman SAVE(1st)          1       0   0   0   0   2   0   0.00  D4
+[1]Totals                    9       2   1   1   2  13   0
+
+[1]Yankees (0-1)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+C.Rodon LOSS(0-1)            6       2   1   1   1   6   0   1.50  A1 C4
+C.Martin                     1       0   0   0   0   3   0   0.00  C5 C7
+J.Romero                     0 2/3   1   1   1   1   1   0  13.50  C8 D2
+T.Clarke                     0 1/3   0   0   0   0   0   0   0.00  D3 D3
+T.Walker                     1       0   0   0   1   0   0   0.00  D4
+[1]Totals                    9       3   2   2   3  10   0
+
+ATTENDANCE- 42,362 DATE- Tuesday, September 30th 2025 TIME- Night 
+UMPIRES- Paul Emmel, Andy Fletcher, Mike Muchlinski, Jansen Visconti
+T- 3:01
+LEFT ON BASE- Red Sox: 5  Yankees: 5
+DOUBLE PLAYS- Red Sox: 1  Yankees: 0
+ERRORS- C.Rafaela, J.Chisholm
+DOUBLES- B.Rice(1st)
+RBIs- R.Gonzalez(1st), R.Refsnyder(1st)
+STOLEN BASES- J.Duran(1st), C.Rafaela(1st)
+SACRIFICE FLIES- R.Refsnyder
+WALKS- R.Devers, M.Betts, C.Rafaela, A.Judge, B.Rice
+HIT BY PITCH- T.Friedl, G.Torres
+STRIKE OUTS- J.Duran, R.Gonzalez-2, R.Devers, J.Burger, C.Correa, A.Jackson-2,
+             R.Anthony, C.Rafaela, T.Friedl-2, J.Aranda-4, B.Rice, A.Wells,
+             G.Stanton-2, Z.Short, J.Chisholm, I.Herrera
+GIDP- A.Judge
+WILD PITCHES- N.Eovaldi, S.Okert, C.Martin
+2-out RBI- R.Gonzalez
+RLISP 2-out- A.Barger, A.Volpe, R.Anthony, J.Chisholm, J.Aranda
+TEAM RISP- Red Sox: 1 for 4  Yankees: 0 for 8
+IBB- A.Judge (by S.Okert, 8th inning)
+
+Nathan Eovaldi took a no-hitter into the 7th inning at Yankee Stadium as the
+Boston Red Sox beat the New York (AL) Yankees by the count of 2 to
+1.
+
+Eovaldi(1-0) was simply too much for the New York (AL) batters.  He didn't
+give up much, just 1 hit and 1 walk in 7 innings.  Eovaldi mowed down 9 New
+York (AL) batters.  The right-handed Eovaldi lost his no-hit bid when Ben
+Rice doubled with one out in the 7th inning.  Aroldis Chapman pitched a
+perfect ninth to earn his 1st save.  
+
+Carlos Rodon(0-1) was the losing pitcher.  He surrendered only 1 run and 2
+hits in 6 innings.
+[2]
+[1]SCORESHEET: 2026 Boston Red Sox at 2026 New York (AL) Yankees
+J.Duran-A1   A1:Si      B1:F/8     *6*:G/53   D1:SB>12
+                                              K
+                                              
+R.Gonzal-A1  A2:SB>12   B2:K       C2:K       D2:Si>2#
+N.Eaton-D3   G/3>23                           
+J.Sanoja-D4                                   
+R.Refsny-A1  A3:SF/7>3  B3:FO/2    C3:G/63    D3:F/8
+W.Abreu-D3   #                                
+                                              
+R.Devers-A1  A4:G/13    *4*:K      *7*:Si     *9*:W>b1
+                                              
+                                              
+J.Burger-A1  *2*:F/8    B5:L/5     C5:K       D5:P/6
+                                              
+                                              
+C.Correa-A1  A6:E/4     B6:L/6     C6:K       D6:F/8
+                                              
+                                              
+A.Jackso-A1  A7:K       *5*:K      C7:WP>12   D7:G/63
+R.Anthon-C7                        K          
+C.Narvae-C8                                   
+M.Betts-A1   A8:L/5     B8:F/9     *8*:W>b1
+                                   
+                                   
+C.Rafael-A1  *3*:W>b1   B9:K       C9:Force/
+                                   64>1o b1
+                                   
+
+T.Friedl-A1  A1:K       B1:K       C1:HBP     D1:WP>3#
+                                              12 F/7
+                                              
+A.Judge-A1   A2:G/63    *4*:G/63   C2:G-DP/6  D2:IW>b1
+                                   43>1o      
+                                              
+J.Aranda-A1  A3:K       B3:K       *7*:K      D3:K
+                                              
+                                              
+B.Rice-A1    *2*:W>b1   B4:K       C4:Do      *9*:K
+A.Wells-D4                                    
+                                              
+G.Stanto-A1  A5:K       *5*:K      C5:G/63    D5:K
+D.Canzon-C5                                   
+Z.Short-D5                                    
+J.Chisho-A1  A6:K       B6:E/8>b2  C6:F/8     D6:F/9
+                                              
+                                              
+A.Barger-A1  A7:WP>12   B7:G/63    *8*:HBP
+G.Torres-C7  G/63                  
+                                   
+A.Volpe-A1   *3*:G/53   B8:G/43    C8:Si>13
+                                   
+                                   
+J.Doming-A1  A9:L/4     *6*:L/4    C9:K
+I.Herrer-C9                        
+D.Waters-D4                        
+
+

@@ -1,0 +1,134 @@
+[1]BOXSCORE: 2026 New York (NL) Mets At 2026 San Francisco Giants      10/1/2025
+Updated W/L Records: New York (NL)(1-1) San Francisco(1-1)
+
+[1]  Mets               AB  R  H RBI AVG     Giants             AB  R  H RBI AVG
+  N.Castellanos RF    4  2  2  1 .500     J.Lee CF            3  0  0  0 .000  
+B-T.Taylor RF         1  0  0  0 .333     H.Ramos DH          5  0  0  0 .222  
+  C.Bellinger LF      5  0  1  0 .100     B.Harper 1B         4  0  1  0 .125  
+  J.Altuve DH         4  1  1  2 .250     M.Machado 3B        3  0  2  0 .500  
+  R.O'Hearn 1B        3  0  1  0 .250     M.Yastrzemski RF    3  1  1  0 .250  
+  B.Baty 3B           4  1  2  0 .222     W.Adames SS         3  1  1  2 .429  
+C-S.Espinal 3B        0  0  0  0 ----     R.Arozarena LF      3  0  0  0 .000  
+  J.McNeil 2B         4  1  2  1 .444     P.Bailey C          3  0  0  0 .000  
+D-M.Rojas 2B          0  0  0  0 ----   F-M.Ozuna PH          1  0  0  0 .200  
+  J.Iglesias SS       4  1  1  0 .250   G-L.Torrens C         0  0  0  0 .000  
+E-T.Walls SS          0  0  0  0 .667     M.Semien 2B         4  0  0  0 .000  
+  E.Carter CF         3  0  1  0 .167                                          
+A-L.Robert PH,CF      1  0  0  0 .000                                          
+  F.Alvarez C         4  1  1  3 .250                                          
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      37  7 12  7                 Totals      32  2  5  2
+
+A-Pinch Hit For Carter In 8th Inning
+B-Subbed Defensively (RF) For Castellanos In 8th Inning
+C-Subbed Defensively (3B) For Baty In 8th Inning
+D-Subbed Defensively (2B) For McNeil In 8th Inning
+E-Subbed Defensively (SS) For Iglesias In 8th Inning
+F-Pinch Hit For Bailey In 8th Inning
+G-Subbed Defensively (C ) For Ozuna In 9th Inning
+
+Mets............ 2 1 1  0 0 3  0 0 0  -  7 12  0
+Giants.......... 0 0 0  0 0 2  0 0 0  -  2  5  0
+
+[1]Mets (1-1)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+F.Peralta WIN(1-0)           7       4   2   2   5  12   1   2.57  A1 D3
+T.Nance                      1       1   0   0   1   2   0   0.00  D4 D8
+D.Williams                   1       0   0   0   0   1   0   0.00  D9
+[1]Totals                    9       5   2   2   6  15   1
+
+[1]Giants (1-1)             IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+J.Degrom LOSS(0-1)           9      12   7   7   1  12   4   7.00  A1
+[1]Totals                    9      12   7   7   1  12   4
+
+ATTENDANCE- 39,820 DATE- Wednesday, October 1st 2025 TIME- Night 
+UMPIRES- Phil Cuzzi, Tony Randazzo, Alex Tosi, Dan Bellino
+T- 2:32
+LEFT ON BASE- Mets: 4  Giants: 9
+DOUBLE PLAYS- Mets: 0  Giants: 2
+DOUBLES- M.Yastrzemski(1st)
+HOME RUNS- N.Castellanos(1st), J.Altuve(1st), J.McNeil(1st), F.Alvarez(1st),
+           W.Adames(2nd)
+RBIs- N.Castellanos(1st), J.Altuve-2(2nd), J.McNeil(1st), F.Alvarez-3(3rd),
+      W.Adames-2(5th)
+STOLEN BASES- J.Lee(1st)
+WALKS- R.O'Hearn, J.Lee-2, M.Machado, M.Yastrzemski, W.Adames, R.Arozarena
+STRIKE OUTS- T.Taylor, C.Bellinger, R.O'Hearn-2, B.Baty-2, J.McNeil, J.Iglesias,
+             E.Carter-2, L.Robert, F.Alvarez, J.Lee, H.Ramos-3, B.Harper-2,
+             M.Machado, M.Yastrzemski-2, W.Adames, R.Arozarena-2, P.Bailey,
+             M.Semien-2
+GIDP- N.Castellanos, J.Altuve
+2-out RBI- F.Alvarez-3
+RLISP 2-out- W.Adames-2, J.Iglesias-2, M.Semien-2, M.Ozuna
+TEAM RISP- Mets: 2 for 4  Giants: 2 for 9
+
+Freddy Peralta whiffed 12 batters and right fielder Nick Castellanos hit a
+homerun as the New York (NL) Mets outscored the San Francisco Giants 7 to
+2.
+
+Peralta(1-0) had a solid outing for New York (NL).  He went 7 innings and
+surrended up 4 hits and 5 walks.  New York (NL) had 12 hits for the night
+while San Francisco had 5.  
+
+Jacob Degrom(0-1) was tagged with the loss.  He allowed 4 homeruns in 9
+innings of work.  Peralta was pleased with his performance.  He noted, 'I had
+good command of all my pitches.  Just as important, my location was right
+on.'
+[2]
+[1]SCORESHEET: 2026 New York (NL) Mets at 2026 San Francisco Giants
+N.Castel-A1  A1:Si      *3*:HR>b#  C1:G-DP/5  D1:G/43    E1:K
+T.Taylor-D9                        43>1o                 
+                                                         
+C.Bellin-A1  A2:F/7     B2:G/43    *5*:Si     *7*:G/13   E2:K
+                                                         
+                                                         
+J.Altuve-A1  A3:HR>1#   B3:L/6     C3:G-DP/6  D3:F/9
+             b#                    43>1o      
+                                              
+R.O'Hear-A1  A4:K       B4:W>b1    C4:K       D4:Si
+                                              
+                                              
+B.Baty-A1    A5:K       B5:Si>12   *6*:Si     D5:K
+S.Espina-D9                                   
+                                              
+J.McNeil-A1  *2*:HR>b#  B6:Si>23   C6:K       *8*:G/43
+M.Rojas-D9              12                    
+                                              
+J.Iglesi-A1  A7:G/3     B7:K       C7:Si>13   D7:F/8
+T.Walls-D9                                    
+                                              
+E.Carter-A1  A8:K       *4*:Si     C8:K       D8:K
+L.Robert-D8                                   
+                                              
+F.Alvare-A1  A9:F/8     B9:F/8     C9:HR>3#   *9*:K
+                                   1# b#      
+                                              
+
+J.Lee-A1     A1:W>b1    *3*:G/43   *5*:K      D1:W>b1    E1:F/7
+                                                         
+                                                         
+H.Ramos-A1   A2:SB>12   B2:K       C2:G/53    D2:K       E2:G/43
+             K                                           
+                                                         
+B.Harper-A1  A3:Si>23   B3:K       C3:G/31    D3:K
+                                              
+                                              
+M.Machad-A1  A4:W>12 b  *4*:Si     *6*:K      *8*:Si
+             1                                
+                                              
+M.Yastrz-A1  A5:K       B5:W>12 b  C5:Do      D5:K
+                        1                     
+                                              
+W.Adames-A1  A6:G/63    B6:W>23 1  C6:HR>2#   D6:K
+                        2 b1       b#         
+                                              
+R.Arozar-A1  *2*:G/63   B7:K       C7:K       D7:W>12 b
+                                              1
+                                              
+P.Bailey-A1  A8:F/9     B8:K       C8:G/13    D8:Force/
+M.Ozuna-D8                                    64>1o b1
+L.Torren-D9                                   
+M.Semien-A1  A9:G/63    B9:K       *7*:F/7    *9*:K
+                                              
+                                              
+
+

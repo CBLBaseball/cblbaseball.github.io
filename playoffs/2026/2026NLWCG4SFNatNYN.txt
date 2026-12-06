@@ -1,0 +1,123 @@
+[1]BOXSCORE: 2026 San Francisco Giants At 2026 New York (NL) Mets      10/4/2025
+Updated W/L Records: San Francisco(1-3) New York (NL)(3-1)
+
+[1]  Giants             AB  R  H RBI AVG     Mets               AB  R  H RBI AVG
+  J.Lee CF            4  0  1  0 .154     N.Castellanos RF    3  0  1  0 .308  
+  M.Ozuna DH          4  0  0  1 .111   A-T.Taylor RF         0  0  0  0 .333  
+  B.Harper 1B         3  0  1  0 .143     L.Robert CF         4  0  1  0 .300  
+  M.Machado 3B        4  0  0  0 .286     J.Altuve DH         4  0  0  0 .133  
+  M.Yastrzemski RF    3  1  1  0 .200     C.Bellinger LF      3  2  3  0 .250  
+  R.Arozarena LF      4  0  0  0 .000     R.O'Hearn 1B        4  1  1  0 .200  
+  W.Adames SS         4  0  0  0 .214     M.Rojas 2B          3  1  2  4 .667  
+  P.Bailey C          3  0  1  0 .182   B-T.Walls SS          1  0  0  0 .500  
+  M.Semien 2B         3  1  1  0 .091     S.Espinal 3B        4  0  1  0 .333  
+                                          J.Iglesias SS,2B    3  0  0  0 .200  
+                                          F.Alvarez C         3  0  0  0 .125  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      32  2  5  1                 Totals      32  4  9  4
+
+A-Subbed Defensively (RF) For Castellanos In 7th Inning
+B-Subbed Defensively (SS) For Rojas In 7th Inning
+
+Giants.......... 0 0 1  0 0 0  1 0 0  -  2  5  0
+Mets............ 0 1 0  3 0 0  0 0    -  4  9  1
+
+[1]Giants (1-3)             IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+R.Ray LOSS(0-1)              4 2/3   8   4   4   1   6   1   7.71  A1 C4
+G.Cleavinger                 3 1/3   1   0   0   0   8   0   0.00  C5
+[1]Totals                    8       9   4   4   1  14   1
+
+[1]Mets (3-1)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+L.Severino WIN(1-0)          6       2   1   1   2   2   0   1.50  A1 C4
+P.Maton SAVE(1st)            3       3   1   0   0   2   0   0.00  C5
+[1]Totals                    9       5   2   1   2   4   0
+
+ATTENDANCE- 40,445 DATE- Saturday, October 4th 2025 TIME- Night 
+UMPIRES- Sean Barber, Alan Porter, Jim Wolf, Ryan Blakney
+T- 2:43
+LEFT ON BASE- Giants: 5  Mets: 6
+DOUBLE PLAYS- Giants: 1  Mets: 1
+ERRORS- P.Maton
+DOUBLES- M.Semien(1st), N.Castellanos(2nd), L.Robert(1st), C.Bellinger(1st),
+         M.Rojas(1st)
+HOME RUNS- M.Rojas(1st)
+RBIs- M.Ozuna(3rd), M.Rojas-4(4th)
+STOLEN BASES- M.Yastrzemski(1st), W.Adames(1st)
+WALKS- B.Harper, M.Yastrzemski, C.Bellinger
+HIT BY PITCH- T.Taylor
+STRIKE OUTS- B.Harper, R.Arozarena, W.Adames, P.Bailey, N.Castellanos, L.Robert,
+             J.Altuve-3, R.O'Hearn-2, T.Walls, S.Espinal-3, J.Iglesias-2,
+             F.Alvarez
+GIDP- W.Adames, J.Iglesias
+RLISP 2-out- P.Bailey, J.Iglesias, J.Altuve, R.O'Hearn
+TEAM RISP- Giants: 0 for 5  Mets: 2 for 9
+
+In a good matchup it was the New York (NL) Mets 4, the San Francisco Giants 2
+at Citi Field.
+
+Miguel Rojas helped send the fans home happy.  He doubled knocking in a run in
+the 2nd inning and clubbed a three-run home run in the 4th inning.  San
+Francisco was retired without difficulty in the 9th.  
+
+The victory went to Luis Severino(1-0) who went 6 innings, allowing 1 run.
+Phil Maton gained credit for his 1st save.  Robbie Ray(0-1) was the loser.
+
+[2]
+[1]SCORESHEET: 2026 San Francisco Giants at 2026 New York (NL) Mets
+J.Lee-A1     A1:Si      B1:F/9>23  C1:G/13    *8*:F/9
+                                              
+                                              
+M.Ozuna-A1   A2:Force/  B2:G/43>3  *6*:G/63   D2:L/6
+             46>1o b1   #                     
+                                              
+B.Harper-A1  A3:K       B3:W>b1    C3:F/9     D3:Si
+                                              
+                                              
+M.Machad-A1  A4:L/6     B4:F/7     C4:G/63    D4:G/43
+                                              
+                                              
+M.Yastrz-A1  *2*:W>b1   *4*:F/8    *7*:Si     *9*:G/63
+                                              
+                                              
+R.Arozar-A1  A6:F/8     B6:G/63    C6:SB>12   D6:K
+                                   E/1>23     
+                                              
+W.Adames-A1  A7:Force/  B7:L/6     C7:G-DP/6  D7:K
+             64>1o b1              43>3# 1o   
+                                              
+P.Bailey-A1  A8:SB>12   *5*:G/3    C8:Si
+             K                     
+                                   
+M.Semien-A1  *3*:Do     B9:F/8     C9:F/8
+                                   
+                                   
+
+N.Castel-A1  A1:G/43    B1:Do      *5*:K      D1:HBP
+T.Taylor-C9                                   
+                                              
+L.Robert-A1  A2:G/63    B2:F/8     C2:Do      D2:K
+                                              
+                                              
+J.Altuve-A1  A3:K       B3:P/6     C3:K       D3:K
+                                              
+                                              
+C.Bellin-A1  *2*:Do     *4*:Si     C4:W>b1    *8*:Si
+                                              
+                                              
+R.O'Hear-A1  A5:K       B5:Si>13   C5:P/4     D5:K
+                                              
+                                              
+M.Rojas-A1   A6:Do>2#   B6:HR>3#   *6*:G/43   D6:K
+T.Walls-C9              1# b#                 
+                                              
+S.Espina-A1  A7:K       B7:Si      C7:K       D7:K
+                                              
+                                              
+J.Iglesi-A1  A8:K       B8:G-DP/1  C8:K
+                        63>1o      
+                                   
+F.Alvare-A1  *3*:F/7    B9:G/43    *7*:K
+                                   
+                                   
+
+

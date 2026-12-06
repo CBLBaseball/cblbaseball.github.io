@@ -1,0 +1,133 @@
+[1]BOXSCORE: 2026 Boston Red Sox At 2026 New York (AL) Yankees         10/1/2025
+Updated W/L Records: Boston(2-0) New York (AL)(0-2)
+
+[1]  Red Sox            AB  R  H RBI AVG     Yankees            AB  R  H RBI AVG
+  J.Duran LF          4  1  0  0 .125     I.Herrera DH        4  1  1  0 .200  
+  R.Devers 1B         3  1  1  2 .333     A.Judge RF          4  2  2  2 .286  
+C-N.Eaton PR          0  0  0  0 ----     J.Aranda 1B         4  0  2  1 .250  
+D-J.Burger 1B         0  0  0  0 .000     G.Torres 2B         4  0  1  0 .250  
+  R.Anthony DH        4  2  1  1 .200     A.Volpe SS          4  0  0  0 .143  
+  M.Betts SS          4  1  3  2 .500     J.Chisholm 3B       2  1  1  0 .167  
+  W.Abreu RF          4  1  2  3 .400   A-G.Stanton PH        1  0  0  0 .000  
+  C.Correa 3B         5  0  0  0 .000   B-A.Barger 3B         0  0  0  0 .000  
+  C.Rafaela CF        3  1  0  0 .000     A.Wells C           2  1  1  2 .333  
+  J.Sanoja 2B         3  1  2  0 .667   E-D.Canzone PH        1  0  0  0 .000  
+  C.Narvaez C         4  0  0  0 .000     J.Dominguez LF      4  0  1  0 .167  
+                                          T.Friedl CF         3  0  0  0 .000  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      34  8  9  8                 Totals      33  5  9  5
+
+A-Pinch Hit For Chisholm In 8th Inning
+B-Subbed Defensively (3B) For Stanton In 9th Inning
+C-Pinch Ran For Devers In 9th Inning
+D-Subbed Defensively (1B) For Eaton In 9th Inning
+E-Pinch Hit For Wells In 9th Inning
+
+Red Sox......... 0 0 0  1 7 0  0 0 0  -  8  9  0
+Yankees......... 0 0 0  0 2 1  0 2 0  -  5  9  0
+
+[1]Red Sox (2-0)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+C.Sale WIN(1-0)              8       8   5   5   3   5   2   5.63  A1 D6
+A.Chapman SAVE(2nd)          1       1   0   0   0   1   0   0.00  D7
+[1]Totals                    9       9   5   5   3   6   2
+
+[1]Yankees (0-2)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+B.Bello LOSS(0-1)            5       7   8   8   4   4   1  14.40  A1 C8
+T.Walker                     4       2   0   0   3   2   0   0.00  C9
+[1]Totals                    9       9   8   8   7   6   1
+
+ATTENDANCE- 46,038 DATE- Wednesday, October 1st 2025 TIME- Night 
+UMPIRES- Phil Cuzzi, Tony Randazzo, Alex Tosi, Dan Bellino
+T- 3:28
+LEFT ON BASE- Red Sox: 8  Yankees: 5
+DOUBLE PLAYS- Red Sox: 2  Yankees: 1
+DOUBLES- A.Judge(1st), G.Torres(1st), J.Dominguez(1st)
+HOME RUNS- W.Abreu(1st), A.Judge(1st), A.Wells(1st)
+RBIs- R.Devers-2(2nd), R.Anthony(1st), M.Betts-2(2nd), W.Abreu-3(3rd),
+      A.Judge-2(2nd), J.Aranda(1st), A.Wells-2(2nd)
+STOLEN BASES- J.Chisholm-2(2nd), A.Wells(1st)
+CAUGHT STEALING- C.Rafaela, J.Chisholm
+WALKS- J.Duran, R.Devers-2, M.Betts, W.Abreu, C.Rafaela, J.Sanoja, J.Chisholm,
+       A.Wells, T.Friedl
+HIT BY PITCH- R.Anthony, C.Rafaela, I.Herrera
+STRIKE OUTS- J.Duran, R.Devers, R.Anthony-2, W.Abreu, C.Correa, I.Herrera-2,
+             A.Judge, J.Aranda, A.Volpe, J.Dominguez
+GIDP- A.Judge, G.Torres
+WILD PITCHES- B.Bello
+2-out RBI- M.Betts
+RLISP 2-out- J.Dominguez, C.Correa, R.Anthony, G.Stanton, C.Rafaela-2,
+             I.Herrera
+TEAM RISP- Red Sox: 5 for 10  Yankees: 2 for 8
+IBB- J.Duran (by B.Bello, 5th inning)
+     W.Abreu (by T.Walker, 9th inning)
+WEB GEMS- Bot 8th: Ceddanne Rafaela robbed Jonathan Aranda of an extra base hit.
+
+Wilyer Abreu went deep and had 3 RBI at Yankee Stadium as the Boston Red Sox
+beat the New York (AL) Yankees by the count of 8 to 5.
+
+Boston took the lead for good in the 4th inning scoring one runner on 2 base
+hits.  Boston and New York (AL) each finished the night with 9 hits.  
+
+Chris Sale(1-0) went 8 innings allowing 5 runs for the victory. Aroldis
+Chapman earned his 2nd save.  Brayan Bello(0-1) was given the loss.  He was
+knocked around pretty good, giving up 8 runs in 5 innings.  
+
+[2]
+[1]SCORESHEET: 2026 Boston Red Sox at 2026 New York (AL) Yankees
+J.Duran-A1   A1:G/43    *4*:K      C1:IW>b1   D1:G/43>1  E1:F/9
+                                              2          
+                                                         
+R.Devers-A1  A2:G/3     B2:K       C2:Si>3#   D2:W>b1    *9*:W>b1
+N.Eaton-E3                         2# 13                 
+J.Burger-E8                                              
+R.Anthon-A1  A3:K       B3:HBP     C3:Si>3#   D3:K       E3:F/8
+                                   13                    
+                                                         
+M.Betts-A1   *2*:W>b1   B4:WP>12   C4:Si>3#   *7*:F/8    E4:Si>13
+                        Si>2#      12                    
+                                                         
+W.Abreu-A1   A5:L-DP/4  B5:Si>13   C5:HR>2#   D5:K       E5:IW>b1
+             3>1o                  1# b#                 
+                                                         
+C.Correa-A1  A6:G/43    B6:K       C6:L/6     D6:F/8     E6:L/6
+                                                         
+                                                         
+C.Rafael-A1  *3*:G/63   *5*:W>b1   C7:F/9     *8*:HBP    E7:G/53
+                                                         
+                                                         
+J.Sanoja-A1  A8:G/63    B8:Si>13   *6*:W>b1   D8:CS/24>
+                                              1o Si
+                                              
+C.Narvae-A1  A9:F/9     B9:G/53>1  C9:P/6     D9:Force/
+                        2                     26>1o b1
+                                              
+
+I.Herrer-A1  A1:Si      B1:Force/  C1:K       *8*:HBP    E1:K
+                        64>1o b1                         
+                                                         
+A.Judge-A1   A2:K       B2:G-DP/6  *6*:Do     D2:HR>1#
+                        43>1o                 b#
+                                              
+J.Aranda-A1  A3:Si>12   *4*:K      C3:Si>2#   D3:F/8
+                                              
+                                              
+G.Torres-A1  A4:G-DP/4  B4:G/13    C4:FO/2    D4:Do
+             63>1o                            
+                                              
+A.Volpe-A1   *2*:P/3    B5:K       C5:L/6     D5:L/5
+                                              
+                                              
+J.Chisho-A1  A6:W>b1    *5*:Si     C6:G/3     D6:F/7
+G.Stanto-D6                                   
+A.Barger-D7                                   
+A.Wells-A1   A7:SB>12   B7:SB>12   *7*:G/53   *9*:F/8
+D.Canzon-D7  CS/25>2o   HR>2# b#              
+             W>b1                             
+J.Doming-A1  A8:SB>12   B8:K       C8:G/13    D8:Do
+             F/7                              
+                                              
+T.Friedl-A1  *3*:W>b1   B9:G/63    C9:P/5     D9:G/31>2
+                                              3
+                                              
+
+

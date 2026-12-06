@@ -1,9 +1,21 @@
 [
   {
-    "leftDate": "12/5/2026",
-    "rightDate": "12/3/2026",
+    "leftDate": "12/6/2026",
+    "rightDate": "12/5/2026",
     "phase": "",
     "teams": [
+      {
+        "name": "Rockies",
+        "items": [
+          "Jorbit Vivas"
+        ]
+      },
+      {
+        "name": "Yankees",
+        "items": [
+          "Ryan McMahon"
+        ]
+      },
       {
         "name": "Twins",
         "items": [
@@ -16,7 +28,14 @@
         "items": [
           "Luis Arraez"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "leftDate": "12/3/2026",
+    "rightDate": "12/1/2026",
+    "phase": "",
+    "teams": [
       {
         "name": "Orioles",
         "items": [
@@ -28,14 +47,7 @@
         "items": [
           "BAA DP (7th)"
         ]
-      }
-    ]
-  },
-  {
-    "leftDate": "12/1/2026",
-    "rightDate": "",
-    "phase": "",
-    "teams": [
+      },
       {
         "name": "Royals",
         "items": [
