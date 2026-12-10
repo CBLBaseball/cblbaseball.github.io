@@ -1,6 +1,25 @@
 [
   {
     "leftDate": "12/10/2026",
+    "rightDate": "",
+    "phase": "",
+    "teams": [
+      {
+        "name": "Giants",
+        "items": [
+          "Josh Hader"
+        ]
+      },
+      {
+        "name": "Dodgers",
+        "items": [
+          "Blake Snell"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/10/2026",
     "rightDate": "12/10/2026",
     "phase": "",
     "teams": [
