@@ -1,7 +1,7 @@
 [
   {
     "leftDate": "12/10/2026",
-    "rightDate": "",
+    "rightDate": "12/10/2026",
     "phase": "",
     "teams": [
       {
@@ -14,6 +14,18 @@
         "name": "Rockies",
         "items": [
           "Mickey Moniak"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "Curtis Mead"
+        ]
+      },
+      {
+        "name": "Reds",
+        "items": [
+          "BAA DP (5th)"
         ]
       }
     ]
