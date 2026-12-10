@@ -1,5 +1,24 @@
 [
   {
+    "leftDate": "12/10/2026",
+    "rightDate": "",
+    "phase": "",
+    "teams": [
+      {
+        "name": "Pirates",
+        "items": [
+          "Drew Gilbert"
+        ]
+      },
+      {
+        "name": "Rockies",
+        "items": [
+          "Mickey Moniak"
+        ]
+      }
+    ]
+  },
+  {
     "leftDate": "12/6/2026",
     "rightDate": "12/5/2026",
     "phase": "",
