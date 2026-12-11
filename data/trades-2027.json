@@ -1,9 +1,21 @@
 [
   {
-    "leftDate": "12/10/2026",
-    "rightDate": "",
+    "leftDate": "12/11/2026",
+    "rightDate": "12/10/2026",
     "phase": "",
     "teams": [
+      {
+        "name": "Orioles",
+        "items": [
+          "Blaze Alexander"
+        ]
+      },
+      {
+        "name": "Giants",
+        "items": [
+          "BAA DP (6th)"
+        ]
+      },
       {
         "name": "Giants",
         "items": [
