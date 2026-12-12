@@ -1,6 +1,36 @@
 [
   {
     "leftDate": "12/11/2026",
+    "rightDate": "",
+    "phase": "Three-team trade",
+    "teams": [
+      {
+        "name": "Pirates",
+        "items": [
+          "Nick Gonzales",
+          "Robert Gasser",
+          "Iván Herrera"
+        ]
+      },
+      {
+        "name": "Yankees",
+        "items": [
+          "Ryan Weathers",
+          "Gerrit Cole",
+          "Jeremy Peña"
+        ]
+      },
+      {
+        "name": "Royals",
+        "items": [
+          "Michael King",
+          "Gleyber Torres"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/11/2026",
     "rightDate": "12/10/2026",
     "phase": "",
     "teams": [
