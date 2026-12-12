@@ -494,10 +494,16 @@
     const openNewTab = document.getElementById('openNewTab');
     const search = document.getElementById('search');
     const links = Array.from(document.querySelectorAll('.link'));
+    function readPlayerIds(url){
+      // searchParams decodes the commas when a pitching link has been serialized.
+      const players = url.searchParams.get('players') || '';
+      return players.split(',').map(id => id.trim()).filter(Boolean);
+    }
+
     // Keep all three pitching views on the roster maintained in Pitchers (All).
     const pitching = document.querySelector('[data-title="Pitchers (All)"]');
     const pitchingUrl = new URL(pitching.dataset.url);
-    const pitcherIds = pitchingUrl.searchParams.get('players').split(',').map(id => id.trim()).filter(Boolean);
+    const pitcherIds = readPlayerIds(pitchingUrl);
     pitchingUrl.searchParams.set('players', pitcherIds.join(','));
     pitching.dataset.url = pitchingUrl.href;
     document.querySelectorAll('[data-pitcher-month]').forEach(button => {
@@ -561,10 +567,7 @@
     (function(){
       function countPlayers(url){
         try{
-          const m = url.match(/[?&]players=([^&]+)/);
-          if(!m) return 0;
-          const ids = m[1].split(',').map(s=>s.trim()).filter(Boolean);
-          return ids.length;
+          return new Set(readPlayerIds(new URL(url, document.baseURI))).size;
         }catch(e){ return 0; }
       }
 
