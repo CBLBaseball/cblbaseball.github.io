@@ -1,0 +1,220 @@
+[1]BOXSCORE: 2026 New York (NL) Mets At 2026 Los Angeles(NL) Dodgers   10/7/2025
+Updated W/L Records: New York (NL)(4-2) Los Angeles(NL)(1-1)
+
+[1]  Mets               AB  R  H RBI AVG     Dodgers            AB  R  H RBI AVG
+  N.Castellanos RF    3  0  1  1 .316     G.Perdomo SS        4  1  2  1 .286  
+E-F.Alvarez C         4  0  0  0 .067     A.Rosario 2B        4  2  2  4 .600  
+  C.Bellinger LF      6  0  0  0 .154   J-H.Kim PH,2B         1  0  0  0 .250  
+  J.Altuve DH         6  2  2  2 .208     M.Vargas 3B         5  0  0  0 .000  
+  R.O'Hearn 1B        5  1  1  0 .167     T.O'Neill LF        3  0  0  0 .000  
+  J.McNeil 2B         2  0  0  0 .364   G-B.Marsh PH,LF       3  0  0  0 .143  
+A-M.Rojas PH,2B       3  1  1  1 .385     A.Pages RF          7  0  1  0 .273  
+  B.Baty 3B           2  0  0  0 .182     H.Bader CF          6  1  1  0 .300  
+B-S.Espinal PH,3B     3  1  1  0 .250     E.Hernandez DH      1  0  0  0 .000  
+  B.Naylor C          2  0  0  0 .000   F-C.Seager PH,DH      0  1  0  0 .000  
+C-L.Robert PH,RF      3  2  2  4 .313   H-T.Edman PH,DH       1  1  1  1 .500  
+  E.Carter CF         2  0  0  0 .125   I-M.Muncy PH,DH       2  0  1  0 .400  
+D-T.Taylor PH,CF      3  1  0  0 .167     M.Busch 1B          6  1  2  2 .222  
+  T.Walls SS          3  1  1  1 .429     W.Smith C           4  1  1  0 .143  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      47  9  9  9                 Totals      47  8 11  8
+
+A-Pinch Hit For McNeil In 6th Inning
+B-Pinch Hit For Baty In 6th Inning
+C-Pinch Hit For Naylor In 6th Inning
+D-Pinch Hit For Carter In 6th Inning
+E-Subbed Defensively (C ) For Castellanos In 6th Inning
+F-Pinch Hit For Hernandez In 6th Inning
+G-Pinch Hit For O'Neill In 7th Inning
+H-Pinch Hit For Seager In 8th Inning
+I-Pinch Hit For Edman In 10th Inning
+J-Pinch Hit For Rosario In 11th Inning
+
+Mets............ 1 0 1  0 0 4  1 0 0  1 0 0  1 -  9  9  0
+Dodgers......... 0 0 1  0 3 2  0 1 0  1 0 0  0 -  8 11  0
+
+[1]Mets (4-2)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+D.Peterson                   5       4   4   4   4   6   2   6.10  A1 C4
+P.Maton HOLD(1st)            0 1/3   2   2   2   2   0   0   3.60  C5 C9
+M.Kelly BS(1st)              0 2/3   1   0   0   0   0   0   6.75  D1 D2
+E.De Los San HOLD(1st)       1       0   0   0   1   0   0   0.00  D3 D6
+S.Matz BS(1st)               2       2   1   1   0   2   1   6.75  D7 E5
+D.Williams W(1-0) BS(1st)    3       2   1   1   4   6   1   1.80  E6 G2
+T.Nance SAVE(1st)            1       0   0   0   0   1   0   0.00  G3
+[1]Totals                   13      11   8   8  11  15   4
+
+[1]Dodgers (1-1)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+E.Cabrera                    5 1/3   3   3   3   3   6   1   5.06  A1 C4
+E.Sabrowski BS(1st)          0 2/3   2   3   3   1   0   1  40.50  C5 C9
+Y.Rodriguez                  1       1   1   1   0   0   1   9.00  D1 D4
+S.Armstrong                  1 2/3   1   0   0   2   1   0   0.00  D5 E3
+J.Hader                      1 1/3   1   1   1   0   3   1   6.75  E4 E8
+C.Sulser                     2       0   0   0   1   1   0   0.00  E9 F6
+G.Soto LOSS(0-1)             1       1   1   1   1   1   0   9.00  F7
+[1]Totals                   13       9   9   9   8  12   4
+
+ATTENDANCE- 50,707 DATE- Tuesday, October 7th 2025 TIME- Night 
+UMPIRES- Tripp Gibson, Mike Estabrook, Erich Bacchus, Laz Diaz
+T- 4:13
+LEFT ON BASE- Mets: 8  Dodgers:12
+DOUBLE PLAYS- Mets: 2  Dodgers: 0
+DOUBLES- R.O'Hearn(1st), T.Walls(2nd), H.Bader(1st), M.Muncy(1st), M.Busch(1st)
+HOME RUNS- J.Altuve-2(4th), L.Robert-2(3rd), A.Rosario-2(2nd), T.Edman(1st),
+           M.Busch(1st)
+RBIs- N.Castellanos(3rd), J.Altuve-2(5th), M.Rojas(5th), L.Robert-4(7th),
+      T.Walls(3rd), G.Perdomo(1st), A.Rosario-4(4th), T.Edman(1st),
+      M.Busch-2(2nd)
+STOLEN BASES- L.Robert(1st), T.Taylor(1st), T.Walls-2(2nd), G.Perdomo(1st)
+CAUGHT STEALING- L.Robert
+SACRIFICE HITS- H.Kim
+WALKS- C.Bellinger, R.O'Hearn, M.Rojas, S.Espinal, L.Robert, T.Walls-3,
+       G.Perdomo-3, A.Rosario, M.Vargas-2, B.Marsh, E.Hernandez, C.Seager,
+       W.Smith-2
+HIT BY PITCH- T.Taylor
+STRIKE OUTS- F.Alvarez-2, C.Bellinger-2, R.O'Hearn-3, J.McNeil, S.Espinal,
+             E.Carter-2, T.Taylor, M.Vargas-2, T.O'Neill-2, B.Marsh, A.Pages-3,
+             H.Bader-4, M.Muncy, W.Smith-2
+GIDP- A.Rosario, T.O'Neill
+2-out RBI- J.Altuve-2, L.Robert, M.Busch
+RLISP 2-out- W.Smith, C.Bellinger-2, R.O'Hearn, H.Bader-2, H.Kim
+TEAM RISP- Mets: 4 for 10  Dodgers: 3 for 13
+IBB- W.Smith (by P.Maton, 6th inning)
+     M.Vargas (by D.Williams, 11th inning)
+     B.Marsh (by D.Williams, 11th inning)
+     G.Perdomo (by D.Williams, 12th inning)
+
+Luis Robert rocketed 2 homeruns and had 4 RBI as the New York (NL) Mets
+defeated the Los Angeles(NL) Dodgers in 13 innings 9 to 8 at Dodger
+Stadium.
+
+The game was deadlocked at 7 after nine full innings.  New York (NL) won the
+game in the 13th inning.  Robert drew a walk.  Robert was safe on a stolen
+base.  After an out was recorded, Tyrone Taylor was hit by a pitch.  New York
+(NL) continued their aggressive style with another stolen base.  Taylor Walls
+stepped into the box and doubled scoring the run.  This was a game of many
+highs and lows for the home town fans, as the lead kept changing - 6 times in
+all.  
+
+Devin Williams(1-0) got credit for the victory, pitching 3 innings and
+allowing 1 run. Williams got relief help from Tommy Nance who gained credit
+for his 1st save.  Gregory Soto(0-1) absorbed the loss in relief.  He
+surrendered 1 hit and 1 walk in 1 inning.  
+
+[2]
+[1]SCORESHEET: 2026 New York (NL) Mets at 2026 Los Angeles(NL) Dodgers
+N.Castel-A1  A1:G/63    B1:SB>12   C1:SB>12   *7*:G/63   E1:K       F1:G/63
+F.Alvare-D1             Si>2#      G/53                             
+                                                                    
+C.Bellin-A1  A2:K       B2:K       C2:G/43    D2:F/9     E2:W>12 b  F2:G/63
+                                                         1          
+                                                                    
+J.Altuve-A1  A3:HR>b#   B3:F/7     *6*:G/23   D3:HR>b#   E3:FO/2    *12*:G/63
+                                                                    
+                                                                    
+R.O'Hear-A1  A4:W>b1    B4:K       C4:Do      D4:P/3     E4:K       F4:K
+                                                                    
+                                                                    
+J.McNeil-A1  A5:K       *4*:F/7    C5:Si>2#   *8*:G/53   *10*:F/9   F5:W>b1
+M.Rojas-C5                                                          
+                                                                    
+B.Baty-A1    *2*:G/63   B6:G/53    C6:W>12 b  D6:Si      E6:K       F6:G/63
+S.Espina-C6                        1                                
+                                                                    
+B.Naylor-A1  A7:L/3     B7:L/4     C7:HR>2#   D7:F/8     E7:HR>b#   *13*:W>b1
+L.Robert-C7                        1# b#                            
+                                                                    
+E.Carter-A1  A8:K       *5*:K      C8:P/6     D8:G/63    E8:K       F8:SB>12
+T.Taylor-C8                                                         CS/25>2o
+                                                                    HBP
+T.Walls-A1   *3*:W>b1   B9:W>b1    C9:G/43    *9*:W>b1   *11*:FO/2  F9:SB>12
+                                                                    Do>2#
+                                                                    
+
+G.Perdom-A1  A1:W>b1    *3*:FO/2   C1:Si>12   D1:Si>3#   E1:P/6     *11*:W>b1
+                                              23 12                 
+                                                                    
+A.Rosari-A1  A2:W>12 b  B2:HR>b#   C2:HR>2#   D2:G-DP/6  E2:G/63    F2:SB>12
+H.Kim-F2     1                     1# b#      43>1o                 Sac/54>23
+                                                                    
+M.Vargas-A1  A3:K       B3:F/9     C3:F/8     *7*:W>b1   *9*:K      F3:IW>b1
+                                                                    
+                                                                    
+T.O'Neil-A1  A4:G-DP/6  B4:K       C4:K       D4:F/9     E4:G/23    F4:IW>12
+B.Marsh-D4   43>1o                                                  b1
+                                                                    
+A.Pages-A1   *2*:Si     *4*:K      *6*:P/6    D5:L/5     E5:K       F5:K
+                                                                    
+                                                                    
+H.Bader-A1   A6:K       B6:K       C6:Do      D6:F/9     *10*:K     F6:K
+                                                                    
+                                                                    
+E.Hernan-A1  A7:W>12 b  B7:L/5     C7:W>b1    *8*:HR>b#  E7:K       *12*:Do
+C.Seager-C7  1                                                      
+T.Edman-D7+                                                         
+M.Busch-A1   A8:L/3     *5*:L/4    C8:Do>2#   D8:G/43    E8:HR>b#   F8:F/8
+                                   13                               
+                                                                    
+W.Smith-A1   A9:F/8     B9:W>b1    C9:IW>b1   D9:Si      E9:K       F9:K
+                                                                    
+                                                                    
+
+
+[2]
+[1]SCORESHEET: 2026 New York (NL) Mets at 2026 Los Angeles(NL) Dodgers
+N.Castel-A1  G1:K
+F.Alvare-D1  
+             
+C.Bellin-A1  G2:F/9
+             
+             
+J.Altuve-A1
+
+
+R.O'Hear-A1
+
+
+J.McNeil-A1
+M.Rojas-C5
+
+B.Baty-A1
+S.Espina-C6
+
+B.Naylor-A1
+L.Robert-C7
+
+E.Carter-A1
+T.Taylor-C8
+
+T.Walls-A1
+
+
+
+G.Perdom-A1  G1:IW>b1
+             
+             
+A.Rosari-A1  G2:F/8
+H.Kim-F2     
+             
+M.Vargas-A1  *13*:L/3
+             
+             
+T.O'Neil-A1  G4:K
+B.Marsh-D4   
+             
+A.Pages-A1   G5:FO/5
+             
+             
+H.Bader-A1
+
+
+E.Hernan-A1
+C.Seager-C7
+T.Edman-D7+
+M.Busch-A1
+
+
+W.Smith-A1
+
+
+
+

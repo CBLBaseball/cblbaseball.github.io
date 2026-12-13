@@ -1,0 +1,130 @@
+[1]BOXSCORE: 2026 New York (NL) Mets At 2026 Los Angeles(NL) Dodgers   10/6/2025
+Updated W/L Records: New York (NL)(3-2) Los Angeles(NL)(1-0)
+
+[1]  Mets               AB  R  H RBI AVG     Dodgers            AB  R  H RBI AVG
+  N.Castellanos RF    3  1  1  1 .313     C.Seager DH         2  0  0  0 .000  
+  C.Bellinger LF      4  0  0  0 .200   A-A.Rosario PH,DH     1  1  1  01.000  
+  J.Altuve DH         3  1  1  1 .167     H.Bader CF          4  2  2  1 .500  
+  R.O'Hearn 1B        4  0  0  0 .158     M.Busch 1B          3  0  0  0 .000  
+  L.Robert CF         3  1  0  0 .231   B-E.Hernandez PH,1B   1  0  0  0 .000  
+  M.Rojas 2B          4  0  0  0 .400     A.Pages RF          4  2  2  2 .500  
+  F.Alvarez C         3  0  0  0 .091     B.Marsh LF          4  0  1  1 .250  
+  J.Iglesias SS       2  0  0  0 .167     G.Perdomo SS        3  1  0  0 .000  
+  S.Espinal 3B        3  0  0  0 .222     M.Muncy 3B          3  0  1  0 .333  
+                                          H.Kim 2B            3  0  1  1 .333  
+                                        C-T.Edman PH,2B       1  0  0  0 .000  
+                                          W.Smith C           3  0  0  0 .000  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      29  3  2  2                 Totals      32  6  8  5
+
+A-Pinch Hit For Seager In 8th Inning
+B-Pinch Hit For Busch In 8th Inning
+C-Pinch Hit For Kim In 8th Inning
+
+Mets............ 0 1 0  0 0 0  0 2 0  -  3  2  1
+Dodgers......... 2 0 0  1 0 0  0 3    -  6  8  0
+
+[1]Mets (3-2)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+F.Peralta                    7       4   3   3   2   7   2   3.21  A1 C9
+S.Matz LOSS(0-1)             0 1/3   2   2   2   0   0   0   9.00  D1 D3
+M.Kelly                      0 2/3   2   1   0   0   0   0   8.10  D4
+[1]Totals                    8       8   6   5   2   7   2
+
+[1]Dodgers (1-0)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+Y.Yamamoto WIN(1-0)          9       2   3   3   4  14   2   3.00  A1
+[1]Totals                    9       2   3   3   4  14   2
+
+ATTENDANCE- 53,070 DATE- Monday, October 6th 2025 TIME- Night 
+UMPIRES- Alfonso Marquez, Lance Barrett, Mark Ripperger, Roberto Ortiz
+T- 2:25
+LEFT ON BASE- Mets: 4  Dodgers: 5
+DOUBLE PLAYS- Mets: 1  Dodgers: 0
+ERRORS- F.Alvarez
+HOME RUNS- N.Castellanos(2nd), J.Altuve(2nd), H.Bader(1st), A.Pages(1st)
+RBIs- N.Castellanos(2nd), J.Altuve(3rd), H.Bader(1st), A.Pages-2(2nd),
+      B.Marsh(1st), H.Kim(1st)
+STOLEN BASES- H.Kim(1st)
+WALKS- N.Castellanos, J.Altuve, L.Robert, F.Alvarez, G.Perdomo, M.Muncy
+HIT BY PITCH- J.Iglesias, C.Seager
+STRIKE OUTS- N.Castellanos, C.Bellinger, J.Altuve-2, R.O'Hearn-3, L.Robert,
+             M.Rojas, F.Alvarez-3, J.Iglesias-2, C.Seager, M.Busch, A.Pages,
+             B.Marsh, W.Smith-3
+WILD PITCHES- Y.Yamamoto
+2-out RBI- A.Pages, H.Kim, J.Altuve
+RLISP 2-out- S.Espinal-2, L.Robert, W.Smith-2, T.Edman
+TEAM RISP- Mets: 0 for 3  Dodgers: 3 for 8
+
+Yoshinobu Yamamoto didn't allow a hit until the 8th inning as the Los
+Angeles(NL) Dodgers defeated the New York (NL) Mets by a score of 6 to 3 at
+Dodger Stadium.
+
+Yamamoto(1-0) was in control of the game from the outset. He didn't give up
+much, just 2 hits and 4 walks in 9 innings.  Yamamoto racked up 14 strikeouts
+and was touched for 2 homeruns.  The right-handed Yamamoto lost his no-hit
+bid when Nick Castellanos homered with one out in the 8th inning.  Los
+Angeles(NL) totaled 8 hits on the night.  
+
+Steven Matz(0-1) was charged with the loss in relief.  He pitched 1/3 of an
+inning giving up 2 hits and no walks. Matt Slippy was upset after the game.
+'I don't like to complain but did you see that umpires strike zone?', he
+said.  'Maybe they ought to start calling the strike zone the way it's
+printed in the rule book.'
+[2]
+[1]SCORESHEET: 2026 New York (NL) Mets at 2026 Los Angeles(NL) Dodgers
+N.Castel-A1  A1:F/9     *3*:W>b1   C1:K       D1:HR>b#
+                                              
+                                              
+C.Bellin-A1  A2:G/43    B2:P/6     C2:F/8     D2:K
+                                              
+                                              
+J.Altuve-A1  A3:K       B3:W>12 b  *6*:K      D3:HR>b#
+                        1                     
+                                              
+R.O'Hear-A1  *2*:FO/5   B4:K       C4:K       D4:K
+                                              
+                                              
+L.Robert-A1  A5:W>b1    B5:G/53    C5:G/63    *9*:K
+                                              
+                                              
+M.Rojas-A1   A6:F/7     *4*:P/6    *7*:K      D6:F/7
+                                              
+                                              
+F.Alvare-A1  A7:W>12 b  B7:K       C7:K       D7:K
+             1                                
+                                              
+J.Iglesi-A1  A8:HBP>23  B8:K       C8:K
+             12                    
+                                   
+S.Espina-A1  A9:WP>3#   *5*:F/9    *8*:F/8
+             23 12 P/4             
+                                   
+
+C.Seager-A1  A1:G/53    B1:HBP     *5*:K      *8*:Si
+A.Rosari-D1                                   
+                                              
+H.Bader-A1   A2:HR>b#   B2:Force/  C2:G/3     D2:Si>13
+                        14>1o b1              
+                                              
+M.Busch-A1   A3:P/2     B3:K       C3:F/8     D3:L/6
+E.Hernan-D3                                   
+                                              
+A.Pages-A1   A4:HR>b#   *4*:L/6    *6*:K      D4:Si>3#
+                                              12
+                                              
+B.Marsh-A1   A5:K       B5:F/9     C5:G/63    D5:Si>2#
+                                              13
+                                              
+G.Perdom-A1  *2*:G/3    B6:W>b1    C6:L/4     D6:E/2>3#
+                                              12 
+                                              
+M.Muncy-A1   A7:G/63    B7:W>12 b  *7*:Si     D7:F/7
+                        1                     
+                                              
+H.Kim-A1     A8:F/7     B8:Si>2#   C8:P-DP/1  D8:P/6
+T.Edman-D8              13         4>1o       
+                                              
+W.Smith-A1   *3*:K      B9:SB>12   C9:K
+                        K          
+                                   
+
+

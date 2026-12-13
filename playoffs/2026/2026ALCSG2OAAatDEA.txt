@@ -1,0 +1,134 @@
+[1]BOXSCORE: 2026 Oakland Athletics At 2026 Detroit Tigers            10/17/2025
+Updated W/L Records: Oakland(5-4) Detroit(5-4)
+
+[1]  Athletics          AB  R  H RBI AVG     Tigers             AB  R  H RBI AVG
+  J.Wilson SS         4  0  0  0 .231     M.Trout DH          4  0  0  1 .185  
+  T.Soderstrom LF     4  0  2  0 .333     T.Grisham CF        3  0  1  0 .212  
+  M.Chapman 3B        2  0  0  0 .161     C.Raleigh C         4  1  1  1 .147  
+  M.Olson 1B          4  0  0  0 .216     R.Greene LF         3  0  1  0 .160  
+  S.Langeliers C      1  0  0  0 .156     K.Carpenter RF      3  0  0  0 .056  
+  N.Kurtz DH          4  0  0  0 .154   D-W.Perez PH,RF       1  0  0  0 .214  
+  R.Laureano RF,CF    3  1  1  0 .188     C.Keith 3B          2  1  0  0 .250  
+I-S.Murphy PH         1  0  0  0 .250   E-W.Castro PH         1  1  1  1 .467  
+  D.Hernaiz 2B        2  0  1  0 .300   F-B.Williamson 3B     0  0  0  0 .231  
+B-M.Andujar PH        1  0  0  0 .077     S.Torkelson 1B      3  2  1  0 .406  
+C-N.Allen 2B          1  0  0  0 .100     L.Rengifo 2B        4  0  1  1 .176  
+  J.Marsee CF         0  0  0  0 .214     G.Arias SS          2  0  1  1 .150  
+A-B.Rooker PH,RF      4  0  1  0 .276   G-C.Norby PH          1  0  0  0 .000  
+                                        H-J.Baez SS           0  0  0  0 .238  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      31  1  5  0                 Totals      31  5  7  5
+
+A-Pinch Hit For Marsee In 2nd Inning
+B-Pinch Hit For Hernaiz In 7th Inning
+C-Subbed Defensively (2B) For Andujar In 7th Inning
+D-Pinch Hit For Carpenter In 7th Inning
+E-Pinch Hit For Keith In 7th Inning
+F-Subbed Defensively (3B) For Castro In 8th Inning
+G-Pinch Hit For Arias In 8th Inning
+H-Subbed Defensively (SS) For Norby In 9th Inning
+I-Pinch Hit For Laureano In 9th Inning
+
+Athletics....... 0 1 0  0 0 0  0 0 0  -  1  5  0
+Tigers.......... 0 2 0  0 0 1  2 0    -  5  7  0
+
+[1]Athletics (5-4)          IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+A.Houser LOSS(1-1)           5 2/3   5   3   3   5   5   0   3.29  A1 D1
+J.Lopez                      1 1/3   2   2   2   0   3   2   5.40  D2 D7
+J.Ginn                       1       0   0   0   0   1   0   1.93  D8
+[1]Totals                    8       7   5   5   5   9   2
+
+[1]Tigers (5-4)             IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+R.Olson WIN(1-0)             5 1/3   4   1   1   4   4   0   0.87  A1 C5
+J.Dreyer HOLD(1st)           0 2/3   0   0   0   0   1   0   0.00  C6 C7
+A.Uribe HOLD(2nd)            1 2/3   1   0   0   1   1   0   1.80  C8 D5
+B.Sousa HOLD(1st)            0 1/3   0   0   0   0   1   0   0.00  D6 D6
+C.Estevez                    1       0   0   0   0   1   0   0.00  D7
+[1]Totals                    9       5   1   1   5   8   0
+
+ATTENDANCE- 37,673 DATE- Friday, October 17th 2025 TIME- Night 
+UMPIRES- Laz Diaz, Tripp Gibson, Mike Estabrook, Erich Bacchus
+T- 2:55
+LEFT ON BASE- Athletics: 8  Tigers: 8
+DOUBLE PLAYS- Athletics: 0  Tigers: 1
+DOUBLES- S.Torkelson(3rd)
+HOME RUNS- C.Raleigh(3rd), W.Castro(1st)
+RBIs- M.Trout(3rd), C.Raleigh(5th), W.Castro(2nd), L.Rengifo(1st), G.Arias(4th)
+WALKS- M.Chapman-2, S.Langeliers-3, M.Trout, T.Grisham, R.Greene, C.Keith,
+       S.Torkelson
+HIT BY PITCH- G.Arias
+STRIKE OUTS- J.Wilson, M.Olson-3, N.Kurtz-3, N.Allen, M.Trout-2, T.Grisham,
+             C.Raleigh, R.Greene, W.Perez, C.Keith-2, S.Torkelson
+GIDP- B.Rooker
+2-out RBI- M.Trout, W.Castro
+RLISP 2-out- N.Kurtz-3, K.Carpenter, R.Greene, R.Laureano, T.Grisham-2
+TEAM RISP- Athletics: 0 for 6  Tigers: 0 for 6
+
+At Comerica Park the Detroit Tigers outdistanced the Oakland Athletics by a
+final score of 5 to 1.
+
+Detroit took the lead for good in the 2nd inning when they tallied 2 runs on 1
+hit.  That was all the runs Reese Olson(1-0) needed.  Detroit finished with 7
+hits in the victory.  
+
+The loss was charged to Adrian Houser(1-1).  He gave up 3 runs and 5 hits in 5
+and 2/3 innings.
+[2]
+[1]SCORESHEET: 2026 Oakland Athletics at 2026 Detroit Tigers
+J.Wilson-A1  A1:K       B1:G/63    C1:Force/  D1:G/53
+                                   14>1o b1   
+                                              
+T.Soders-A1  A2:Si      *3*:G/43   C2:G/31    *8*:Si
+                                              
+                                              
+M.Chapma-A1  A3:W>12 b  B3:G/53    *6*:W>b1   D3:F/7
+             1                                
+                                              
+M.Olson-A1   A4:F/8>23  B4:K       C4:K       D4:K
+                                              
+                                              
+S.Langel-A1  A5:W>12 b  *4*:L/6    C5:W>12 b  D5:W>12 b
+             1                     1          1
+                                              
+N.Kurtz-A1   A6:K       B6:G/43    C6:K       D6:K
+                                              
+                                              
+R.Laurea-A1  *2*:Si     B7:G/31    C7:F/8     *9*:P/5
+S.Murphy-D7                                   
+                                              
+D.Hernai-A1  A8:Si>13   *5*:F/9    *7*:G/63   D8:K
+M.Anduja-C8                                   
+N.Allen-D2                                    
+J.Marsee-A1  A9:G-DP/6  B9:Si      C9:L/6     D9:F/8
+B.Rooker-A9  43>3# 1o                         
+                                              
+
+M.Trout-A1   A1:F/8     B1:K       C1:F/7     D1:W>3# 2  E1:K
+                                              3 12 b1    
+                                                         
+T.Grisha-A1  A2:W>b1    *3*:G/43   C2:Si>12   D2:K
+                                              
+                                              
+C.Raleig-A1  A3:L/4     B3:K       C3:F/9     *7*:HR>b#
+                                              
+                                              
+R.Greene-A1  A4:W>12 b  B4:Si      C4:Force/  D4:K
+             1                     64>1o b1   
+                                              
+K.Carpen-A1  A5:F/8     B5:L/4     *6*:G/53   D5:K
+W.Perez-D5                                    
+                                              
+C.Keith-A1   *2*:W>b1   *4*:K      C6:K       D6:HR>b#
+W.Castro-D6                                   
+B.Willia-D8                                   
+S.Torkel-A1  A7:Do>13   B7:K       C7:W>b1    D7:G/43
+                                              
+                                              
+L.Rengif-A1  A8:G/63>3  B8:G/13    C8:Si>13   *8*:G/43
+             # 23                             
+                                              
+G.Arias-A1   A9:G/43>3  *5*:Si     C9:HBP>12  D9:G/63
+C.Norby-D9   #                                
+J.Baez-E2                                     
+
+

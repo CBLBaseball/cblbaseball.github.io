@@ -1,0 +1,133 @@
+[1]BOXSCORE: 2026 Los Angeles(NL) Dodgers At 2026 New York (NL) Mets   10/9/2025
+Updated W/L Records: Los Angeles(NL)(2-1) New York (NL)(4-3)
+
+[1]  Dodgers            AB  R  H RBI AVG     Mets               AB  R  H RBI AVG
+  C.Seager DH         4  2  1  0 .167     N.Castellanos RF    4  0  0  0 .261  
+  G.Perdomo SS        5  1  2  3 .333     C.Bellinger LF      4  0  0  0 .133  
+  M.Busch 1B          5  2  3  2 .357     J.Altuve DH         4  1  2  1 .250  
+  H.Bader CF          4  0  1  0 .286     R.O'Hearn 1B        3  0  0  0 .148  
+D-Y.Yamamoto PH       1  0  0  0 .000     B.Baty 3B           4  0  0  0 .133  
+E-H.Kim 2B            0  0  0  0 .250     J.McNeil 2B         2  0  0  0 .308  
+  M.Muncy 3B          3  0  1  2 .375     B.Naylor C          2  1  0  0 .000  
+  A.Pages RF          5  0  0  0 .188     E.Carter CF         2  0  0  0 .100  
+  B.Marsh LF          2  1  0  0 .111   F-L.Robert PH,CF      1  0  0  0 .294  
+A-E.Hernandez PH,LF   2  0  1  0 .250     T.Walls SS          2  0  1  1 .444  
+  T.Edman 2B,CF       4  1  2  0 .500   G-J.Iglesias PH,SS    1  0  0  0 .154  
+  W.Smith C           3  0  1  0 .200                                          
+B-T.O'Neill PH        1  0  0  0 .000                                          
+C-J.McCann C          0  0  0  0 ----                                          
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      39  7 12  7                 Totals      29  2  3  2
+
+A-Pinch Hit For Marsh In 7th Inning
+B-Pinch Hit For Smith In 7th Inning
+C-Subbed Defensively (C ) For O'Neill In 7th Inning
+D-Pinch Hit For Bader In 8th Inning
+E-Subbed Defensively (2B) For Yamamoto In 8th Inning
+F-Pinch Hit For Carter In 8th Inning
+G-Pinch Hit For Walls In 8th Inning
+
+Dodgers......... 0 0 0  5 0 2  0 0 0  -  7 12  0
+Mets............ 0 0 1  0 0 0  0 0 1  -  2  3  1
+
+[1]Dodgers (2-1)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+E.Sheehan WIN(1-0)           6       2   1   1   2   3   0   1.50  A1 C4
+J.Luzardo SAVE(1st)          3       1   1   1   0   4   1   3.00  C5
+[1]Totals                    9       3   2   2   2   7   1
+
+[1]Mets (4-3)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+L.Severino LOSS(1-1)         9      12   7   7   4   6   1   4.80  A1
+[1]Totals                    9      12   7   7   4   6   1
+
+ATTENDANCE- 41,403 DATE- Thursday, October 9th 2025 TIME- Night 
+UMPIRES- Mike Muchlinski, Jansen Visconti, Paul Emmel, Andy Fletcher
+T- 2:30
+LEFT ON BASE- Dodgers: 9  Mets: 3
+DOUBLE PLAYS- Dodgers: 1  Mets: 0
+ERRORS- R.O'Hearn
+DOUBLES- G.Perdomo(1st), M.Busch(2nd), M.Muncy(2nd), J.Altuve(1st)
+HOME RUNS- M.Busch(2nd), J.Altuve(5th)
+RBIs- G.Perdomo-3(4th), M.Busch-2(4th), M.Muncy-2(2nd), J.Altuve(6th),
+      T.Walls(4th)
+WALKS- C.Seager, M.Muncy-2, B.Marsh, R.O'Hearn, B.Naylor
+HIT BY PITCH- J.McNeil
+STRIKE OUTS- C.Seager, M.Muncy, A.Pages, B.Marsh, E.Hernandez, W.Smith,
+             N.Castellanos, C.Bellinger-2, J.Altuve, B.Baty, B.Naylor,
+             J.Iglesias
+GIDP- N.Castellanos
+2-out RBI- G.Perdomo-3, M.Busch-2, M.Muncy-2
+RLISP 2-out- A.Pages-3, B.Naylor-2, W.Smith
+TEAM RISP- Dodgers: 3 for 8  Mets: 1 for 3
+
+At Citi Field the New York (NL) Mets were battered 7 to 2 by the Los
+Angeles(NL) Dodgers.
+
+Los Angeles(NL) came up with 5 runs in the 4th inning when they came up with 3
+base hits.  The highlight belonged to Geraldo Perdomo who disappointed the
+partisan crowd when he doubled clearing all three ducks off the pond.
+Overall Los Angeles(NL) out-hit New York (NL) 12 to 3.  
+
+The victory was credited to Emmet Sheehan(1-0) who went 6 innings, allowing 1
+run. Sheehan was helped out by Jesus Luzardo who recorded his 1st save.  Luis
+Severino(1-1) was the loser.  He was hit hard and gave up 12 hits and 4 walks
+in 9 innings.  
+
+[2]
+[1]SCORESHEET: 2026 Los Angeles(NL) Dodgers at 2026 New York (NL) Mets
+C.Seager-A1  A1:G/63    B1:G/13    C1:W>b1    *6*:Si     E1:K
+                                                         
+                                                         
+G.Perdom-A1  A2:Si      *3*:G/43   C2:Do>3#   D2:F/7     *8*:F/9
+                                   2# 1#                 
+                                                         
+M.Busch-A1   A3:Force/  B3:Si      C3:HR>2#   D3:Do>13   E3:G/3
+             36>1o b1              b#                    
+                                                         
+H.Bader-A1   A4:Si>12   B4:Force/  C4:G/31    D4:L/5     E4:P/6
+Y.Yamamo-E4             64>1o b1                         
+H.Kim-E5                                                 
+M.Muncy-A1   A5:W>23 1  B5:F/7     *5*:W>b1   D5:Do>3#   *9*:K
+             2 b1                             2#         
+                                                         
+A.Pages-A1   A6:K       *4*:G/63   C6:FO/2    D6:P/6     E6:L/5
+                                                         
+                                                         
+B.Marsh-A1   *2*:K      B7:W>b1    C7:F/8     *7*:Si     E7:K
+E.Hernan-D7                                              
+                                                         
+T.Edman-A1   A8:F/7     B8:Si+E/3  C8:Si>13   D8:F/9
+                        >13                   
+                                              
+W.Smith-A1   A9:Si      B9:L/6     C9:K       D9:F/9
+T.O'Neil-D9                                   
+J.McCann-E2                                   
+
+N.Castel-A1  A1:L/4     B1:G-DP/6  C1:K       D1:G/43
+                        43>1o                 
+                                              
+C.Bellin-A1  A2:F/9     *4*:K      *6*:F/9    *9*:K
+                                              
+                                              
+J.Altuve-A1  A3:K       B3:Do      C3:G/53    D3:HR>b#
+                                              
+                                              
+R.O'Hear-A1  *2*:FO/2   B4:W>b1    C4:F/7     D4:L/4
+                                              
+                                              
+B.Baty-A1    A5:F/8     B5:Force/  *7*:G/63   D5:K
+                        36>23 1o              
+                        b1                    
+J.McNeil-A1  A6:G/43    B6:HBP>12  C6:G/43
+                                   
+                                   
+B.Naylor-A1  *3*:W>b1   B7:G/43    C7:K
+                                   
+                                   
+E.Carter-A1  A8:G/43>1  *5*:F/7    *8*:G/53
+L.Robert-C8  2                     
+                                   
+T.Walls-A1   A9:Si>2#   B9:L/4     C9:K
+J.Iglesi-C9                        
+                                   
+
+

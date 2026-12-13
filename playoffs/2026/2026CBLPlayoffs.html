@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>2026 CBL Playoffs</title>
+<style>
+  :root{
+    --bg:#f4efe3;
+    --ink:#111;
+    --card:#fff;
+    --border:#222;
+    --accent:#7a1f1f;
+    --accent2:#0b4a7d;
+    --muted:#555;
+    --shadow:0 8px 20px rgba(0,0,0,.15);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Georgia,serif;background:var(--bg);color:var(--ink);}
+  header{text-align:center;padding:40px 20px 26px;border-bottom:4px double #333;}
+  h1{margin:0;font-size:44px;font-weight:900;letter-spacing:.02em;}
+  .sub{margin-top:8px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+  .wrap{max-width:1100px;margin:0 auto;padding:26px 18px 60px;}
+
+  .section-title{margin:28px 0 10px;display:flex;align-items:center;justify-content:center;gap:12px;}
+  .section-title h2{margin:0;font-size:22px;font-weight:900;letter-spacing:.02em;}
+  .rule{height:2px;flex:1;max-width:220px;background:rgba(0,0,0,.18);border-radius:999px;}
+
+  .hero{
+    background:var(--card);
+    border:2px solid var(--border);
+    border-radius:18px;
+    box-shadow:var(--shadow);
+    padding:22px;
+    display:grid;
+    grid-template-columns:1fr;
+    gap:16px;
+    margin-top:18px;
+  }
+  .hero img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:14px;border:1px solid rgba(0,0,0,.10);background:#fff;}
+  .hero .headline{font-size:28px;font-weight:900;text-align:center;margin:0;}
+  .note{margin:0;text-align:center;color:var(--muted);font-weight:900;}
+
+  .series-line{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;font-weight:900;}
+  .logo{width:64px;height:64px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #ccc;border-radius:12px;padding:6px;}
+  .logo img{max-width:100%;max-height:100%;object-fit:contain;}
+  .score{font-size:34px;line-height:1}
+  .vs{font-size:28px}
+
+  .links{margin:6px 0 0;text-align:center;color:var(--muted);line-height:1.7}
+  .links a{color:inherit;text-decoration:none;border-bottom:1px dotted rgba(0,0,0,.35);}
+  .links a:hover{color:var(--accent);border-bottom-color:var(--accent);}
+  .links .lbl{font-weight:900;color:var(--ink);}
+
+  .grid{margin-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;}
+  .card{background:var(--card);border:2px solid var(--border);border-radius:18px;box-shadow:var(--shadow);overflow:hidden;}
+  .card .top{padding:14px 16px;border-bottom:1px solid rgba(0,0,0,.08);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .pill{background:var(--accent);color:#fff;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:900;letter-spacing:.02em;white-space:nowrap;}
+  .pill.navy{background:var(--accent2);}
+  .card h3{margin:0;font-size:18px;font-weight:900;}
+  .card .body{padding:16px;}
+  .photo{width:100%;height:auto;display:block;border-radius:14px;border:1px solid rgba(0,0,0,.10);background:#fff;}
+  footer{text-align:center;padding:30px 12px;font-size:12px;color:#666;border-top:1px solid rgba(0,0,0,.10);}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>2026 CBL Playoffs</h1>
+  <div class="sub">The Road to the World Series…</div>
+</header>
+
+<main class="wrap">
+
+  <!-- WORLD SERIES (Top) -->
+  <div class="section-title" aria-hidden="true">
+    <div class="rule"></div><h2>World Series</h2><div class="rule"></div>
+  </div>
+
+  <section class="hero" aria-label="World Series">
+    <img src="2026WS.png" alt="World Series">
+    <p class="headline">Tigers and Cubs meet for the CBL crown!</p>
+
+    <div class="series-line" aria-label="World Series score">
+      <div class="logo"><img src="Detroit.png" alt="Detroit Tigers"></div>
+      <div class="score">–</div>
+      <div class="vs">vs.</div>
+      <div class="logo"><img src="ChicagoCubs.png" alt="Chicago Cubs"></div>
+      <div class="score">–</div>
+    </div>
+
+    <div class="links">
+      <span class="lbl">Box Scores:</span>
+      <span>Results and box scores pending.</span>
+    </div>
+  </section>
+
+  <!-- CHAMPIONSHIP SERIES (Middle) -->
+  <div class="section-title" aria-hidden="true">
+    <div class="rule"></div><h2>Championship Series</h2><div class="rule"></div>
+  </div>
+
+  <section class="grid" aria-label="Championship Series">
+
+    <!-- ALCS (Oakland Athletics vs Detroit Tigers) -->
+    <article class="card">
+      <div class="top">
+        <span class="pill navy">ALCS</span>
+      </div>
+      <div class="body">
+        <h3>Carpenter powers Tigers to the pennant in six!</h3>
+
+        <img class="photo" src="2026ALCS.png" alt="2026 ALCS graphic">
+        <div class="series-line" style="margin-top:14px;">
+          <div class="logo"><img src="Oakland.png" alt="Oakland Athletics"></div>
+          <div class="score">2</div>
+          <div class="vs">vs.</div>
+          <div class="logo"><img src="Detroit.png" alt="Detroit Tigers"></div>
+          <div class="score">4</div>
+        </div>
+        <div class="links" style="margin-top:10px;">
+          <span class="lbl">Box Scores:</span>
+          <a href="2026ALCSG1OAAatDEA.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALCSG2OAAatDEA.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALCSG3DEAatOAA.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALCSG4DEAatOAA.txt">Game 4</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALCSG5DEAatOAA.txt">Game 5</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALCSG6OAAatDEA.txt">Game 6</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- NLCS (Chicago Cubs vs Los Angeles Dodgers) -->
+    <article class="card">
+      <div class="top">
+        <span class="pill">NLCS</span>
+      </div>
+      <div class="body">
+        <h3>Hoerner’s 11th-inning blast wins Game 7!</h3>
+
+        <img class="photo" src="2026NLCS.png" alt="2026 NLCS graphic">
+        <div class="series-line" style="margin-top:14px;">
+          <div class="logo"><img src="ChicagoCubs.png" alt="Chicago Cubs"></div>
+          <div class="score">4</div>
+          <div class="vs">vs.</div>
+          <div class="logo"><img src="LADodgers.png" alt="Los Angeles Dodgers"></div>
+          <div class="score">3</div>
+        </div>
+        <div class="links" style="margin-top:10px;">
+          <span class="lbl">Box Scores:</span>
+          <a href="2026NLCSG1CHNatLAN.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLCSG2CHNatLAN.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLCSG3LANatCHN.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLCSG4LANatCHN.txt">Game 4</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLCSG5LANatCHN.txt">Game 5</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLCSG6CHNatLAN.txt">Game 6</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLCSG7CHNatLAN.txt">Game 7</a>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- DIVISION SERIES (Bottom) -->
+  <div class="section-title" aria-hidden="true">
+    <div class="rule"></div><h2>Division Series</h2><div class="rule"></div>
+  </div>
+
+  <section class="grid" aria-label="Division Series">
+
+    <!-- ALDS (Boston Red Sox vs Detroit Tigers) -->
+    <article class="card">
+      <div class="top">
+        <span class="pill navy">ALDS</span>
+        <h3>Tigers blank Boston in Game 7!</h3>
+      </div>
+      <div class="body">
+        <img class="photo" src="2026ALDS.png" alt="2026 ALDS graphic">
+        <div class="series-line" style="margin-top:14px;">
+          <div class="logo"><img src="Boston.png" alt="Boston Red Sox"></div>
+          <div class="score">3</div>
+          <div class="vs">vs.</div>
+          <div class="logo"><img src="Detroit.png" alt="Detroit Tigers"></div>
+          <div class="score">4</div>
+        </div>
+        <div class="links" style="margin-top:10px;">
+          <span class="lbl">Box Scores:</span>
+          <a href="2026ALDSG1BOAatDEA.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALDSG2BOAatDEA.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALDSG3DEAatBOA.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALDSG4DEAatBOA.txt">Game 4</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALDSG5DEAatBOA.txt">Game 5</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALDSG6BOAatDEA.txt">Game 6</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALDSG7BOAatDEA.txt">Game 7</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- ALDS (Oakland Athletics vs Toronto Blue Jays) -->
+    <article class="card">
+      <div class="top">
+        <span class="pill navy">ALDS</span>
+        <h3>A’s rally from 3–0 down to stun Toronto!</h3>
+      </div>
+      <div class="body">
+        <img class="photo" src="2026ALDS.png" alt="2026 ALDS graphic">
+        <div class="series-line" style="margin-top:4px;">
+          <div class="logo"><img src="Oakland.png" alt="Oakland Athletics"></div>
+          <div class="score">4</div>
+          <div class="vs">vs.</div>
+          <div class="logo"><img src="Toronto.png" alt="Toronto Blue Jays"></div>
+          <div class="score">3</div>
+        </div>
+        <div class="links" style="margin-top:10px;">
+          <span class="lbl">Box Scores:</span>
+          <a href="2026ALDSG1OAAatTOA.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALDSG2OAAatTOA.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALDSG3TOAatOAA.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALDSG4TOAatOAA.txt">Game 4</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALDSG5TOAatOAA.txt">Game 5</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALDSG6OAAatTOA.txt">Game 6</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALDSG7OAAatTOA.txt">Game 7</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- NLDS (Atlanta Braves vs Chicago Cubs) -->
+    <article class="card">
+      <div class="top">
+        <span class="pill">NLDS</span>
+        <h3>Palencia saves three as Cubs advance in five!</h3>
+      </div>
+      <div class="body">
+        <img class="photo" src="2026NLDS.png" alt="2026 NLDS graphic">
+        <div class="series-line" style="margin-top:14px;">
+          <div class="logo"><img src="Atlanta.png" alt="Atlanta Braves"></div>
+          <div class="score">1</div>
+          <div class="vs">vs.</div>
+          <div class="logo"><img src="ChicagoCubs.png" alt="Chicago Cubs"></div>
+          <div class="score">4</div>
+        </div>
+        <div class="links" style="margin-top:10px;">
+          <span class="lbl">Box Scores:</span>
+          <a href="2026NLDSG1ATNatCHN.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLDSG2ATNatCHN.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLDSG3CHNatATN.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLDSG4CHNatATN.txt">Game 4</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLDSG5CHNatATN.txt">Game 5</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- NLDS (New York Mets vs Los Angeles Dodgers) -->
+    <article class="card">
+      <div class="top">
+        <span class="pill">NLDS</span>
+        <h3>Dodgers take three straight at Citi Field!</h3>
+      </div>
+      <div class="body">
+        <img class="photo" src="2026NLDS.png" alt="2026 NLDS graphic">
+        <div class="series-line" style="margin-top:4px;">
+          <div class="logo"><img src="NYMets.png" alt="New York Mets"></div>
+          <div class="score">1</div>
+          <div class="vs">vs.</div>
+          <div class="logo"><img src="LADodgers.png" alt="Los Angeles Dodgers"></div>
+          <div class="score">4</div>
+        </div>
+        <div class="links" style="margin-top:10px;">
+          <span class="lbl">Box Scores:</span>
+          <a href="2026NLDSG1NYNatLAN.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLDSG2NYNatLAN.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLDSG3LANatNYN.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLDSG4LANatNYN.txt">Game 4</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLDSG5LANatNYN.txt">Game 5</a>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- Wild Card Series (Bottom) -->
+  <div class="section-title" aria-hidden="true">
+    <div class="rule"></div><h2>Wild Card Series</h2><div class="rule"></div>
+  </div>
+
+  <section class="grid" aria-label="Wild Card Series">
+
+    <!-- ALWC (Boston Red Sox vs New York Yankees) -->
+    <article class="card">
+      <div class="top">
+        <span class="pill navy">ALWC</span>
+      </div>
+      <div class="body">
+        <!-- requested: text below pill -->
+        <h3>Betts powers Red Sox to a Yankee sweep!</h3>
+        <img class="photo" src="2026ALWildCard.png" alt="2026 WC">
+        <div class="series-line" style="margin-top:14px;">
+          <div class="logo"><img src="Boston.png" alt="Boston Red Sox"></div>
+          <div class="score">3</div>
+          <div class="vs">vs.</div>
+          <div class="logo"><img src="NYYankees.png" alt="New York Yankees"></div>
+          <div class="score">0</div>
+        </div>
+        <div class="links" style="margin-top:10px;">
+          <span class="lbl">Box Scores:</span>
+          <a href="2026ALWCG1BOAatNYA.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALWCG2BOAatNYA.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026ALWCG3NYAatBOA.txt">Game 3</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- NLWC (New York Mets vs San Francisco Giants) -->
+    <article class="card">
+      <div class="top">
+        <span class="pill navy">NLWC</span>
+      </div>
+      <div class="body">
+        <!-- requested: text below pill -->
+        <h3>Rojas drives in four to send Mets through!</h3>
+        <img class="photo" src="2026NLWildCard.png" alt="2026 Wild Card">
+        <div class="series-line" style="margin-top:4px;">
+          <div class="logo"><img src="NYMets.png" alt="New York Mets"></div>
+          <div class="score">3</div>
+          <div class="vs">vs.</div>
+          <div class="logo"><img src="SanFrancisco.png" alt="San Francisco Giants"></div>
+          <div class="score">1</div>
+        </div>
+        <div class="links" style="margin-top:10px;">
+          <span class="lbl">Box Scores:</span>
+          <a href="2026NLWCG1NYNatSFN.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLWCG2NYNatSFN.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLWCG3SFNatNYN.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+          <a href="2026NLWCG4SFNatNYN.txt">Game 4</a>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+</main>
+
+<footer>Continental Baseball League Historical Archive</footer>
+</body>
+</html>

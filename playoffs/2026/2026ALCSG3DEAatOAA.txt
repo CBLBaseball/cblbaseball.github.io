@@ -1,0 +1,137 @@
+[1]BOXSCORE: 2026 Detroit Tigers At 2026 Oakland Athletics            10/19/2025
+Updated W/L Records: Detroit(6-4) Oakland(5-5)
+
+[1]  Tigers             AB  R  H RBI AVG     Athletics          AB  R  H RBI AVG
+  M.Trout DH          2  1  0  0 .172     J.Wilson SS         4  0  1  0 .233  
+  T.Grisham CF        5  0  0  0 .184     T.Soderstrom LF     4  0  2  0 .357  
+  C.Raleigh C         5  0  1  0 .154     M.Chapman 3B        4  0  0  0 .143  
+  R.Greene LF         4  2  2  1 .207     M.Olson 1B          2  1  0  0 .205  
+  K.Carpenter RF      4  1  2  3 .136     B.Rooker RF         4  0  0  0 .242  
+F-W.Perez RF          0  0  0  0 .214     S.Langeliers C      4  0  1  0 .167  
+  C.Keith 3B          5  1  2  0 .294     N.Kurtz DH          2  0  1  1 .179  
+G-B.Williamson 3B     0  0  0  0 .231   A-M.Andujar PH,DH     2  0  0  0 .067  
+  S.Torkelson 1B      5  0  1  0 .378     R.Laureano CF       2  0  0  0 .176  
+  L.Rengifo 2B        4  0  3  1 .286   B-S.Murphy PH         0  0  0  0 .250  
+  J.Baez SS           3  0  1  0 .250   C-C.McCormick CF      0  0  0  0 ----  
+D-C.Norby PH          1  0  1  0 .200     N.Allen 2B          3  0  0  0 .077  
+E-G.Arias  ,SS        0  0  0  0 .150                                          
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      38  5 13  5                 Totals      31  1  5  1
+
+A-Pinch Hit For Kurtz In 7th Inning
+B-Pinch Hit For Laureano In 7th Inning
+C-Subbed Defensively (CF) For Murphy In 8th Inning
+D-Pinch Hit For Baez In 8th Inning
+E-Subbed Defensively (  ) For Norby In 8th Inning
+F-Subbed Defensively (RF) For Carpenter In 9th Inning
+G-Subbed Defensively (3B) For Keith In 9th Inning
+
+Tigers.......... 0 2 3  0 0 0  0 0 0  -  5 13  0
+Athletics....... 0 1 0  0 0 0  0 0 0  -  1  5  0
+
+[1]Tigers (6-4)             IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+D.Rasmussen WIN(1-2)         6 1/3   5   1   1   1   7   0   4.87  A1 C6
+B.Sousa                      0 2/3   0   0   0   1   0   0   0.00  C7 C9
+A.Uribe                      1       0   0   0   0   1   0   1.50  D1 D3
+T.Melton                     1       0   0   0   1   0   0   0.00  D4
+[1]Totals                    9       5   1   1   3   8   0
+
+[1]Athletics (5-5)          IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+C.Bassitt LOSS(0-1)          9      13   5   5   4  11   2   4.05  A1
+[1]Totals                    9      13   5   5   4  11   2
+
+ATTENDANCE- 37,133 DATE- Sunday, October 19th 2025 TIME- Night 
+UMPIRES- Andy Fletcher, Mike Muchlinski, Jansen Visconti, Paul Emmel
+T- 3:05
+LEFT ON BASE- Tigers:11  Athletics: 6
+DOUBLE PLAYS- Tigers: 0  Athletics: 2
+DOUBLES- T.Soderstrom(3rd), N.Kurtz(1st)
+HOME RUNS- R.Greene(1st), K.Carpenter(2nd)
+RBIs- R.Greene(1st), K.Carpenter-3(6th), L.Rengifo(2nd), N.Kurtz(1st)
+STOLEN BASES- L.Rengifo(1st)
+CAUGHT STEALING- T.Soderstrom
+WALKS- M.Trout-3, K.Carpenter, M.Olson-2, S.Murphy
+HIT BY PITCH- R.Greene
+STRIKE OUTS- M.Trout, T.Grisham-2, C.Raleigh-2, R.Greene-2, K.Carpenter,
+             C.Keith, S.Torkelson-2, T.Soderstrom, M.Olson-2, B.Rooker,
+             S.Langeliers, N.Kurtz, R.Laureano, N.Allen
+GIDP- M.Trout
+WILD PITCHES- C.Bassitt
+PASSED BALLS- S.Langeliers
+2-out RBI- N.Kurtz, K.Carpenter-3
+RLISP 2-out- R.Laureano, T.Grisham-3, C.Keith, M.Olson-2, S.Torkelson-4,
+             N.Allen, M.Andujar
+TEAM RISP- Tigers: 2 for 13  Athletics: 0 for 6
+
+The Detroit Tigers toppled the Oakland Athletics by a 5 to 1 score at Sutter
+Health Park.
+
+Oakland was unable to claim the lead after Detroit went ahead in the 2nd
+inning with 2 runs on 4 hits.  Riley Greene began things off when he clubbed
+a solo home run.  After an out was recorded, Colt Keith stepped in and he
+ripped a base-knock.  Spencer Torkelson then lined a one-base hit.  Luis
+Rengifo was up next and he banged out a single scoring the final run of the
+inning.  That was all the runs Drew Rasmussen(1-2) needed.  Neither team
+managed to score after the 3rd inning.  
+
+Chris Bassitt(0-1) took the loss. His ERA increased from 3.27 to 4.05 as he
+allowed 5 runs in 9 innings.
+[2]
+[1]SCORESHEET: 2026 Detroit Tigers at 2026 Oakland Athletics
+M.Trout-A1   A1:K       *3*:W>b1   C1:W>b1    D1:W>12 b  E1:G-DP/4
+                                              1          63>23 1o
+                                                         
+T.Grisha-A1  A2:G/31    B2:L/4     C2:K       D2:G/43    E2:K
+                                                         
+                                                         
+C.Raleig-A1  A3:K       B3:L/4     *5*:K      *7*:F/7    *9*:Si
+                                                         
+                                                         
+R.Greene-A1  *2*:HR>b#  B4:Si>13   C4:K       D4:K       E4:HBP>12
+                                                         
+                                                         
+K.Carpen-A1  A5:P/6     B5:HR>3#   C5:W>b1    D5:Si      E5:K
+W.Perez-E8              1# b#                            
+                                                         
+C.Keith-A1   A6:Si      B6:K       C6:WP>12   D6:Si>12   E6:G/3>23
+B.Willia-E8                        F/8                   12 
+                                                         
+S.Torkel-A1  A7:Si>12   *4*:F/8    *6*:K      D7:PB>23   E7:F/8
+                                              12 K       
+                                                         
+L.Rengif-A1  A8:Si>2#   B8:Si      C8:F/9     *8*:Si
+             13                               
+                                              
+J.Baez-A1    A9:L-DP/6  B9:SB>12   C9:Si      D9:Si>12
+C.Norby-D9   5>3o       F/8                   
+G.Arias-E3                                    
+
+J.Wilson-A1  A1:G/43    B1:F/9     C1:Si      *8*:G/53
+                                              
+                                              
+T.Soders-A1  A2:G/43    B2:Si CS/  C2:Do>13   D2:K
+                        24>1o                 
+                                              
+M.Chapma-A1  A3:F/7     *4*:G/63   C3:G/3     D3:F/8
+                                              
+                                              
+M.Olson-A1   *2*:W>b1   B4:K       C4:K       *9*:W>b1
+                                              
+                                              
+B.Rooker-A1  A5:L/6     B5:K       *7*:L/6    D5:G/43>1
+                                              2
+                                              
+S.Langel-A1  A6:F/8     *5*:K      C6:Si      D6:L/5
+                                              
+                                              
+N.Kurtz-A1   A7:Do>1#   B7:K       C7:F/7     D7:P/6
+M.Anduja-C7                                   
+                                              
+R.Laurea-A1  A8:G/53    B8:K       C8:W>12 b
+S.Murphy-C8                        1
+C.McCorm-D1                        
+N.Allen-A1   *3*:L/6    *6*:K      C9:G/23
+                                   
+                                   
+
+

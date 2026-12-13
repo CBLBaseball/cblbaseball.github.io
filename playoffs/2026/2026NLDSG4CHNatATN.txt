@@ -1,0 +1,123 @@
+[1]BOXSCORE: 2026 Chicago (NL) Cubs At 2026 Atlanta Braves            10/10/2025
+Updated W/L Records: Chicago (NL)(3-1) Atlanta(1-3)
+
+[1]  Cubs               AB  R  H RBI AVG     Braves             AB  R  H RBI AVG
+  P.Crow-Armstrong CF 4  0  1  0 .250     K.Paris CF          3  0  0  0 .000  
+  N.Hoerner 2B        4  0  0  0 .250   B-M.Harris CF         1  0  0  0 .067  
+  P.Goldschmidt 1B    4  1  1  0 .200     O.Albies 2B         4  0  2  1 .235  
+  S.Suzuki RF         4  0  0  0 .143     D.Swanson SS        4  1  2  1 .438  
+  K.Schwarber DH      3  0  0  0 .357     F.Freeman 1B        4  0  1  0 .200  
+  E.Duran SS          2  0  1  1 .333     W.Contreras C       4  1  0  0 .214  
+A-M.Dubon SS          1  0  0  0 .286     A.Hays LF           3  0  0  0 .308  
+  Y.Diaz C            3  0  1  0 .267   C-C.Yelich PH         1  0  0  0 .333  
+  I.Happ LF           3  0  0  0 .143   D-A.Roden LF          0  0  0  0 ----  
+  R.Urias 3B          3  0  0  0 .214     D.Baldwin DH        4  2  3  0 .286  
+                                          A.Riley 3B          4  1  3  3 .357  
+                                          R.Acuna RF          3  0  0  0 .222  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      31  1  4  1                 Totals      35  5 11  5
+
+A-Subbed Defensively (SS) For Duran In 5th Inning
+B-Subbed Defensively (CF) For Paris In 6th Inning
+C-Pinch Hit For Hays In 8th Inning
+D-Subbed Defensively (LF) For Yelich In 9th Inning
+
+Cubs............ 0 0 0  1 0 0  0 0 0  -  1  4  0
+Braves.......... 0 2 0  0 0 1  1 1    -  5 11  0
+
+[1]Cubs (3-1)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+C.Sanchez LOSS(1-1)          6 2/3   8   4   4   1  10   2   3.07  A1 D2
+T.Beck                       1 1/3   3   1   1   0   1   0   6.75  D3
+[1]Totals                    8      11   5   5   1  11   2
+
+[1]Braves (1-3)             IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+S.Schwellenb WIN(1-0)        9       4   1   1   0  10   0   1.00  A1
+[1]Totals                    9       4   1   1   0  10   0
+
+ATTENDANCE- 39,987 DATE- Friday, October 10th 2025 TIME- Night 
+UMPIRES- Roberto Ortiz, Alfonso Marquez, Lance Barrett, Mark Ripperger
+T- 2:27
+LEFT ON BASE- Cubs: 3  Braves: 7
+DOUBLE PLAYS- Cubs: 0  Braves: 0
+DOUBLES- P.Crow-Armstrong(1st), P.Goldschmidt(2nd), E.Duran(1st), O.Albies(1st)
+HOME RUNS- D.Swanson(1st), A.Riley(2nd)
+RBIs- E.Duran(1st), O.Albies(3rd), D.Swanson(1st), A.Riley-3(5th)
+WALKS- R.Acuna
+STRIKE OUTS- P.Crow-Armstrong, P.Goldschmidt, S.Suzuki-2, K.Schwarber-2,
+             Y.Diaz-2, I.Happ, R.Urias, K.Paris-3, M.Harris, D.Swanson-2,
+             F.Freeman-2, W.Contreras, R.Acuna-2
+2-out RBI- A.Riley-3, E.Duran, O.Albies
+RLISP 2-out- N.Hoerner-2, Y.Diaz, D.Swanson-2, R.Acuna
+TEAM RISP- Cubs: 1 for 5  Braves: 2 for 6
+
+Austin Riley hit one over the fence and had 3 RBI and Spencer Schwellenbach
+dominated striking out 10 Chicago (NL) batters at Truist Park where the
+Atlanta Braves beat the Chicago (NL) Cubs by the score of 5 to
+1.
+
+Schwellenbach(1-0) was virtually untouchable.  He surrendered only 4 hits and
+no walks in 9 innings.  Atlanta managed 11 hits in their victory.  
+
+The loss was charged to Cristopher Sanchez(1-1).  Despite taking the loss, he
+whiffed 10 batters in 6 and 2/3 innings.  'He was moving it around and
+spotting it very well.' John Arient said.  Schwellenbach pitched a great
+game. He deserves all the credit.'
+[2]
+[1]SCORESHEET: 2026 Chicago (NL) Cubs at 2026 Atlanta Braves
+P.Crow-A-A1  A1:F/8     B1:Do>13   C1:G/31    D1:K
+                                              
+                                              
+N.Hoerne-A1  A2:P/6     B2:G/63    *6*:G/53   *9*:G/53
+                                              
+                                              
+P.Goldsc-A1  A3:G/43    *4*:Do     C3:L/6     D3:K
+                                              
+                                              
+S.Suzuki-A1  *2*:K      B4:G/43>2  C4:K       D4:F/8
+                        3                     
+                                              
+K.Schwar-A1  A5:K       B5:K       *7*:F/8
+                                   
+                                   
+E.Duran-A1   A6:G/63    B6:Do>3#   C6:G/13
+M.Dubon-C2                         
+                                   
+Y.Diaz-A1    *3*:Si     B7:K       C7:K
+                                   
+                                   
+I.Happ-A1    A8:F/8     *5*:G/43   *8*:K
+                                   
+                                   
+R.Urias-A1   A9:Force/  B9:F/7     C9:K
+             54>1o b1              
+                                   
+
+K.Paris-A1   A1:K       *3*:K      C1:K       D1:K
+M.Harris-C3                                   
+                                              
+O.Albies-A1  A2:Si      B2:G/43    C2:G/13    D2:Do>3#
+                                              13
+                                              
+D.Swanso-A1  A3:K       B3:Si      *6*:HR>b#  D3:K
+                                              
+                                              
+F.Freema-A1  A4:L/4     B4:K       C4:K       *8*:Si
+                                              
+                                              
+W.Contre-A1  *2*:K      *4*:G/43   C5:F/8     D5:Force/
+                                              54>1o b1
+                                              
+A.Hays-A1    A6:G/63    B6:G/63    C6:G/63    D6:F/7
+C.Yelich-D6                                   
+A.Roden-E1                                    
+D.Baldwi-A1  A7:Si      B7:F/9     *7*:Si     D7:Si>12
+                                              
+                                              
+A.Riley-A1   A8:HR>1#   *5*:L/6    C8:Si>13   D8:Si>2#
+             b#                               13
+                                              
+R.Acuna-A1   A9:K       B9:W>b1    C9:K       D9:G/3
+                                              
+                                              
+
+

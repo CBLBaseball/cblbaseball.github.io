@@ -1,0 +1,139 @@
+[1]BOXSCORE: 2026 Oakland Athletics At 2026 Toronto Blue Jays         10/14/2025
+Updated W/L Records: Oakland(4-3) Toronto(3-4)
+
+[1]  Athletics          AB  R  H RBI AVG     Blue Jays          AB  R  H RBI AVG
+  J.Wilson SS         4  1  2  1 .226     I.Collins LF        2  0  0  0 .211  
+G-N.Allen SS          0  0  0  0 .143   A-A.Call PH,LF,RF     2  1  1  0 .429  
+  N.Kurtz DH          4  1  0  0 .190   E-B.Johnson PH,RF     1  0  0  0 .250  
+  T.Soderstrom LF     5  0  1  2 .300     B.Turang 2B         4  0  2  0 .258  
+  M.Chapman 3B        4  0  0  0 .200     V.Guerrero Jr 1B    4  0  0  0 .226  
+  M.Olson 1B          5  0  0  0 .276     A.Kirk C            5  0  2  2 .292  
+  S.Langeliers C      5  1  1  0 .185     B.Bichette DH       5  1  1  1 .313  
+  R.Laureano RF,CF    4  2  2  2 .154     L.Raley RF          2  1  1  0 .333  
+  D.Hernaiz 2B        3  1  1  0 .250   B-A.Thomas PH,LF,CF   3  0  1  0 .333  
+F-D.Lemahieu PH       0  1  0  0 .000     T.Story SS          5  0  2  0 .346  
+H-Z.Gelof 2B          0  0  0  0 .000     E.Clement 3B        4  0  1  0 .267  
+  J.Marsee CF         1  0  0  0 .100     M.Straw CF          3  1  1  1 .214  
+C-B.Rooker PH,RF      2  1  1  2 .286   D-C.Thomas PH,LF      1  0  0  0 .000  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      37  8  8  7                 Totals      41  4 12  4
+
+A-Pinch Hit For Collins In 5th Inning
+B-Pinch Hit For Raley In 6th Inning
+C-Pinch Hit For Marsee In 8th Inning
+D-Pinch Hit For Straw In 8th Inning
+E-Pinch Hit For Call In 9th Inning
+F-Pinch Hit For Hernaiz In 10th Inning
+G-Subbed Defensively (SS) For Wilson In 10th Inning
+H-Subbed Defensively (2B) For Lemahieu In 10th Inning
+
+Athletics....... 0 2 0  0 0 0  0 2 0  4 -  8  8  0
+Blue Jays....... 0 1 0  1 0 0  2 0 0  0 -  4 12  1
+
+[1]Athletics (4-3)          IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+T.Sugano                     7      10   4   4   2   3   1   7.11  A1 D5
+L.Morales WIN(1-0)           2       1   0   0   0   1   0   0.00  D6 E3
+M.Miller                     1       1   0   0   0   1   0   4.50  E4
+[1]Totals                   10      12   4   4   2   5   1
+
+[1]Blue Jays (3-4)          IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+M.Wacha                      7       5   4   4   3   4   2   2.63  A1 D1
+B.Little                     1 2/3   0   0   0   0   0   0   0.00  D2 D5
+A.Blubaugh LOSS(0-1)         0 2/3   2   4   3   2   0   0  11.57  D6 E2
+Y.Kikuchi                    0 1/3   1   0   0   0   1   0   2.08  E3 E5
+L.Varland                    0 1/3   0   0   0   0   1   0  12.00  E6
+[1]Totals                   10       8   8   7   5   6   2
+
+ATTENDANCE- 38,092 DATE- Tuesday, October 14th 2025 TIME- Night 
+UMPIRES- Ramon De Jesus, Junior Valentine, Adrian Johnson, Quinn Wolcott
+T- 3:16
+LEFT ON BASE- Athletics: 4  Blue Jays: 9
+DOUBLE PLAYS- Athletics: 1  Blue Jays: 2
+ERRORS- E.Clement
+DOUBLES- S.Langeliers(3rd), E.Clement(3rd)
+TRIPLES- D.Hernaiz(1st)
+HOME RUNS- R.Laureano(2nd), B.Rooker(5th), B.Bichette(2nd)
+RBIs- J.Wilson(1st), T.Soderstrom-2(8th), R.Laureano-2(4th), B.Rooker-2(8th),
+      A.Kirk-2(5th), B.Bichette(4th), M.Straw(2nd)
+STOLEN BASES- T.Story(3rd)
+WALKS- J.Wilson, N.Kurtz, M.Chapman, D.Lemahieu, J.Marsee, B.Turang,
+       V.Guerrero Jr
+STRIKE OUTS- J.Wilson, N.Kurtz, M.Olson, S.Langeliers-2, R.Laureano, B.Turang,
+             B.Bichette, A.Thomas, T.Story-2
+GIDP- T.Soderstrom-2, B.Bichette
+2-out RBI- R.Laureano-2
+RLISP 2-out- B.Bichette-2, I.Collins, M.Straw, S.Langeliers
+TEAM RISP- Athletics: 4 for 10  Blue Jays: 2 for 11
+WEB GEMS- Bot 6th: Matt Chapman robbed Alek Thomas of a base hit.
+
+The Oakland Athletics offense put up 4 runs on the scoreboard in the 10th
+inning and toppled the Toronto Blue Jays in 10 innings by a 8 to 4 score at
+Rogers Centre.
+
+Both teams were tied at 4 runs apiece after nine innings. Finally, Oakland
+prevailed in the 10th inning.  The biggest moment was provided by Tyler
+Soderstrom who silenced the stadium when he lined a base-hit bringing in two
+baserunners.  Despite losing, Toronto out-hit Oakland 12 to 8.  
+
+Luis Morales(1-0) picked up the victory, allowing no runs in 2 innings. A.J.
+Blubaugh(0-1) was the loser in relief.  He surrendered 4 runs and 2 hits in
+2/3 of an inning.
+[2]
+[1]SCORESHEET: 2026 Oakland Athletics at 2026 Toronto Blue Jays
+J.Wilson-A1  A1:F/9     B1:Si>13   *6*:K      D1:W>b1    E1:Si>2#
+N.Allen-E7                                               13
+                                                         
+N.Kurtz-A1   A2:L/4     B2:K       C2:G/31    D2:FO/2    E2:W>12 b
+                                                         1
+                                                         
+T.Soders-A1  A3:P/3     B3:G-DP/4  C3:F/8     D3:G-DP/3  E3:Si>3#
+                        63>1o                 63>1o      2# 13
+                                                         
+M.Chapma-A1  *2*:G/63   *4*:F/9    *7*:W>b1   *9*:G/63   E4:E/5>3#
+                                                         23 
+                                                         
+M.Olson-A1   A5:L/4     B5:F/8     C5:Force/  D5:G/43    E5:K
+                                   16>1o b1              
+                                                         
+S.Langel-A1  A6:Do      B6:K       C6:F/7     D6:F/8     E6:K
+                                                         
+                                                         
+R.Laurea-A1  A7:HR>2#   *5*:G/63   C7:K       *10*:Si
+             b#                               
+                                              
+D.Hernai-A1  A8:L/6     B8:F/8     *8*:Tr     D8:W>12 b
+D.Lemahi-D8                                   1
+Z.Gelof-E7                                    
+J.Marsee-A1  *3*:W>b1   B9:G/31    C9:HR>3#   D9:F/8
+B.Rooker-C9                        b#         
+                                              
+
+I.Collin-A1  A1:G/63    B1:F/9     *5*:G/43   D1:Si>12   *9*:G/13
+A.Call-C1                                                
+B.Johnso-E1                                              
+B.Turang-A1  A2:Si      *3*:K      C2:W>b1    D2:Si>23   E2:G/43
+                                              12         
+                                                         
+V.Guerre-A1  A3:W>12 b  B3:F/9     C3:F/9     D3:P/4     E3:F/9
+             1                                           
+                                                         
+A.Kirk-A1    A4:FO/5    B4:P/5     C4:Si>13   D4:Si>3#   *10*:FO/5
+                                              2# 13      
+                                                         
+B.Bichet-A1  A5:K       *4*:HR>b#  C5:F/8     D5:G-DP/3  E5:G/43
+                                              61>1o      
+                                                         
+L.Raley-A1   *2*:Si     B6:G/43    *6*:G/53   *8*:K      E6:Si
+A.Thomas-C6                                              
+                                                         
+T.Story-A1   A7:Si>13   B7:K       C7:G/13    D7:Si      E7:K
+                                                         
+                                                         
+E.Clemen-A1  A8:SB>12   B8:Do      C8:G/63    D8:FO/2
+             L/5                              
+                                              
+M.Straw-A1   A9:G/63>3  B9:P/5     *7*:Si     D9:G/53
+C.Thomas-D9  # 23                             
+                                              
+
+

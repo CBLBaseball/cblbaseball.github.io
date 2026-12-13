@@ -1,0 +1,127 @@
+[1]BOXSCORE: 2026 Boston Red Sox At 2026 Detroit Tigers               10/14/2025
+Updated W/L Records: Boston(6-4) Detroit(4-3)
+
+[1]  Red Sox            AB  R  H RBI AVG     Tigers             AB  R  H RBI AVG
+  J.Duran LF          4  0  1  0 .182     M.Trout DH          2  0  0  0 .158  
+  C.Correa 3B         4  0  0  0 .171     T.Grisham CF        3  1  1  0 .192  
+  R.Gonzalez 2B       4  0  0  0 .278     C.Raleigh C         3  1  0  0 .115  
+  R.Refsnyder RF      0  0  0  0 .250     R.Greene LF         4  0  0  0 .167  
+A-R.Anthony PH,RF     3  0  0  0 .200     S.Torkelson 1B      3  0  1  0 .440  
+  J.Burger 1B         3  0  0  0 .167     K.Carpenter RF      4  1  1  3 .071  
+  R.Devers DH         3  0  0  0 .270   B-B.Williamson RF,3B  0  0  0  0 .231  
+  M.Betts SS          2  0  0  0 .290     C.Keith 3B          3  1  2  1 .300  
+  C.Narvaez C         3  0  0  0 .125   D-W.Perez RF          0  0  0  0 .231  
+  C.Rafaela CF        3  0  1  0 .182     J.Baez SS           3  0  0  0 .222  
+                                        C-G.Arias SS          0  0  0  0 .133  
+                                          L.Rengifo 2B        2  0  0  0 .182  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      29  0  2  0                 Totals      27  4  5  4
+
+A-Pinch Hit For Refsnyder In 2nd Inning
+B-Subbed Defensively (RF) For Carpenter In 9th Inning
+C-Subbed Defensively (SS) For Baez In 9th Inning
+D-Subbed Defensively (RF) For Keith In 9th Inning
+
+Red Sox......... 0 0 0  0 0 0  0 0 0  -  0  2  0
+Tigers.......... 0 0 0  3 0 1  0 0    -  4  5  0
+
+[1]Red Sox (6-4)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+N.Pivetta LOSS(1-2)          8       5   4   4   5   5   2   2.25  A1
+[1]Totals                    8       5   4   4   5   5   2
+
+[1]Tigers (4-3)             IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+J.Dreyer                     1       0   0   0   0   0   0   0.00  A1 A3
+T.Melton WIN(1-0)            4 1/3   0   0   0   2   2   0   0.00  A4 B9
+A.Uribe HOLD(1st)            2 2/3   2   0   0   0   3   0   2.70  C1 D1
+R.Henriquez SAVE(1st)        1       0   0   0   0   3   0   0.00  D2
+[1]Totals                    9       2   0   0   2   8   0
+
+ATTENDANCE- 40,145 DATE- Tuesday, October 14th 2025 TIME- Night 
+UMPIRES- Manny Gonzalez, Nestor Ceja, Todd Tichenor, Cory Blaser
+T- 2:21
+LEFT ON BASE- Red Sox: 4  Tigers: 5
+DOUBLE PLAYS- Red Sox: 2  Tigers: 0
+DOUBLES- C.Rafaela(2nd)
+HOME RUNS- K.Carpenter(1st), C.Keith(1st)
+RBIs- K.Carpenter-3(3rd), C.Keith(1st)
+WALKS- R.Anthony, M.Betts, M.Trout, T.Grisham, C.Raleigh, S.Torkelson,
+       L.Rengifo
+HIT BY PITCH- M.Trout
+STRIKE OUTS- J.Duran, C.Correa, R.Gonzalez, R.Anthony, J.Burger, R.Devers-2,
+             C.Narvaez, M.Trout-2, R.Greene, K.Carpenter, J.Baez
+GIDP- T.Grisham
+2-out RBI- K.Carpenter-3, C.Keith
+RLISP 2-out- C.Narvaez, R.Greene-2, R.Anthony
+TEAM RISP- Red Sox: 1 for 5  Tigers: 1 for 5
+
+Troy Melton(1-0) was the winner as Detroit Tigers shutout the Boston Red Sox
+by a 4 to 0 score at Comerica Park.
+
+Detroit scored 3 runs in the 4th inning when they had 3 base hits.  Trent
+Grisham led off and started the rally when he hit a single.  Cal Raleigh
+followed next and he drew a walk.  Riley Greene was next to bat, but he was a
+strikeout victim.  One out later, Kerry Carpenter came to the plate and
+rifled a three-run blast.  Detroit had 5 hits for the night while Boston had
+2.  
+
+Ronny Henriquez recorded the save, his 1st.  Nick Pivetta(1-2) took the loss.
+He surrendered 4 runs and 5 hits in 8 innings.
+[2]
+[1]SCORESHEET: 2026 Boston Red Sox at 2026 Detroit Tigers
+J.Duran-A1   A1:P/4     *4*:K      C1:G/43    D1:Si>23
+                                              
+                                              
+C.Correa-A1  A2:P/5     B2:G/63    C2:G/53    D2:K
+                                              
+                                              
+R.Gonzal-A1  A3:G/63    B3:G/43    *7*:G/63   D3:K
+                                              
+                                              
+R.Refsny-A1  *2*:G/63   *5*:W>b1   C4:G/43    D4:K
+R.Anthon-A4                                   
+                                              
+J.Burger-A1  A5:L/5     B5:P/6     C5:K
+                                   
+                                   
+R.Devers-A1  A6:G/43    B6:K       *8*:K
+                                   
+                                   
+M.Betts-A1   *3*:G/63   B7:W>12 b  C7:G/63
+                        1          
+                                   
+C.Narvae-A1  A8:F/7     B8:L/6     C8:K
+                                   
+                                   
+C.Rafael-A1  A9:F/8     *6*:P/6    *9*:Do
+                                   
+                                   
+
+M.Trout-A1   A1:K       B1:K       C1:HBP>12  D1:W>b1
+                                              
+                                              
+T.Grisha-A1  A2:L/4     *4*:Si     C2:W>23 1  D2:G-DP/1
+                                   2 b1       63>1o
+                                              
+C.Raleig-A1  A3:F/7     B3:W>12 b  C3:F-DP/9  *8*:P/3
+                        1          2>3o 23 1  
+                                   2          
+R.Greene-A1  *2*:P/2    B4:K       C4:P/4     D4:G/43
+                                              
+                                              
+S.Torkel-A1  A5:Si      B5:F/8     *6*:L/5    D5:W>b1
+                                              
+                                              
+K.Carpen-A1  A6:Force/  B6:HR>2#   C6:K       D6:F/7
+B.Willia-D7  46>1o b1   1# b#                 
+                                              
+C.Keith-A1   A7:G/63    B7:Si      C7:HR>b#
+W.Perez-D7                         
+                                   
+J.Baez-A1    *3*:L/5    B8:K       C8:G/31
+G.Arias-D7                         
+                                   
+L.Rengif-A1  A9:L/4     *5*:W>b1   *7*:F/8
+                                   
+                                   
+
+

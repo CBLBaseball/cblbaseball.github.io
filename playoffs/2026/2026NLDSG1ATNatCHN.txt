@@ -1,0 +1,123 @@
+[1]BOXSCORE: 2026 Atlanta Braves At 2026 Chicago (NL) Cubs             10/6/2025
+Updated W/L Records: Atlanta(0-1) Chicago (NL)(1-0)
+
+[1]  Braves             AB  R  H RBI AVG     Cubs               AB  R  H RBI AVG
+  O.Albies 2B         4  0  1  0 .250     N.Hoerner 2B        4  0  1  0 .250  
+  M.Harris CF         4  0  1  0 .250     P.Crow-Armstrong CF 4  0  1  0 .250  
+  D.Swanson SS        4  0  1  0 .250     P.Goldschmidt 1B    3  0  1  0 .333  
+  F.Freeman 1B        4  0  0  0 .000     S.Suzuki RF         4  0  1  0 .250  
+  W.Contreras C       4  0  2  0 .500     K.Schwarber DH      3  2  2  0 .667  
+  A.Hays LF           2  0  1  0 .500     Y.Diaz C            4  0  0  0 .000  
+B-C.Yelich PH         1  0  0  0 .000   A-M.Amaya C           0  0  0  0 ----  
+  D.Baldwin DH        4  1  0  0 .000     I.Happ LF           4  1  2  0 .500  
+  A.Riley 3B          3  1  1  2 .333     M.Dubon SS          2  0  1  3 .500  
+  R.Acuna RF          2  0  0  0 .000     R.Urias 3B          3  0  1  0 .333  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      32  2  7  2                 Totals      31  3 10  3
+
+A-Subbed Defensively (C ) For Diaz In 9th Inning
+B-Pinch Hit For Hays In 9th Inning
+
+Braves.......... 0 0 0  0 2 0  0 0 0  -  2  7  0
+Cubs............ 0 2 0  0 0 1  0 0    -  3 10  1
+
+[1]Braves (0-1)             IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+M.Fried LOSS(0-1)            5 2/3  10   3   3   1   6   0   4.76  A1 C9
+H.Waldrep                    1 1/3   0   0   0   1   0   0   0.00  D1 D4
+A.Ashby                      1       0   0   0   0   1   0   0.00  D5
+[1]Totals                    8      10   3   3   2   7   0
+
+[1]Cubs (1-0)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+C.Sanchez WIN(1-0)           8       7   2   1   2   7   1   1.13  A1 D4
+D.Palencia SAVE(1st)         1       0   0   0   0   1   0   0.00  D5
+[1]Totals                    9       7   2   1   2   8   1
+
+ATTENDANCE- 39,972 DATE- Monday, October 6th 2025 TIME- Night 
+UMPIRES- Alan Porter, Jim Wolf, Ryan Blakney, Sean Barber
+T- 3:04
+LEFT ON BASE- Braves: 5  Cubs: 7
+DOUBLE PLAYS- Braves: 1  Cubs: 3
+ERRORS- N.Hoerner
+DOUBLES- I.Happ(1st)
+HOME RUNS- A.Riley(1st)
+RBIs- A.Riley-2(2nd), M.Dubon-3(3rd)
+CAUGHT STEALING- N.Hoerner
+SACRIFICE FLIES- M.Dubon
+WALKS- A.Hays, R.Acuna, P.Goldschmidt, K.Schwarber
+STRIKE OUTS- F.Freeman-4, C.Yelich, D.Baldwin, A.Riley, R.Acuna,
+             P.Crow-Armstrong, S.Suzuki-2, Y.Diaz, I.Happ, M.Dubon, R.Urias
+GIDP- W.Contreras, D.Baldwin, S.Suzuki
+WILD PITCHES- C.Sanchez
+RLISP 2-out- P.Crow-Armstrong, M.Harris, Y.Diaz, D.Baldwin, N.Hoerner
+TEAM RISP- Braves: 0 for 3  Cubs: 1 for 3
+WEB GEMS- Top 7th: Nico Hoerner robbed Austin Riley of a base hit.
+
+The Chicago (NL) Cubs edged the Atlanta Braves at Wrigley Field by the score
+of 3 to 2.
+
+Cristopher Sanchez(1-0) pitched a fine game.  He allowed 7 hits and 2 walks in
+8 innings.  Atlanta was retired without difficulty in the 9th.  
+
+Sanchez got relief help from Daniel Palencia who gained credit for his 1st
+save.  The losing pitcher was Max Fried(0-1).  He pitched 5 and 2/3 innings
+and surrendered 10 hits and 1 walk.
+
+[2]
+[1]SCORESHEET: 2026 Atlanta Braves at 2026 Chicago (NL) Cubs
+O.Albies-A1  A1:P/6     B1:Si      C1:Force/  D1:F/7
+                                   54>1o b1   
+                                              
+M.Harris-A1  A2:Si      B2:WP>12   C2:G/43    *8*:G/63
+                        F/8                   
+                                              
+D.Swanso-A1  A3:L-DP/4  *4*:Si     *6*:G/43   D3:F/9
+             3>1o                             
+                                              
+F.Freema-A1  *2*:K      B4:K       C4:K       D4:K
+                                              
+                                              
+W.Contre-A1  A5:Si      B5:G-DP/4  C5:Si      *9*:G/13
+                        63>1o                 
+                                              
+A.Hays-A1    A6:W>12 b  *5*:G/63   C6:Si>12   D6:K
+C.Yelich-D6  1                                
+                                              
+D.Baldwi-A1  A7:G-DP/4  B7:E/4     C7:K       D7:G/13
+             63>1o                            
+                                              
+A.Riley-A1   *3*:K      B8:HR>1#   *7*:G/43
+                        b#         
+                                   
+R.Acuna-A1   A9:F/9     B9:W>b1    C9:K
+                                   
+                                   
+
+N.Hoerne-A1  A1:F/9     B1:Si>13   *5*:G/53   D1:F/7
+                        CS/26>1o              
+                                              
+P.Crow-A-A1  A2:G/31    *3*:K      C2:Si      *7*:F/8
+                                              
+                                              
+P.Goldsc-A1  A3:Si      B3:L/6     C3:F/7     D3:W>b1
+                                              
+                                              
+S.Suzuki-A1  A4:K       B4:Si      C4:K       D4:G-DP/6
+                                              43>1o
+                                              
+K.Schwar-A1  *2*:W>b1   B5:Si>13   *6*:Si     *8*:G/63
+                                              
+                                              
+Y.Diaz-A1    A6:L/5     B6:F/8     C6:K       D6:P/2
+M.Amaya-D8                                    
+                                              
+I.Happ-A1    A7:Do>13   *4*:P/4    C7:Si>13   D7:K
+                                              
+                                              
+M.Dubon-A1   A8:Si>3#   B8:K       C8:SF/7>3
+             2#                    #
+                                   
+R.Urias-A1   A9:K       B9:G/13    C9:Si>12
+                                   
+                                   
+
+

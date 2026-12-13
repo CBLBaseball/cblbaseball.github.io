@@ -1,0 +1,152 @@
+[1]BOXSCORE: 2026 Chicago (NL) Cubs At 2026 Los Angeles(NL) Dodgers   10/24/2025
+Updated W/L Records: Chicago (NL)(8-4) Los Angeles(NL)(7-5)
+
+[1]  Cubs               AB  R  H RBI AVG     Dodgers            AB  R  H RBI AVG
+  N.Hoerner 2B        5  2  3  3 .320     G.Perdomo SS        4  0  1  0 .375  
+  P.Crow-Armstrong CF 6  0  0  0 .146     M.Vargas 3B,1B      4  0  0  0 .143  
+  P.Goldschmidt 1B    5  0  1  1 .156     M.Busch 1B          3  0  0  0 .220  
+  K.Schwarber DH      4  1  1  0 .244   F-M.Maldonado PH      0  0  0  0 .200  
+  S.Suzuki RF         4  0  0  0 .214   G-C.Seager PH,3B      2  1  1  0 .200  
+  Y.Diaz C            3  0  0  0 .238     A.Pages RF          5  1  3  2 .283  
+E-M.Amaya C           1  1  1  01.000     H.Bader CF,LF,CF    4  0  0  0 .220  
+  I.Happ LF           3  1  0  0 .205     E.Hernandez DH      2  0  0  0 .286  
+  M.Dubon SS          5  0  1  1 .200   A-B.Marsh PH,DH       3  0  2  0 .300  
+  R.Urias 3B          3  0  1  0 .219     T.O'Neill LF        2  0  0  0 .083  
+                                        B-T.Edman PH,CF,LF    2  0  1  0 .179  
+                                        H-J.McCann PH         1  0  0  0 .375  
+                                          W.Smith C           3  0  1  0 .424  
+                                          A.Rosario 2B        2  0  0  0 .429  
+                                        C-M.Muncy PH          0  0  0  0 .375  
+                                        D-S.Haggerty PH,2B    2  0  0  0 .111  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      39  5  8  5                 Totals      39  2  9  2
+
+A-Pinch Hit For Hernandez In 7th Inning
+B-Pinch Hit For O'Neill In 7th Inning
+C-Pinch Hit For Rosario In 8th Inning
+D-Pinch Hit For Muncy In 8th Inning
+E-Subbed Defensively (C ) For Diaz In 9th Inning
+F-Pinch Hit For Busch In 9th Inning
+G-Pinch Hit For Maldonado In 9th Inning
+H-Pinch Hit For Edman In 11th Inning
+
+Cubs............ 1 0 0  1 0 0  0 0 0  0 3 -  5  8  0
+Dodgers......... 0 0 0  0 0 0  0 0 2  0 0 -  2  9  0
+
+[1]Cubs (8-4)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+C.Sanchez                    6       2   0   0   4   5   0   2.18  A1 C3
+I.Hamilton HOLD(1st)         1       2   0   0   0   1   0   0.00  C4 C8
+C.Thielbar HOLD(2nd)         1       0   0   0   0   0   0   5.40  C9 D2
+D.Palencia BS(1st)           0 1/3   4   2   2   0   1   1   5.06  D3 D7
+B.King                       0 2/3   0   0   0   0   0   0  10.13  D8 D9
+M.Boyd WIN(3-0)              1       1   0   0   1   1   0   1.06  E1 E5
+T.Beck SAVE(1st)             1       0   0   0   0   1   0   8.31  E6
+[1]Totals                   11       9   2   2   5   9   1
+
+[1]Dodgers (7-5)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+J.Luzardo                    0 2/3   2   1   1   0   2   0   6.23  A1 A4
+S.Armstrong                  3       3   1   1   0   2   0   1.35  A5 B6
+G.Canning                    0 1/3   1   0   0   2   0   0   2.25  B7 C1
+C.Sulser                     1       0   0   0   0   0   0   0.00  C2 C4
+E.Sabrowski                  1       0   0   0   1   3   0   7.36  C5 C8
+E.Sheehan                    1 1/3   0   0   0   1   3   0   2.70  C9 D4
+Y.Yamamoto                   1 2/3   0   0   0   2   1   0   4.19  D5 E1
+J.Hader LOSS(0-1)            2       2   3   3   1   5   1   7.11  E2
+[1]Totals                   11       8   5   5   7  16   1
+
+ATTENDANCE- 55,710 DATE- Friday, October 24th 2025 TIME- Night 
+UMPIRES- Junior Valentine, Adrian Johnson, Quinn Wolcott, Ramon De Jesus
+T- 3:02
+LEFT ON BASE- Cubs: 9  Dodgers: 9
+DOUBLE PLAYS- Cubs: 3  Dodgers: 1
+DOUBLES- M.Dubon(2nd), R.Urias(2nd), A.Pages(5th), B.Marsh(4th)
+TRIPLES- N.Hoerner(2nd)
+HOME RUNS- N.Hoerner(1st), A.Pages(2nd)
+RBIs- N.Hoerner-3(4th), P.Goldschmidt(2nd), M.Dubon(9th), A.Pages-2(8th)
+STOLEN BASES- S.Haggerty(1st)
+WALKS- N.Hoerner, S.Suzuki, Y.Diaz, I.Happ-2, R.Urias-2, G.Perdomo, M.Vargas,
+       H.Bader, W.Smith-2
+HIT BY PITCH- K.Schwarber
+STRIKE OUTS- P.Crow-Armstrong-4, P.Goldschmidt-2, K.Schwarber, S.Suzuki-2,
+             I.Happ-2, M.Dubon-3, R.Urias-2, M.Busch, C.Seager, A.Pages,
+             H.Bader-3, E.Hernandez, B.Marsh, T.O'Neill
+GIDP- Y.Diaz, M.Vargas, M.Busch, A.Rosario
+WILD PITCHES- I.Hamilton
+2-out RBI- M.Dubon, N.Hoerner-3
+RLISP 2-out- N.Hoerner-2, T.O'Neill, T.Edman, M.Vargas, S.Haggerty, W.Smith
+TEAM RISP- Cubs: 4 for 8  Dodgers: 0 for 11
+
+Second baseman Nico Hoerner jacked one out of the ballyard and had 3 RBI at
+Dodger Stadium where the Chicago (NL) Cubs beat the Los Angeles(NL) Dodgers
+in 11 innings by the score of 5 to 2.
+
+Both teams had scored 2 runs after nine full innings.  Chicago (NL) ended up
+winning it in the 11th inning.  Miguel Amaya led off and started the attack
+as he hit a single.  Ian Happ followed and he drew a walk.  Mauricio Dubon
+was next to bat, but he was a strikeout victim.  Ramon Urias was next to the
+plate, but was promptly struck out.  Hoerner came up to bat and belted a
+three-run homer.  Chicago (NL) had a total of 8 hits for the game.  
+
+The winning pitcher was Matt Boyd(3-0) who allowed no runs in 1 inning.
+Tristan Beck was credited with his 1st save.  Josh Hader(0-1) was the loser
+in relief.  He allowed Chicago (NL) 3 runs in 2 innings of work.  
+
+[2]
+[1]SCORESHEET: 2026 Chicago (NL) Cubs at 2026 Los Angeles(NL) Dodgers
+N.Hoerne-A1  A1:Tr      B1:Si>2o   C1:F/8     D1:W>b1    E1:G/3     F1:HR>2#
+                                                                    1# b#
+                                                                    
+P.Crow-A-A1  A2:K       B2:K       *5*:G/43   D2:K       *10*:K     F2:F/9
+                                                                    
+                                                                    
+P.Goldsc-A1  A3:Si>3#   B3:F/9     C3:G/43    D3:K       E3:K
+                                                         
+                                                         
+K.Schwar-A1  A4:K       *4*:Si     C4:L/3     *8*:G/43   E4:HBP
+                                                         
+                                                         
+S.Suzuki-A1  A5:G/43    B5:F/7     *6*:K      D5:W>b1    E5:K
+                                                         
+                                                         
+Y.Diaz-A1    *2*:G/63   B6:P/6     C6:W>b1    D6:G-DP/6  *11*:Si
+M.Amaya-E2                                    43>1o      
+                                                         
+I.Happ-A1    A7:G/43    B7:W>12 b  C7:K       *9*:K      E7:W>12 b
+                        1                                1
+                                                         
+M.Dubon-A1   A8:K       B8:Do>2#   C8:K       D8:F/9     E8:K
+                        13                               
+                                                         
+R.Urias-A1   *3*:Do     B9:W>b1    *7*:K      D9:W>b1    E9:K
+                                                         
+                                                         
+
+G.Perdom-A1  A1:Si      *4*:G/63   C1:W>12 b  D1:P/6     *10*:F/9
+                                   1                     
+                                                         
+M.Vargas-A1  A2:G-DP/4  B2:G/43    C2:W>23 1  D2:SB>12   E2:F/8
+             63>1o                 2 b1       F/9        
+                                                         
+M.Busch-A1   A3:G/43    B3:K       C3:G-DP/4  *9*:Si     E3:K
+M.Maldon-D3                        63>1o                 
+C.Seager-D3                                              
+A.Pages-A1   *2*:K      *5*:Do     *7*:G/63   D4:HR>1#   *11*:Si
+                                              b#         
+                                                         
+H.Bader-A1   A5:G/63    B5:K       C5:K       D5:K       E5:W>12 b
+                                                         1
+                                                         
+E.Hernan-A1  A6:G/31    B6:K       C6:Do      D6:Si      E6:K
+B.Marsh-C6                                               
+                                                         
+T.O'Neil-A1  *3*:K      B7:L/6     C7:WP>23   D7:Si>12   E7:Force/
+T.Edman-C7                         L/4                   46>23 1o
+J.McCann-E7                                              b1
+W.Smith-A1   A8:W>b1    *6*:W>b1   *8*:Si     D8:P/6     E8:Force/
+                                                         64>1o b1
+                                                         
+A.Rosari-A1  A9:G-DP/5  B9:Force/  C9:Force/  D9:G/53
+M.Muncy-C9   43>1o      14>1o b1   64>1o b1   
+S.Hagger-C9                                   
+
+

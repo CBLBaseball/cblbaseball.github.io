@@ -1,0 +1,136 @@
+[1]BOXSCORE: 2026 Oakland Athletics At 2026 Detroit Tigers            10/16/2025
+Updated W/L Records: Oakland(5-3) Detroit(4-4)
+
+[1]  Athletics          AB  R  H RBI AVG     Tigers             AB  R  H RBI AVG
+  M.Andujar LF        4  0  0  0 .083     C.Norby DH          3  0  0  0 .000  
+G-T.Soderstrom LF     0  0  0  0 .300   E-A.Monasterio PH,DH, 1  0  0  0 .333  
+  J.Wilson SS         4  0  2  1 .257     R.Greene LF         4  0  0  0 .136  
+H-D.Lemahieu 2B       0  0  0  0 .000     M.Trout RF          4  1  2  0 .217  
+  S.Langeliers C      4  0  0  0 .161     C.Raleigh C         4  1  1  2 .133  
+  B.Rooker DH         4  0  1  0 .280     S.Torkelson 1B      4  1  1  0 .414  
+  M.Olson 1B          4  0  0  0 .242     T.Grisham CF        4  0  1  0 .200  
+  M.Chapman 3B        4  0  0  0 .172     G.Arias SS,2B       3  0  0  0 .111  
+  R.Laureano RF       3  1  1  0 .172     J.Baez 3B           3  0  1  0 .238  
+F-N.Kurtz PH          1  0  0  0 .182     L.Rengifo 2B        2  0  0  0 .154  
+I-C.McCormick RF      0  0  0  0 ----   C-C.Keith PH          0  0  0  0 .300  
+  D.Hernaiz 2B        0  1  0  0 .250   D-K.Carpenter PH      1  0  0  0 .067  
+A-S.Murphy PH         1  1  1  2 .333     R.Henriquez P       0  0  0  0 ----  
+B-N.Allen 2B,SS       2  0  0  0 .111                                          
+  J.Marsee CF         4  1  2  0 .214                                          
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      35  4  7  3                 Totals      33  3  6  2
+
+A-Pinch Hit For Hernaiz In 4th Inning
+B-Subbed Defensively (2B) For Murphy In 4th Inning
+C-Pinch Hit For Rengifo In 8th Inning
+D-Pinch Hit For Keith In 8th Inning
+E-Pinch Hit For Norby In 8th Inning
+F-Pinch Hit For Laureano In 9th Inning
+G-Subbed Defensively (LF) For Andujar In 9th Inning
+H-Subbed Defensively (2B) For Wilson In 9th Inning
+I-Subbed Defensively (RF) For Kurtz In 9th Inning
+
+Athletics....... 0 0 2  2 0 0  0 0 0  -  4  7  0
+Tigers.......... 0 0 0  0 1 2  0 0 0  -  3  6  2
+
+[1]Athletics (5-3)          IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+S.Gray WIN(2-0)              5 2/3   5   3   3   0  11   1   2.89  A1 C4
+L.Morales HOLD(3rd)          1 1/3   0   0   0   0   1   0   0.00  C5 C8
+D.Dodd HOLD(1st)             1       0   0   0   0   1   0   0.00  C9 D2
+M.Miller SAVE(3rd)           1       1   0   0   0   3   0   3.60  D3
+[1]Totals                    9       6   3   3   0  16   1
+
+[1]Tigers (4-4)             IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+T.Skubal LOSS(1-1)           6 2/3   7   4   2   1   9   1   1.96  A1 D2
+R.Henriquez                  2 1/3   0   0   0   0   4   0   0.00  D3 D7
+[1]Totals                    9       7   4   2   1  13   1
+
+ATTENDANCE- 39,025 DATE- Thursday, October 16th 2025 TIME- Night 
+UMPIRES- Roberto Ortiz, Alfonso Marquez, Lance Barrett, Mark Ripperger
+T- 3:06
+LEFT ON BASE- Athletics: 5  Tigers: 3
+DOUBLE PLAYS- Athletics: 0  Tigers: 0
+ERRORS- J.Baez, L.Rengifo
+HOME RUNS- S.Murphy(1st), C.Raleigh(2nd)
+RBIs- J.Wilson(2nd), S.Murphy-2(2nd), C.Raleigh-2(4th)
+WALKS- D.Hernaiz
+STRIKE OUTS- M.Andujar, J.Wilson, S.Langeliers, B.Rooker-2, M.Olson-3,
+             M.Chapman-2, N.Kurtz, N.Allen, J.Marsee, C.Norby-3, R.Greene-3,
+             M.Trout-2, C.Raleigh-2, S.Torkelson, T.Grisham, G.Arias-2, J.Baez,
+             L.Rengifo
+WILD PITCHES- S.Gray
+2-out RBI- S.Murphy-2, C.Raleigh-2
+RLISP 2-out- L.Rengifo-2
+TEAM RISP- Athletics: 1 for 2  Tigers: 1 for 3
+
+Sonny Gray retired 11 batters on strikeouts as the Oakland Athletics beat the
+Detroit Tigers by a score of 4 to 3.
+
+Gray(2-0) earned his pay with a solid performance for Oakland.  He went 5 and
+2/3 innings surrendering 5 hits and no walks.  Detroit made it exciting in
+the 9th, but they were unable to push the needed runs across.  
+
+Mason Miller got the save, his 3rd.  Tarik Skubal(1-1) ended up with the loss.
+Despite the loss, he struckout 9 Oakland batters in 6 and 2/3 innings.
+
+'He was really impressive tonight,' Skubal said of his counterpart.  'Our guys
+were just swinging at air.'
+[2]
+[1]SCORESHEET: 2026 Oakland Athletics at 2026 Detroit Tigers
+M.Anduja-A1  A1:K       B1:L/6     C1:G/53    D1:G/63
+T.Soders-E1                                   
+                                              
+J.Wilson-A1  A2:K       B2:Si>3#   *5*:G/31   D2:Si
+D.Lemahi-E1                                   
+                                              
+S.Langel-A1  A3:K       B3:F/7     C3:G/63    D3:F/8
+                                              
+                                              
+B.Rooker-A1  *2*:K      B4:L/6     C4:Si      *8*:K
+                                              
+                                              
+M.Olson-A1   A5:K       *4*:K      C5:K       D5:G/43
+                                              
+                                              
+M.Chapma-A1  A6:E/4     B6:G/63    *6*:K      D6:K
+                                              
+                                              
+R.Laurea-A1  A7:F/7     B7:Si      C7:G/63    *9*:K
+N.Kurtz-D7                                    
+C.McCorm-E1                                   
+D.Hernai-A1  *3*:W>b1   B8:HR>1#   C8:K       D8:F/7
+S.Murphy-B8             b#                    
+N.Allen-C2                                    
+J.Marsee-A1  A9:Si+E/5  B9:Si      *7*:G/31   D9:K
+             >1#                              
+                                              
+
+C.Norby-A1   A1:K       *4*:K      *6*:K      D1:L/6
+A.Monast-D1                                   
+                                              
+R.Greene-A1  A2:K       B2:K       C2:F/7     D2:K
+                                              
+                                              
+M.Trout-A1   A3:K       B3:K       C3:Si      *9*:Si
+                                              
+                                              
+C.Raleig-A1  *2*:G/43   *5*:K      C4:HR>1#   D4:K
+                                   b#         
+                                              
+S.Torkel-A1  A5:L/6     B5:Si      C5:F/8     D5:K
+                                              
+                                              
+T.Grisha-A1  A6:F/8     B6:Si>12   *7*:G/43   D6:K
+                                              
+                                              
+G.Arias-A1   *3*:L/6    B7:K       C7:K
+                                   
+                                   
+J.Baez-A1    A8:K       B8:Si>23   C8:L/5
+                        12         
+                                   
+L.Rengif-A1  A9:G/43    B9:WP>3#   *8*:P/3
+C.Keith-C9              23 12 K    
+K.Carpen-C9+                       
+
+

@@ -1,0 +1,127 @@
+[1]BOXSCORE: 2026 Boston Red Sox At 2026 Detroit Tigers               10/13/2025
+Updated W/L Records: Boston(6-3) Detroit(3-3)
+
+[1]  Red Sox            AB  R  H RBI AVG     Tigers             AB  R  H RBI AVG
+  J.Duran LF          5  0  0  0 .175     M.Trout DH          3  0  0  0 .176  
+  R.Devers 1B         3  0  0  0 .294     T.Grisham CF        4  0  0  0 .174  
+C-J.Burger 1B         0  0  0  0 .200     C.Raleigh C         3  0  0  0 .130  
+  M.Betts SS          4  1  1  1 .310     R.Greene LF         3  0  0  0 .214  
+  R.Anthony DH        3  2  1  1 .235     K.Carpenter RF      3  0  0  0 .000  
+B-C.Wong PH,DH        1  0  0  0 .400     C.Keith 3B          3  0  0  0 .143  
+  W.Abreu RF          3  2  2  2 .364     S.Torkelson 1B      3  1  1  1 .455  
+  C.Correa 3B         4  1  1  0 .189     L.Rengifo 2B        2  0  0  0 .222  
+  C.Rafaela CF        4  0  0  0 .167   A-W.Castro PH,2B      1  0  0  0 .429  
+  C.Narvaez C         3  0  2  1 .143     J.Baez SS           3  0  1  0 .267  
+  J.Sanoja 2B         3  0  1  1 .263                                          
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      33  6  8  6                 Totals      28  1  2  1
+
+A-Pinch Hit For Rengifo In 8th Inning
+B-Pinch Hit For Anthony In 9th Inning
+C-Subbed Defensively (1B) For Devers In 9th Inning
+
+Red Sox......... 0 2 0  3 0 0  0 0 1  -  6  8  1
+Tigers.......... 0 0 0  0 1 0  0 0 0  -  1  2  0
+
+[1]Red Sox (6-3)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+N.Eovaldi WIN(3-0)           6       2   1   1   1   5   1   0.90  A1 C2
+K.Strowd                     1       0   0   0   0   1   0   0.00  C3 C6
+S.Okert                      1       0   0   0   0   0   0   4.50  C7 C9
+A.Chapman                    1       0   0   0   1   0   0   1.80  D1
+[1]Totals                    9       2   1   1   2   6   1
+
+[1]Tigers (3-3)             IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+D.Rasmussen LOSS(0-2)        7       7   5   5   6   2   2   6.43  A1 D6
+R.Henriquez                  1       0   0   0   0   1   0   0.00  D7 D9
+T.Holton                     1       1   1   1   0   1   1   6.75  E1
+[1]Totals                    9       8   6   6   6   4   3
+
+ATTENDANCE- 41,062 DATE- Monday, October 13th 2025 TIME- Night 
+UMPIRES- Jim Wolf, Ryan Blakney, Sean Barber, Alan Porter
+T- 2:55
+LEFT ON BASE- Red Sox: 7  Tigers: 2
+DOUBLE PLAYS- Red Sox: 2  Tigers: 1
+ERRORS- K.Strowd
+HOME RUNS- M.Betts(2nd), R.Anthony(1st), W.Abreu(2nd), S.Torkelson(2nd)
+RBIs- M.Betts(6th), R.Anthony(3rd), W.Abreu-2(9th), C.Narvaez(1st),
+      J.Sanoja(4th), S.Torkelson(5th)
+SACRIFICE HITS- J.Sanoja
+WALKS- R.Devers-2, M.Betts, R.Anthony, W.Abreu, C.Narvaez, M.Trout, C.Raleigh
+STRIKE OUTS- J.Duran, R.Devers, C.Rafaela, C.Narvaez, T.Grisham, C.Raleigh,
+             C.Keith-2, L.Rengifo, J.Baez
+GIDP- M.Betts, R.Greene
+2-out RBI- S.Torkelson, M.Betts
+RLISP 2-out- R.Devers, J.Duran, C.Correa
+TEAM RISP- Red Sox: 2 for 7  Tigers: 0 for 0
+IBB- W.Abreu (by D.Rasmussen, 7th inning)
+
+Wilyer Abreu left the yard and had 2 RBI and Nathan Eovaldi had a strong
+outing as the Boston Red Sox defeated the Detroit Tigers 6 to 1 at Comerica
+Park.
+
+In the 2nd inning Boston went on top for good when they came up with 2 runs on
+1 hit.  That was all the offense they were to need.  Boston finished with 8
+hits while Detroit ended up with 2.  
+
+Eovaldi(3-0) got credit for the victory, pitching 6 innings and allowing 1
+run. Drew Rasmussen(0-2) was the losing pitcher.  He pitched 7 innings and
+surrendered 7 hits and 6 walks.
+[2]
+[1]SCORESHEET: 2026 Boston Red Sox at 2026 Detroit Tigers
+J.Duran-A1   A1:G/43    *3*:F/9    C1:Force/  D1:K       *9*:P/6
+                                   46>23 1o              
+                                   b1                    
+R.Devers-A1  A2:F/9     B2:W>b1    C2:G/53    *7*:W>b1   E2:K
+J.Burger-E5                                              
+                                                         
+M.Betts-A1   A3:G/31    B3:G-DP/5  *5*:W>b1   D3:P/6     E3:HR>b#
+                        43>1o                            
+                                                         
+R.Anthon-A1  *2*:W>b1   *4*:HR>b#  C4:L/3     D4:G/43>1  E4:G/53
+C.Wong-E4                                     2          
+                                                         
+W.Abreu-A1   A5:HR>1#   B5:Si      C5:L/4     D5:IW>b1
+             b#                               
+                                              
+C.Correa-A1  A6:P/6     B6:Si>12   C6:L/6     D6:FO/3
+                                              
+                                              
+C.Rafael-A1  A7:G/53    B7:K       *6*:G/43   *8*:L/6
+                                              
+                                              
+C.Narvae-A1  A8:W>b1    B8:Si>2#   C8:Si      D8:K
+                        13                    
+                                              
+J.Sanoja-A1  A9:P/5     B9:Si>3#   C9:Sac/34  D9:L/6
+                        12         >12        
+                                              
+
+M.Trout-A1   A1:G/63    B1:G/63    C1:G/23    *9*:W>b1
+                                              
+                                              
+T.Grisha-A1  A2:L/4     *4*:G/43   C2:K       D2:F/7
+                                              
+                                              
+C.Raleig-A1  A3:G/43    B3:W>b1    *7*:K      D3:L-DP/4
+                                              3>1o
+                                              
+R.Greene-A1  *2*:G/63   B4:G-DP/6  C4:G/43
+                        43>1o      
+                                   
+K.Carpen-A1  A5:G/43    *5*:G/43   C5:E/1
+                                   
+                                   
+C.Keith-A1   A6:K       B6:K       C6:G/43
+                                   
+                                   
+S.Torkel-A1  *3*:F/8    B7:HR>b#   *8*:G/43
+                                   
+                                   
+L.Rengif-A1  A8:K       B8:G/63    C8:G/63
+W.Castro-C8                        
+                                   
+J.Baez-A1    A9:Si      *6*:K      C9:G/13
+                                   
+                                   
+
+

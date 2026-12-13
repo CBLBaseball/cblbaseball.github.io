@@ -1,0 +1,141 @@
+[1]BOXSCORE: 2026 Chicago (NL) Cubs At 2026 Los Angeles(NL) Dodgers   10/16/2025
+Updated W/L Records: Chicago (NL)(4-2) Los Angeles(NL)(5-1)
+
+[1]  Cubs               AB  R  H RBI AVG     Dodgers            AB  R  H RBI AVG
+  K.Schwarber DH      5  0  1  0 .304     G.Perdomo SS        5  2  3  2 .360  
+  N.Hoerner 2B        5  0  1  0 .269     M.Vargas 3B         5  0  1  0 .071  
+  P.Crow-Armstrong CF 4  0  1  0 .208     A.Pages RF          5  2  2  0 .214  
+  P.Goldschmidt 1B    4  0  0  0 .136     M.Busch 1B          4  2  2  1 .333  
+  S.Suzuki RF         4  0  1  0 .227     E.Hernandez DH      2  0  1  0 .286  
+  Y.Diaz C            3  1  0  0 .273   A-M.Muncy PH,DH       1  0  0  0 .385  
+  E.Duran SS          3  1  2  0 .444     W.Smith C           2  2  2  2 .471  
+G-M.Shaw PH           1  0  0  0 .000     T.O'Neill LF        2  0  0  0 .000  
+  I.Happ LF           3  1  1  3 .190   B-B.Marsh PH,LF,CF    2  0  1  3 .263  
+  R.Urias 3B          3  0  1  0 .200     A.Rosario 2B        3  0  1  0 .500  
+H-B.Teodosio PH       1  0  1  01.000   C-M.Maldonado PH      1  1  1  11.000  
+                                        E-T.Edman 2B          0  0  0  0 .364  
+                                          H.Bader CF          3  0  0  0 .333  
+                                        D-C.Seager PH         1  0  0  0 .071  
+                                        F-S.Haggerty LF       0  0  0  0 ----  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      36  3  9  3                 Totals      36  9 14  9
+
+A-Pinch Hit For Hernandez In 6th Inning
+B-Pinch Hit For O'Neill In 6th Inning
+C-Pinch Hit For Rosario In 8th Inning
+D-Pinch Hit For Bader In 8th Inning
+E-Subbed Defensively (2B) For Maldonado In 9th Inning
+F-Subbed Defensively (LF) For Seager In 9th Inning
+G-Pinch Hit For Duran In 9th Inning
+H-Pinch Hit For Urias In 9th Inning
+
+Cubs............ 0 0 0  0 0 0  3 0 0  -  3  9  0
+Dodgers......... 0 0 0  0 1 3  3 2    -  9 14  0
+
+[1]Cubs (4-2)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+C.Sanchez LOSS(1-2)          5 1/3   7   3   3   1   9   1   3.60  A1 C4
+T.Thornton                   0 2/3   1   1   1   1   2   0   9.00  C5 C8
+B.King                       0 2/3   3   3   3   0   1   1  20.25  C9 D4
+C.Thielbar                   0 1/3   1   0   0   1   0   0   4.50  D5 D7
+R.Yarbrough                  1       2   2   2   0   1   2  11.57  D8
+[1]Totals                    8      14   9   9   3  13   4
+
+[1]Dodgers (5-1)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+Y.Yamamoto WIN(3-0)          8 2/3   9   3   3   2  11   1   3.51  A1 E1
+S.Armstrong                  0 1/3   0   0   0   0   0   0   0.00  E2
+[1]Totals                    9       9   3   3   2  11   1
+
+ATTENDANCE- 54,371 DATE- Thursday, October 16th 2025 TIME- Night 
+UMPIRES- Tripp Gibson, Mike Estabrook, Erich Bacchus, Laz Diaz
+T- 3:13
+LEFT ON BASE- Cubs: 8  Dodgers: 6
+DOUBLE PLAYS- Cubs: 1  Dodgers: 0
+DOUBLES- E.Duran(2nd), A.Pages(2nd), B.Marsh(2nd)
+HOME RUNS- I.Happ(1st), G.Perdomo-2(2nd), W.Smith(2nd), M.Maldonado(1st)
+RBIs- I.Happ-3(4th), G.Perdomo-2(6th), M.Busch(6th), W.Smith-2(4th),
+      B.Marsh-3(7th), M.Maldonado(1st)
+WALKS- Y.Diaz, I.Happ, M.Muncy, W.Smith-2
+STRIKE OUTS- K.Schwarber-2, N.Hoerner-2, P.Goldschmidt-2, S.Suzuki-2, Y.Diaz,
+             I.Happ-2, G.Perdomo, M.Vargas, A.Pages, M.Busch-2, E.Hernandez,
+             M.Muncy, T.O'Neill, A.Rosario, H.Bader-3, C.Seager
+GIDP- M.Vargas
+2-out RBI- B.Marsh-3, M.Busch, W.Smith
+RLISP 2-out- P.Goldschmidt, R.Urias, A.Rosario-2, B.Marsh, N.Hoerner
+TEAM RISP- Cubs: 1 for 4  Dodgers: 3 for 8
+
+Yoshinobu Yamamoto retired 11 batters on strikeouts and shortstop Geraldo
+Perdomo smacked 2 homeruns at Dodger Stadium where the Los Angeles(NL)
+Dodgers beat the Chicago (NL) Cubs by the score of 9 to 3.
+
+It was a good day for Los Angeles(NL) thanks to Perdomo.  He ripped a one-base
+hit in the 3rd inning, ripped a solo home run in the 7th inning and lofted a
+solo-blast 'downtown' in the 8th inning.  Los Angeles(NL) out-hit Chicago
+(NL) for the game, 14 hits to 9.  
+
+The win was credited to Yamamoto(3-0) who went 8 and 2/3 innings allowing 3
+runs. Cristopher Sanchez(1-2) was the loser.  He struck out 9 batters in 5
+and 1/3 innings despite losing the game.  
+
+Everyone seemed to enjoy the performance of Yamamoto - except Chicago (NL).
+John Arient lamented, 'He just was 'on' tonight.  He was keeping our guys off
+balance all game.  A fine game by a good strikeout pitcher - makes it a fun
+game for the hometown fans - unfortunately we were the visitors!'
+[2]
+[1]SCORESHEET: 2026 Chicago (NL) Cubs at 2026 Los Angeles(NL) Dodgers
+K.Schwar-A1  A1:G/43    *3*:F/8    C1:K       D1:K       E1:Si>13
+                                                         
+                                                         
+N.Hoerne-A1  A2:Si      B2:F/8     C2:K       D2:K       E2:G/63
+                                                         
+                                                         
+P.Crow-A-A1  A3:G/23>1  B3:Si      *6*:G/43   *8*:F/8
+             2                                
+                                              
+P.Goldsc-A1  A4:K       B4:L/6     C4:F/8     D4:K
+                                              
+                                              
+S.Suzuki-A1  *2*:K      *4*:K      C5:F/8     D5:Si
+                                              
+                                              
+Y.Diaz-A1    A6:G/63    B6:K       *7*:W>b1   D6:G/63
+                                              
+                                              
+E.Duran-A1   A7:Si      B7:G/31    C7:Do>13   *9*:G/43
+M.Shaw-D7                                     
+                                              
+I.Happ-A1    A8:W>12 b  *5*:K      C8:HR>3#   D8:K
+             1                     2# b#      
+                                              
+R.Urias-A1   A9:G/43    B9:Si      C9:P/6     D9:Si
+B.Teodos-D9                                   
+                                              
+
+G.Perdom-A1  A1:G/43    B1:Si      C1:K       D1:HR>b#   E1:HR>b#
+                                                         
+                                                         
+M.Vargas-A1  A2:K       B2:G-DP/6  *6*:Si     D2:G/43    E2:G/53
+                        43>1o                            
+                                                         
+A.Pages-A1   A3:K       *4*:G/43   C3:Si>1o   D3:Do      E3:G/31
+                                                         
+                                                         
+M.Busch-A1   *2*:K      B4:K       C4:Si>13   D4:Si>2#
+                                              
+                                              
+E.Hernan-A1  A5:Si      B5:K       C5:K       D5:W>12 b
+M.Muncy-C5                                    1
+                                              
+W.Smith-A1   A6:W>12 b  *5*:HR>b#  C6:W>12 b  D6:Si>2#
+             1                     1          13
+                                              
+T.O'Neil-A1  A7:L/6     B7:K       C7:Do>3#   D7:F/9
+B.Marsh-C7                         2# 1#      
+                                              
+A.Rosari-A1  A8:FO/5    B8:Si      C8:K       *8*:HR>b#
+M.Maldon-D8                                   
+T.Edman-E4                                    
+H.Bader-A1   *3*:K      B9:K       *7*:K      D9:K
+C.Seager-D9                                   
+S.Hagger-E4                                   
+
+

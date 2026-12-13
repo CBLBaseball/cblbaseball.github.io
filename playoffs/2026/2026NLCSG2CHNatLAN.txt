@@ -1,0 +1,131 @@
+[1]BOXSCORE: 2026 Chicago (NL) Cubs At 2026 Los Angeles(NL) Dodgers   10/17/2025
+Updated W/L Records: Chicago (NL)(4-3) Los Angeles(NL)(6-1)
+
+[1]  Cubs               AB  R  H RBI AVG     Dodgers            AB  R  H RBI AVG
+  P.Crow-Armstrong CF 4  0  1  0 .214     G.Perdomo SS        3  0  1  0 .357  
+  N.Hoerner 2B        3  0  0  0 .241     A.Pages RF          4  0  1  0 .219  
+  P.Goldschmidt 1B    3  0  0  0 .120     M.Vargas 3B         4  0  1  0 .111  
+  K.Schwarber DH      3  1  0  0 .269     M.Busch 1B          4  0  0  0 .290  
+  S.Suzuki RF         4  1  1  2 .231     T.Edman 2B          3  0  0  0 .286  
+  I.Happ LF           4  0  1  0 .200   C-M.Muncy PH          1  0  0  0 .357  
+  Y.Diaz C            2  0  0  0 .250   D-A.Rosario 2B        0  0  0  0 .500  
+E-T.Freeman PH        1  0  0  0 .000     J.McCann C          3  1  2  0 .500  
+  E.Duran SS          2  0  1  0 .455     E.Hernandez DH      3  1  1  2 .300  
+A-M.Dubon PH,SS       2  0  0  0 .231     T.O'Neill LF        1  1  1  1 .125  
+  R.Urias 3B          3  0  0  0 .174   B-B.Marsh PH,LF       1  0  0  0 .250  
+                                          H.Bader CF          2  0  0  0 .308  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      31  2  4  2                 Totals      29  3  7  3
+
+A-Pinch Hit For Duran In 7th Inning
+B-Pinch Hit For O'Neill In 7th Inning
+C-Pinch Hit For Edman In 8th Inning
+D-Subbed Defensively (2B) For Muncy In 9th Inning
+E-Pinch Hit For Diaz In 9th Inning
+
+Cubs............ 0 0 0  2 0 0  0 0 0  -  2  4  0
+Dodgers......... 0 1 0  0 0 0  2 0    -  3  7  1
+
+[1]Cubs (4-3)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+S.Imanaga LOSS(0-1)          6 1/3   7   3   3   1   3   2   2.70  A1 C7
+T.Thornton                   0 2/3   0   0   0   2   0   0   5.40  C8 D2
+T.Beck                       1       0   0   0   0   2   0   3.86  D3
+[1]Totals                    8       7   3   3   3   5   2
+
+[1]Dodgers (6-1)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+E.Cabrera                    6       3   2   2   2   7   1   3.97  A1 C6
+Y.Rodriguez WIN(1-0)         1 2/3   0   0   0   1   0   0   2.45  C7 D3
+E.Sabrowski HOLD(1st)        0 1/3   0   0   0   0   1   0  27.00  D4 D4
+J.Hader SAVE(2nd)            1       1   0   0   0   1   0   4.15  D5
+[1]Totals                    9       4   2   2   3   9   1
+
+ATTENDANCE- 55,364 DATE- Friday, October 17th 2025 TIME- Night 
+UMPIRES- Mike Muchlinski, Jansen Visconti, Paul Emmel, Andy Fletcher
+T- 2:41
+LEFT ON BASE- Cubs: 6  Dodgers: 5
+DOUBLE PLAYS- Cubs: 2  Dodgers: 1
+ERRORS- M.Vargas
+DOUBLES- I.Happ(3rd), A.Pages(3rd)
+HOME RUNS- S.Suzuki(2nd), E.Hernandez(1st), T.O'Neill(1st)
+RBIs- S.Suzuki-2(4th), E.Hernandez-2(2nd), T.O'Neill(1st)
+STOLEN BASES- P.Crow-Armstrong-3(3rd), H.Bader(1st)
+WALKS- N.Hoerner, K.Schwarber, Y.Diaz, G.Perdomo, T.O'Neill, H.Bader
+HIT BY PITCH- P.Goldschmidt
+STRIKE OUTS- N.Hoerner, P.Goldschmidt, K.Schwarber-3, I.Happ, Y.Diaz-2, M.Dubon,
+             M.Vargas, M.Busch, M.Muncy, E.Hernandez, H.Bader
+GIDP- M.Dubon, E.Hernandez
+2-out RBI- T.O'Neill
+RLISP 2-out- K.Schwarber, T.Edman, N.Hoerner, P.Goldschmidt, A.Pages, M.Dubon
+TEAM RISP- Cubs: 0 for 7  Dodgers: 0 for 4
+
+James McCann had 2 base hits as the Los Angeles(NL) Dodgers defeated the
+Chicago (NL) Cubs 3 to 2 at Dodger Stadium.
+
+Los Angeles(NL) came up with 2 runs in the bottom of the 7th inning.  After an
+out was recorded, McCann began the rally when he ripped a base-knock.
+Enrique Hernandez came next and he cleared the fences for a two-run home run.
+Chicago (NL) had a chance in the 9th but they came up short.  
+
+The win was credited to Yariel Rodriguez(1-0) who went 1 and 2/3 innings
+allowing no runs. Josh Hader earned his 2nd save.  Shota Imanaga(0-1)
+suffered the loss.  He gave up 7 hits and 1 walk in 6 and 1/3 innings.  
+
+[2]
+[1]SCORESHEET: 2026 Chicago (NL) Cubs at 2026 Los Angeles(NL) Dodgers
+P.Crow-A-A1  A1:Si      B1:E/5     C1:Force/  *8*:F/8
+                                   16>1o b1   
+                                              
+N.Hoerne-A1  A2:SB>12   B2:SB>12   C2:SB>12   D2:G/31
+             K          FO/2       W>b1       
+                                              
+P.Goldsc-A1  A3:K       *4*:G/53   C3:F/8     D3:HBP
+                                              
+                                              
+K.Schwar-A1  A4:K       B4:W>b1    *6*:K      D4:K
+                                              
+                                              
+S.Suzuki-A1  *2*:L/6    B5:HR>1#   C5:G/63    *9*:G/63
+                        b#                    
+                                              
+I.Happ-A1    A6:FO/5    B6:K       C6:L/4     D6:Do
+                                              
+                                              
+Y.Diaz-A1    A7:K       B7:K       *7*:W>b1   D7:G/43>2
+T.Freema-D7                                   3
+                                              
+E.Duran-A1   *3*:G/63   *5*:Si     C8:G-DP/5  D8:K
+M.Dubon-C8                         43>1o      
+                                              
+R.Urias-A1   A9:G/63    B9:F/7     C9:F/9
+                                   
+                                   
+
+G.Perdom-A1  A1:Si      *3*:F/9    C1:FO/2    D1:SB>12
+                                              W>b1
+                                              
+A.Pages-A1   A2:F/8     B2:F/9     *6*:Do     D2:F/8
+                                              
+                                              
+M.Vargas-A1  A3:Si>13   B3:F/8     C3:F-DP/9  *8*:K
+                                   5>2o       
+                                              
+M.Busch-A1   A4:K       *4*:G/13   C4:F/8     D4:F/8
+                                              
+                                              
+T.Edman-A1   A5:F/8     B5:G/63    *7*:G/63   D5:K
+M.Muncy-D5                                    
+A.Rosari-D6                                   
+J.McCann-A1  *2*:Si     B6:G/13    C6:Si
+                                   
+                                   
+E.Hernan-A1  A7:G-DP/6  *5*:K      C7:HR>1#
+             43>1o                 b#
+                                   
+T.O'Neil-A1  A8:HR>b#   B8:W>b1    C8:G/13
+B.Marsh-C8                         
+                                   
+H.Bader-A1   A9:F/7     B9:K       C9:W>b1
+                                   
+                                   
+
+

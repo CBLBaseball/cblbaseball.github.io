@@ -1,0 +1,133 @@
+[1]BOXSCORE: 2026 Los Angeles(NL) Dodgers At 2026 Chicago (NL) Cubs   10/21/2025
+Updated W/L Records: Los Angeles(NL)(6-4) Chicago (NL)(7-3)
+
+[1]  Dodgers            AB  R  H RBI AVG     Cubs               AB  R  H RBI AVG
+  M.Busch 1B          5  1  1  0 .256     P.Crow-Armstrong CF 3  0  0  1 .184  
+  G.Perdomo SS        4  1  0  0 .325     N.Hoerner 2B        4  1  3  0 .300  
+  M.Muncy 3B          2  1  1  0 .375     K.Schwarber DH      2  1  0  0 .257  
+A-M.Vargas PH,3B      2  0  1  0 .148     P.Goldschmidt 1B    4  1  1  0 .162  
+  A.Pages RF          4  1  3  1 .250     S.Suzuki RF         3  1  1  3 .229  
+  B.Marsh LF          4  0  1  2 .280     Y.Diaz C            4  1  1  0 .229  
+  W.Smith C           2  0  1  0 .407     E.Duran SS          2  1  1  0 .462  
+  C.Seager DH         4  0  1  1 .105   C-M.Dubon PH,SS       1  0  0  0 .200  
+  T.Edman 2B,CF       4  0  0  0 .174     I.Happ LF           2  0  1  2 .212  
+  H.Bader CF          3  0  0  0 .257     M.Shaw 3B           3  0  0  0 .000  
+B-A.Rosario PH,2B     1  0  0  0 .500                                          
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      35  4  9  4                 Totals      28  6  8  6
+
+A-Pinch Hit For Muncy In 8th Inning
+B-Pinch Hit For Bader In 8th Inning
+C-Pinch Hit For Duran In 8th Inning
+
+Dodgers......... 2 0 1  0 0 0  0 1 0  -  4  9  0
+Cubs............ 0 2 0  0 0 1  3 0    -  6  8  0
+
+[1]Dodgers (6-4)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+Y.Yamamoto LOSS(3-1)         7       8   6   6   6   5   1   4.41  A1 D6
+Y.Rodriguez                  1       0   0   0   1   0   0   1.80  D7
+[1]Totals                    8       8   6   6   7   5   1
+
+[1]Cubs (7-3)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+C.Horton WIN(2-0)            7       4   3   3   3   5   0   3.21  A1 D2
+C.Thielbar                   0 1/3   2   1   1   1   0   0   7.71  D3 D6
+B.King HOLD(1st)             0 2/3   1   0   0   0   2   0  13.50  D7 D9
+D.Palencia SAVE(5th)         1       2   0   0   0   0   0   1.80  E1
+[1]Totals                    9       9   4   4   4   7   0
+
+ATTENDANCE- 39,632 DATE- Tuesday, October 21st 2025 TIME- Night 
+UMPIRES- Jim Wolf, Ryan Blakney, Sean Barber, Alan Porter
+T- 3:13
+LEFT ON BASE- Dodgers:10  Cubs: 6
+DOUBLE PLAYS- Dodgers: 3  Cubs: 0
+DOUBLES- A.Pages(4th), N.Hoerner(3rd), E.Duran(3rd)
+HOME RUNS- S.Suzuki(3rd)
+RBIs- A.Pages(5th), B.Marsh-2(9th), C.Seager(1st), P.Crow-Armstrong(3rd),
+      S.Suzuki-3(8th), I.Happ-2(6th)
+STOLEN BASES- A.Pages(1st)
+SACRIFICE FLIES- B.Marsh, P.Crow-Armstrong
+WALKS- G.Perdomo, M.Muncy, A.Pages, W.Smith, K.Schwarber-2, S.Suzuki, E.Duran,
+       I.Happ-2, M.Shaw
+HIT BY PITCH- W.Smith
+STRIKE OUTS- C.Seager-2, T.Edman-2, H.Bader-2, A.Rosario, P.Crow-Armstrong,
+             K.Schwarber, P.Goldschmidt, Y.Diaz-2
+GIDP- S.Suzuki, M.Shaw-2
+2-out RBI- S.Suzuki-3
+RLISP 2-out- C.Seager-2, N.Hoerner, A.Rosario-2, B.Marsh-2
+TEAM RISP- Dodgers: 1 for 8  Cubs: 2 for 6
+WEB GEMS- Bot 4th: Tommy Edman robbed Ian Happ of a base hit.
+
+In a good matchup it was the Chicago (NL) Cubs 6, the Los Angeles(NL) Dodgers
+4 at Wrigley Field.
+
+In the 7th inning Chicago (NL) scored 3 runs.  The key at-bat was by Seiya
+Suzuki who elicited a roar from the hometown fans when he belted a three-run
+homer.  Los Angeles(NL) made it exciting in the 9th, but they were unable to
+push the needed runs across.  
+
+The victory went to Cade Horton(2-0) who went 7 innings, allowing 3 runs.
+Daniel Palencia gained credit for his 5th save.  Yoshinobu Yamamoto(3-1)
+suffered the loss.  He surrendered 6 runs and 8 hits in 7 innings.  
+
+'We won because we did the little things right.' John Arient said after the
+game.  'This is why we practice things over and over and over, so when we get
+in close games we don't make mistakes.'
+[2]
+[1]SCORESHEET: 2026 Los Angeles(NL) Dodgers at 2026 Chicago (NL) Cubs
+M.Busch-A1   A1:Si      B1:G/43    C1:L/4     D1:F/9     *9*:G/13
+                                                         
+                                                         
+G.Perdom-A1  A2:W>12 b  *3*:F/9    *5*:F/9    D2:G/53    E2:G/53
+             1                                           
+                                                         
+M.Muncy-A1   A3:W>23 1  B3:Si      C3:L/4     *8*:L/5    E3:Si
+M.Vargas-D3  2 b1                                        
+                                                         
+A.Pages-A1   A4:W>3# 2  B4:Do>13   C4:L/6     D4:Si      E4:Si>13
+             3 12 b1                                     
+                                                         
+B.Marsh-A1   A5:SF/7>3  B5:G/63>3  *6*:F/8    D5:Si>12   E5:SB>12
+             #          # 23                             F/8
+                                                         
+W.Smith-A1   A6:F/9     B6:HBP     C6:Si      D6:W>23 1
+                                              2 b1
+                                              
+C.Seager-A1  A7:K       B7:G/63    C7:K       D7:Si>3#
+                                              23 12
+                                              
+T.Edman-A1   *2*:FO/5   *4*:K      C8:F/9     D8:K
+                                              
+                                              
+H.Bader-A1   A9:L/5     B9:K       *7*:K      D9:K
+A.Rosari-D9                                   
+                                              
+
+P.Crow-A-A1  A1:G/43    B1:SF/8>3  C1:G/31    *7*:K
+                        #                     
+                                              
+N.Hoerne-A1  A2:Si      B2:Force/  C2:Si      D2:Do
+                        64>1o b1              
+                                              
+K.Schwar-A1  A3:Force/  *3*:W>b1   C3:K       D3:W>b1
+             46>1o b1                         
+                                              
+P.Goldsc-A1  A4:F/8     B4:F/8     *6*:Si     D4:K
+                                              
+                                              
+S.Suzuki-A1  *2*:G/13   B5:G-DP/1  C5:W>12 b  D5:HR>2#
+                        63>1o      1          1# b#
+                                              
+Y.Diaz-A1    A6:Si      *4*:F/7    C6:K       D6:K
+                                              
+                                              
+E.Duran-A1   A7:Do>13   B7:F/8     C7:W>23 1  *8*:F/8
+M.Dubon-D7                         2 b1       
+                                              
+I.Happ-A1    A8:Si>3#   B8:G/43    C8:W>3# 2  D8:W>b1
+             23                    3 12 b1    
+                                              
+M.Shaw-A1    A9:W>12 b  *5*:P/4    C9:G-DP/6  D9:G-DP/5
+             1                     43>1o      43>1o
+                                              
+
+

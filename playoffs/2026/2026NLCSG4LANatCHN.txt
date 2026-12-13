@@ -1,0 +1,136 @@
+[1]BOXSCORE: 2026 Los Angeles(NL) Dodgers At 2026 Chicago (NL) Cubs   10/20/2025
+Updated W/L Records: Los Angeles(NL)(6-3) Chicago (NL)(6-3)
+
+[1]  Dodgers            AB  R  H RBI AVG     Cubs               AB  R  H RBI AVG
+  G.Perdomo SS        5  1  2  0 .361     P.Crow-Armstrong CF 4  1  1  0 .200  
+  M.Vargas 3B         3  0  0  0 .120     K.Schwarber DH      3  1  0  0 .273  
+  A.Pages RF          4  0  0  0 .200     N.Hoerner 2B        3  0  1  0 .250  
+E-T.Edman PH          1  0  0  0 .211     S.Suzuki RF         3  0  1  1 .219  
+  M.Busch 1B          4  0  1  1 .263     P.Goldschmidt 1B    4  1  2  1 .152  
+  E.Hernandez DH      2  0  1  0 .333     I.Happ LF           3  0  0  0 .194  
+A-M.Maldonado PH,DH   1  0  0  0 .200     Y.Diaz C            3  0  0  0 .226  
+B-M.Muncy PH,DH       0  0  0  0 .357     M.Dubon SS          3  0  0  0 .211  
+  W.Smith C           4  0  0  0 .400     R.Urias 3B          3  0  1  1 .192  
+  S.Haggerty LF       3  0  1  0 .143                                          
+C-C.Seager PH         1  0  0  0 .067                                          
+  A.Rosario 2B        3  0  2  0 .545                                          
+D-B.Marsh PH          1  1  1  0 .286                                          
+  H.Bader CF          3  0  1  1 .281                                          
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      35  2  9  2                 Totals      29  3  6  3
+
+A-Pinch Hit For Hernandez In 6th Inning
+B-Pinch Hit For Maldonado In 8th Inning
+C-Pinch Hit For Haggerty In 9th Inning
+D-Pinch Hit For Rosario In 9th Inning
+E-Pinch Hit For Pages In 9th Inning
+
+Dodgers......... 1 0 0  0 0 0  0 0 1  -  2  9  0
+Cubs............ 0 1 0  0 2 0  0 0    -  3  6  1
+
+[1]Dodgers (6-3)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+G.Canning LOSS(1-1)          4 2/3   5   3   3   3   5   0   2.31  A1 C5
+E.Sabrowski                  1 2/3   0   0   0   1   1   0  10.13  C6 D2
+S.Armstrong                  0 2/3   1   0   0   0   0   0   0.00  D3 D4
+C.Sulser                     1       0   0   0   1   1   0   0.00  D5
+[1]Totals                    8       6   3   3   5   7   0
+
+[1]Cubs (6-3)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+C.Sanchez WIN(2-2)           7       7   1   0   0   8   0   2.67  A1 D2
+T.Thornton HOLD(1st)         1       0   0   0   1   1   0   3.38  D3 D6
+D.Palencia SAVE(4th)         1       2   1   1   0   1   0   2.25  D7
+[1]Totals                    9       9   2   1   1  10   0
+
+ATTENDANCE- 39,286 DATE- Monday, October 20th 2025 TIME- Night 
+UMPIRES- Bill Miller, Doug Eddings, Chad Whitson, Malachi Moore
+T- 3:20
+LEFT ON BASE- Dodgers:10  Cubs: 8
+DOUBLE PLAYS- Dodgers: 0  Cubs: 1
+ERRORS- N.Hoerner
+DOUBLES- E.Hernandez(1st), B.Marsh(3rd), P.Crow-Armstrong(2nd), S.Suzuki(2nd)
+TRIPLES- P.Goldschmidt(1st)
+RBIs- M.Busch(7th), H.Bader(4th), S.Suzuki(5th), P.Goldschmidt(1st),
+      R.Urias(3rd)
+CAUGHT STEALING- N.Hoerner
+SACRIFICE HITS- M.Vargas
+WALKS- M.Muncy, K.Schwarber, S.Suzuki, I.Happ, Y.Diaz, M.Dubon
+HIT BY PITCH- M.Vargas, H.Bader, N.Hoerner
+STRIKE OUTS- G.Perdomo, M.Vargas, A.Pages-4, E.Hernandez, W.Smith, H.Bader-2,
+             K.Schwarber-2, P.Goldschmidt, I.Happ-3, Y.Diaz
+GIDP- G.Perdomo
+WILD PITCHES- G.Canning
+2-out RBI- M.Busch, R.Urias, S.Suzuki, P.Goldschmidt
+RLISP 2-out- W.Smith-2, S.Suzuki, P.Crow-Armstrong, A.Pages, Y.Diaz-2, M.Vargas,
+             T.Edman
+TEAM RISP- Dodgers: 2 for 10  Cubs: 3 for 9
+
+Paul Goldschmidt had 2 base hits at Wrigley Field where the Chicago (NL) Cubs
+beat the Los Angeles(NL) Dodgers 3 to 2.
+
+Chicago (NL) brought 2 runs across the plate in the bottom of the 5th inning
+with the help of 3 hits.  They would hold up as the winning runs.  Los
+Angeles(NL) had a chance to come back in the 9th but they came up short.
+
+The victory was credited to Cristopher Sanchez(2-2) who went 7 innings,
+allowing 1 run. Sanchez got relief help from Daniel Palencia who gained
+credit for his 4th save.  Griffin Canning(1-1) was hit with the loss.  
+
+[2]
+[1]SCORESHEET: 2026 Los Angeles(NL) Dodgers at 2026 Chicago (NL) Cubs
+G.Perdom-A1  A1:E/4>b2  B1:G-DP/6  C1:Si>13   D1:Si>13   E1:K
+                        43>1o                            
+                                                         
+M.Vargas-A1  A2:Sac/24  *3*:P/4    C2:F/8     D2:K       E2:HBP>12
+             >23                                         
+                                                         
+A.Pages-A1   A3:K       B3:K       C3:K       *8*:K      E3:Force/
+T.Edman-E3                                               54>1o b1
+                                                         
+M.Busch-A1   A4:Si>3#   B4:G/43    *6*:F/7    D4:F/9
+                                              
+                                              
+E.Hernan-A1  A5:Do>13   *4*:K      C5:G/53    D5:W>b1
+M.Maldon-C5                                   
+M.Muncy-D5                                    
+W.Smith-A1   A6:L/6     B6:F/8     C6:K       D6:G/63
+                                              
+                                              
+S.Hagger-A1  *2*:Si     B7:F/8     *7*:G/63   *9*:G/43
+C.Seager-D7                                   
+                                              
+A.Rosari-A1  A8:Si>13   *5*:Si     C8:L/5     D8:Do
+B.Marsh-D8                                    
+                                              
+H.Bader-A1   A9:K       B9:K       C9:HBP     D9:Si>2#
+                                              
+                                              
+
+P.Crow-A-A1  A1:P/6     B1:F/8     C1:Do      D1:G/3
+                                              
+                                              
+K.Schwar-A1  A2:K       *3*:G/43   C2:W>b1    *7*:K
+                                              
+                                              
+N.Hoerne-A1  A3:HBP     B3:G/63    C3:F/9     D3:Si
+                                              
+                                              
+S.Suzuki-A1  A4:WP>12   B4:W>b1    C4:Do>2#   D4:CS/24>
+             G/63                  13         1o G/23
+                                              
+P.Goldsc-A1  *2*:Tr     B5:K       C5:Si>3#   *8*:F/7
+                                   23         
+                                              
+I.Happ-A1    A6:K       *4*:K      C6:W>12 b  D6:K
+                                   1          
+                                              
+Y.Diaz-A1    A7:K       B7:G/63    C7:G/63    D7:W>b1
+                                              
+                                              
+M.Dubon-A1   A8:W>b1    B8:F/7     *6*:G/63   D8:L/6
+                                              
+                                              
+R.Urias-A1   A9:Si>3#   *5*:L/6    C9:F/7
+             12                    
+                                   
+
+

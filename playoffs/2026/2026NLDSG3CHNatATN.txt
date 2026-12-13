@@ -1,0 +1,133 @@
+[1]BOXSCORE: 2026 Chicago (NL) Cubs At 2026 Atlanta Braves             10/9/2025
+Updated W/L Records: Chicago (NL)(3-0) Atlanta(0-3)
+
+[1]  Cubs               AB  R  H RBI AVG     Braves             AB  R  H RBI AVG
+  N.Hoerner 2B        4  1  2  0 .333     O.Albies 2B         4  1  1  2 .154  
+  P.Crow-Armstrong CF 4  1  1  2 .250   C-C.Yelich PH         1  0  1  1 .500  
+  P.Goldschmidt 1B    4  1  1  0 .182     M.Harris CF         5  0  0  0 .071  
+  S.Suzuki RF         4  1  1  2 .200     D.Swanson SS        4  0  2  0 .417  
+  K.Schwarber DH      4  1  2  0 .455     F.Freeman 1B        4  0  1  0 .182  
+  Y.Diaz C            4  1  1  0 .250     W.Contreras C       2  0  0  0 .300  
+  I.Happ LF           4  0  0  0 .182     A.Hays LF           4  0  0  0 .400  
+  M.Dubon SS          4  0  1  2 .333     D.Baldwin DH        3  0  1  0 .100  
+  R.Urias 3B          4  0  0  0 .273   A-O.Kemp PH           1  1  1  01.000  
+                                          A.Riley 3B          4  0  1  0 .200  
+                                          R.Acuna RF          2  1  1  0 .333  
+                                        B-M.Tauchman PH       1  0  0  0 .000  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      36  6  9  6                 Totals      35  3  9  3
+
+A-Pinch Hit For Baldwin In 9th Inning
+B-Pinch Hit For Acuna In 9th Inning
+C-Pinch Hit For Albies In 9th Inning
+
+Cubs............ 0 0 0  2 0 0  2 2 0  -  6  9  0
+Braves.......... 0 0 0  0 2 0  0 0 1  -  3  9  1
+
+[1]Cubs (3-0)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+M.Boyd WIN(1-0)              7       5   2   2   3   4   1   2.57  A1 D1
+R.Yarbrough                  1 1/3   3   1   1   0   1   0   6.75  D2 D8
+B.King SAVE(1st)             0 2/3   1   0   0   0   0   0   0.00  D9
+[1]Totals                    9       9   3   3   3   5   1
+
+[1]Braves (0-3)             IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+T.Anderson LOSS(0-1)         6 1/3   7   4   4   0   2   1   5.68  A1 C8
+G.Whitlock                   1 2/3   2   2   2   0   2   1  10.80  C9 D5
+R.Garcia                     1       0   0   0   0   0   0   0.00  D6
+[1]Totals                    9       9   6   6   0   4   2
+
+ATTENDANCE- 40,682 DATE- Thursday, October 9th 2025 TIME- Night 
+UMPIRES- Ramon De Jesus, Junior Valentine, Adrian Johnson, Quinn Wolcott
+T- 3:12
+LEFT ON BASE- Cubs: 3  Braves: 8
+DOUBLE PLAYS- Cubs: 1  Braves: 1
+ERRORS- R.Garcia
+DOUBLES- N.Hoerner(1st), P.Goldschmidt(1st), K.Schwarber(1st), Y.Diaz(1st)
+HOME RUNS- P.Crow-Armstrong(1st), S.Suzuki(1st), O.Albies(1st)
+RBIs- P.Crow-Armstrong-2(2nd), S.Suzuki-2(2nd), M.Dubon-2(5th), O.Albies-2(2nd),
+      C.Yelich(1st)
+STOLEN BASES- O.Kemp(1st)
+WALKS- W.Contreras-2, R.Acuna
+STRIKE OUTS- S.Suzuki, K.Schwarber, Y.Diaz, M.Dubon, M.Harris, F.Freeman,
+             A.Hays-2, A.Riley
+GIDP- R.Urias, A.Riley
+2-out RBI- O.Albies-2, C.Yelich
+RLISP 2-out- S.Suzuki, M.Dubon, D.Baldwin, M.Harris
+TEAM RISP- Cubs: 2 for 9  Braves: 2 for 6
+WEB GEMS- Bot 1st: Nico Hoerner robbed Freddie Freeman of a base hit.
+
+Second baseman Nico Hoerner had 2 base hits at Truist Park where the Chicago
+(NL) Cubs beat the Atlanta Braves by the score of 6 to 3.
+
+In the 7th inning Chicago (NL) went on top for good when they came up with 2
+runs on 3 hits.  The key offensive moment was provided by Mauricio Dubon who
+helped quiet the crowd when he singled plating two runs.  Atlanta threatened
+in the 9th but their rally came up short.  
+
+The victory went to Matt Boyd(1-0) who went 7 innings, allowing 2 runs. Boyd
+got help from Bryan King who was credited with his 1st save.  Tyler
+Anderson(0-1) took the loss.  He gave up 7 hits and no walks in 6 and 1/3
+innings.  
+
+'You have to give Atlanta credit, they fought us tough to the end' John Arient
+said.  'It could have gone either way, but I'm glad we pulled out the
+victory.'
+[2]
+[1]SCORESHEET: 2026 Chicago (NL) Cubs at 2026 Atlanta Braves
+N.Hoerne-A1  A1:Do      B1:F/8     C1:G/31    *8*:Si
+                                              
+                                              
+P.Crow-A-A1  A2:G/23    B2:G/43    *6*:P/4    D2:HR>1#
+                                              b#
+                                              
+P.Goldsc-A1  A3:F/8>23  *4*:Do     C3:G/63    D3:P/6
+                                              
+                                              
+S.Suzuki-A1  A4:G/53    B4:HR>2#   C4:F/8     D4:K
+                        b#                    
+                                              
+K.Schwar-A1  *2*:Do     B5:F/9     *7*:Si     D5:K
+                                              
+                                              
+Y.Diaz-A1    A6:G/63    B6:K       C6:Do>13   *9*:F/9
+                                              
+                                              
+I.Happ-A1    A7:F/9     B7:P/5     C7:F/9     D7:E/1
+                                              
+                                              
+M.Dubon-A1   A8:K       *5*:P/4    C8:Si>3#   D8:F/7
+                                   2#         
+                                              
+R.Urias-A1   *3*:P/5    B9:G/63    C9:G-DP/5  D9:F/8
+                                   43>1o      
+                                              
+
+O.Albies-A1  A1:G/13    B1:Force/  C1:HR>1#   D1:G/63    E1:Si>3#
+C.Yelich-E1             14>1o b1   b#                    13
+                                                         
+M.Harris-A1  A2:L/4     B2:Force/  C2:K       *8*:G/43   E2:F/7
+                        14>1o b1                         
+                                                         
+D.Swanso-A1  A3:Si      B3:F/9     *6*:F/8    D3:Si
+                                              
+                                              
+F.Freema-A1  A4:G/43    *4*:L/4    C4:Si      D4:K
+                                              
+                                              
+W.Contre-A1  *2*:W>b1   B5:F/7     C5:W>12 b  D5:G/63
+                                   1          
+                                              
+A.Hays-A1    A6:K       B6:G/63    C6:K       *9*:L/6
+                                              
+                                              
+D.Baldwi-A1  A7:F/7     *5*:Si     C7:G/43    D7:Si
+O.Kemp-D7                                     
+                                              
+A.Riley-A1   A8:G/43    B8:G-DP/5  *7*:K      D8:SB>12
+                        43>1o                 Si>23
+                                              
+R.Acuna-A1   *3*:W>b1   B9:Si      C9:F/8     D9:F/8
+M.Tauchm-D9                                   
+                                              
+
+

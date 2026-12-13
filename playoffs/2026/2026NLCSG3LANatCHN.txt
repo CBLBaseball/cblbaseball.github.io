@@ -1,0 +1,121 @@
+[1]BOXSCORE: 2026 Los Angeles(NL) Dodgers At 2026 Chicago (NL) Cubs   10/19/2025
+Updated W/L Records: Los Angeles(NL)(6-2) Chicago (NL)(5-3)
+
+[1]  Dodgers            AB  R  H RBI AVG     Cubs               AB  R  H RBI AVG
+  G.Perdomo SS        3  0  1  0 .355     P.Crow-Armstrong CF 3  0  0  0 .194  
+  M.Vargas 3B         4  0  1  0 .136     N.Hoerner 2B        4  0  1  1 .242  
+  A.Pages RF          4  0  1  0 .222     K.Schwarber DH      4  1  2  1 .300  
+  M.Busch 1B          3  0  0  0 .265     P.Goldschmidt 1B    4  0  0  0 .103  
+  M.Maldonado DH      3  0  0  0 .250     S.Suzuki RF         3  0  0  0 .207  
+  W.Smith C           4  0  2  0 .476     Y.Diaz C            4  0  1  0 .250  
+  S.Haggerty LF       4  0  0  0 .000     I.Happ LF           3  1  1  0 .214  
+  T.Edman 2B          4  0  0  0 .222     M.Dubon SS          3  1  1  2 .250  
+  H.Bader CF          3  0  0  0 .276     M.Shaw 3B           2  1  0  0 .000  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      32  0  5  0                 Totals      30  4  6  4
+
+
+Dodgers......... 0 0 0  0 0 0  0 0 0  -  0  5  0
+Cubs............ 1 0 0  0 2 0  0 1    -  4  6  1
+
+[1]Dodgers (6-2)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+E.Sheehan LOSS(1-1)          6       4   3   3   1   6   2   3.00  A1 C5
+S.Armstrong                  1       0   0   0   0   0   0   0.00  C6 C8
+J.Luzardo                    0 2/3   2   1   1   2   1   0   4.91  C9 D5
+Y.Rodriguez                  0 1/3   0   0   0   0   1   0   2.25  D6
+[1]Totals                    8       6   4   4   3   8   2
+
+[1]Cubs (5-3)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+M.Boyd WIN(2-0)              9       5   0   0   2  11   0   1.13  A1
+[1]Totals                    9       5   0   0   2  11   0
+
+ATTENDANCE- 41,387 DATE- Sunday, October 19th 2025 TIME- Night 
+UMPIRES- Alex Tosi, Dan Bellino, Phil Cuzzi, Tony Randazzo
+T- 2:50
+LEFT ON BASE- Dodgers: 8  Cubs: 5
+DOUBLE PLAYS- Dodgers: 0  Cubs: 0
+ERRORS- Y.Diaz
+DOUBLES- N.Hoerner(2nd), Y.Diaz(2nd)
+HOME RUNS- K.Schwarber(2nd), M.Dubon(1st)
+RBIs- N.Hoerner(1st), K.Schwarber(3rd), M.Dubon-2(8th)
+STOLEN BASES- M.Shaw(1st)
+WALKS- M.Busch, M.Maldonado, P.Crow-Armstrong, S.Suzuki, M.Shaw
+STRIKE OUTS- M.Vargas, A.Pages, M.Busch-2, M.Maldonado-2, W.Smith-2, S.Haggerty,
+             T.Edman, H.Bader, P.Crow-Armstrong-2, K.Schwarber-2, Y.Diaz-2,
+             M.Shaw-2
+CATCHERS INTERFERENCE- G.Perdomo
+2-out RBI- K.Schwarber
+RLISP 2-out- W.Smith-2, M.Dubon, M.Maldonado, Y.Diaz-2
+TEAM RISP- Dodgers: 0 for 3  Cubs: 2 for 7
+
+Kyle Schwarber cracked a homer and Matt Boyd racked up an impressive total of
+11 strikeouts as the Chicago (NL) Cubs defeated the Los Angeles(NL) Dodgers
+by a score of 4 to 0 at Wrigley Field.
+
+Boyd(2-0) was virtually untouchable. He gave up just 5 hits and 2 walks in 9
+innings lowering his ERA from 2.57 to 1.13.  Chicago (NL) managed only 6 hits
+on the night.  
+
+Emmet Sheehan(1-1) took the loss.  Boyd was jubilant in the hometown
+clubhouse, 'It was a lot of fun out there.  The fans gave me a lot of support
+as did my teammates.  We got the victory and I'll sure take 11 strikeouts
+anytime!'
+[2]
+[1]SCORESHEET: 2026 Los Angeles(NL) Dodgers at 2026 Chicago (NL) Cubs
+G.Perdom-A1  A1:Si      *3*:G/53   C1:CatInt  D1:G/53
+                                   /2>b1      
+                                              
+M.Vargas-A1  A2:P/4     B2:Si      C2:K       *8*:G/43
+                                              
+                                              
+A.Pages-A1   A3:L/5     B3:Si>12   C3:K       D3:F/8
+                                              
+                                              
+M.Busch-A1   A4:W>12 b  B4:K       *6*:K      D4:P/4
+             1                                
+                                              
+M.Maldon-A1  A5:W>23 1  B5:K       C5:K       *9*:G/63
+             2 b1                             
+                                              
+W.Smith-A1   A6:K       *4*:K      C6:Si      D6:Si
+                                              
+                                              
+S.Hagger-A1  *2*:K      B7:G/53    C7:Force/  D7:F/9
+                                   64>1o b1   
+                                              
+T.Edman-A1   A8:G/53    B8:K       *7*:L/5    D8:L/6
+                                              
+                                              
+H.Bader-A1   A9:F/9     *5*:G/63   C9:K
+                                   
+                                   
+
+P.Crow-A-A1  A1:L/5     B1:W>b1    C1:K       D1:SB>12
+                                              K
+                                              
+N.Hoerne-A1  A2:F/9     B2:Force/  C2:P/4     D2:Do>2#
+                        54>1o b1              
+                                              
+K.Schwar-A1  A3:HR>b#   B3:K       *6*:K      D3:Si>23
+                                              
+                                              
+P.Goldsc-A1  A4:G/63    *4*:F/9    C4:G/43    D4:L/6
+                                              
+                                              
+S.Suzuki-A1  *2*:L/6    B5:F/7     C5:F/9     D5:W>12 b
+                                              1
+                                              
+Y.Diaz-A1    A6:Do      B6:K       *7*:G/63   D6:K
+                                              
+                                              
+I.Happ-A1    A7:F/9     *5*:Si     C7:F/9
+                                   
+                                   
+M.Dubon-A1   A8:P/6     B8:HR>1#   C8:G/43
+                        b#         
+                                   
+M.Shaw-A1    *3*:K      B9:K       *8*:W>b1
+                                   
+                                   
+
+

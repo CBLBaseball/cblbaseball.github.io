@@ -1,0 +1,127 @@
+[1]BOXSCORE: 2026 Los Angeles(NL) Dodgers At 2026 New York (NL) Mets  10/10/2025
+Updated W/L Records: Los Angeles(NL)(3-1) New York (NL)(4-4)
+
+[1]  Dodgers            AB  R  H RBI AVG     Mets               AB  R  H RBI AVG
+  M.Busch 1B          4  0  1  0 .333     N.Castellanos RF    3  0  0  0 .231  
+  G.Perdomo SS        4  0  1  0 .313   F-F.Alvarez C         0  0  0  0 .067  
+  C.Seager DH         5  0  0  0 .091     C.Bellinger LF      4  0  0  0 .118  
+  A.Pages RF          3  0  0  0 .158     J.Altuve DH         4  0  1  0 .250  
+  M.Muncy 3B          3  1  1  0 .364     R.O'Hearn 1B        4  0  0  0 .129  
+  J.McCann C          3  1  1  0 .333     J.McNeil 2B         4  0  0  0 .235  
+A-H.Kim PH            1  0  0  0 .200     B.Baty 3B           2  0  0  0 .118  
+B-W.Smith C           0  0  0  0 .200     B.Naylor C          1  0  0  0 .000  
+  B.Marsh LF          4  0  1  1 .154   C-L.Robert PH,RF      1  1  1  1 .333  
+  H.Bader CF          3  0  2  0 .353     E.Carter CF         2  0  0  0 .083  
+  T.Edman 2B          3  0  1  1 .444   D-T.Taylor PH,CF      1  0  0  0 .143  
+                                          T.Walls SS          1  0  0  0 .400  
+                                        E-J.Iglesias PH,SS    1  0  0  0 .143  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      33  2  8  2                 Totals      28  1  2  1
+
+A-Pinch Hit For McCann In 8th Inning
+B-Subbed Defensively (C ) For Kim In 8th Inning
+C-Pinch Hit For Naylor In 8th Inning
+D-Pinch Hit For Carter In 8th Inning
+E-Pinch Hit For Walls In 8th Inning
+F-Subbed Defensively (C ) For Castellanos In 9th Inning
+
+Dodgers......... 0 0 0  2 0 0  0 0 0  -  2  8  0
+Mets............ 0 0 0  0 0 0  0 1 0  -  1  2  0
+
+[1]Dodgers (3-1)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+G.Canning WIN(1-0)           7       1   0   0   3   7   0   0.00  A1 C6
+J.Hader SAVE(1st)            2       1   1   1   1   3   1   5.40  C7
+[1]Totals                    9       2   1   1   4  10   1
+
+[1]Mets (4-4)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+K.Senga LOSS(0-1)            7       7   2   2   6   6   0   1.54  A1 D5
+E.De Los San                 1       1   0   0   0   0   0   0.00  D6 D9
+P.Maton                      1       0   0   0   0   0   0   3.00  E1
+[1]Totals                    9       8   2   2   6   6   0
+
+ATTENDANCE- 39,411 DATE- Friday, October 10th 2025 TIME- Night 
+UMPIRES- Alex Tosi, Dan Bellino, Phil Cuzzi, Tony Randazzo
+T- 2:58
+LEFT ON BASE- Dodgers:10  Mets: 4
+DOUBLE PLAYS- Dodgers: 1  Mets: 2
+DOUBLES- B.Marsh(1st), H.Bader-2(3rd)
+HOME RUNS- L.Robert(4th)
+RBIs- B.Marsh(2nd), T.Edman(2nd), L.Robert(8th)
+WALKS- M.Busch, G.Perdomo, A.Pages, M.Muncy, H.Bader, T.Edman, N.Castellanos,
+       B.Baty, B.Naylor, T.Walls
+STRIKE OUTS- G.Perdomo, C.Seager-2, A.Pages, M.Muncy, B.Marsh, N.Castellanos,
+             C.Bellinger, J.Altuve-2, R.O'Hearn, B.Baty-2, B.Naylor, E.Carter,
+             T.Taylor
+GIDP- M.Busch, M.Muncy, N.Castellanos
+RLISP 2-out- A.Pages, G.Perdomo-3, T.Edman
+TEAM RISP- Dodgers: 2 for 11  Mets: 0 for 0
+
+Griffin Canning pitched 7 strong innings as the Los Angeles(NL) Dodgers
+outscored the New York (NL) Mets 2 to 1.
+
+Canning(1-0) contributed a very nicely pitched game.  He didn't give up much,
+just 1 hit and 3 walks in 7 innings.  Los Angeles(NL) ended up with 8 hits
+for the game while New York (NL) had 2.  
+
+Josh Hader got the save, his 1st. Kodai Senga(0-1) was the losing pitcher.  He
+surrendered 2 runs and 7 hits in 7 innings.  
+
+[2]
+[1]SCORESHEET: 2026 Los Angeles(NL) Dodgers at 2026 New York (NL) Mets
+M.Busch-A1   A1:W>b1    B1:Si      C1:G-DP/4  D1:Force/  *9*:G/43
+                                   23>3o 23   46>23 1o   
+                                   12         b1         
+G.Perdom-A1  A2:Si>12   B2:W>12 b  C2:K       D2:G/63    E2:F/7
+                        1                                
+                                                         
+C.Seager-A1  A3:K       B3:K       *5*:L/4    *7*:G/43   E3:G/63
+                                                         
+                                                         
+A.Pages-A1   A4:W>23 1  B4:L/6     C4:K       D4:G/63
+             2 b1                             
+                                              
+M.Muncy-A1   A5:G-DP/6  *4*:W>b1   C5:Si      D5:K
+             43>1o                            
+                                              
+J.McCann-A1  *2*:G/43   B6:Si>12   C6:G/63    *8*:G/43
+H.Kim-D6                                      
+W.Smith-E1                                    
+B.Marsh-A1   A7:K       B7:Do>2#   *6*:F/8    D7:F/7
+                        13                    
+                                              
+H.Bader-A1   A8:F/8     B8:W>b1    C8:Do      D8:Do
+                                              
+                                              
+T.Edman-A1   *3*:G/13   B9:Si>3#   C9:W>b1    D9:G/43
+                        23 12                 
+                                              
+
+N.Castel-A1  A1:K       B1:G-DP/1  *6*:G/53   D1:W>b1
+F.Alvare-D3             63>1o                 
+                                              
+C.Bellin-A1  A2:K       *4*:P/5    C2:P/6     D2:P/6
+                                              
+                                              
+J.Altuve-A1  A3:K       B3:Si      C3:G/63    *9*:K
+                                              
+                                              
+R.O'Hear-A1  *2*:G/3    B4:F/8     *7*:G/43   D4:K
+                                              
+                                              
+J.McNeil-A1  A5:P/4     B5:G/43    C5:P/3     D5:G/23
+                                              
+                                              
+B.Baty-A1    A6:W>b1    *5*:K      C6:K
+                                   
+                                   
+B.Naylor-A1  A7:K       B7:W>b1    *8*:HR>b#
+L.Robert-C7                        
+                                   
+E.Carter-A1  *3*:K      B8:F/8     C8:K
+T.Taylor-C8                        
+                                   
+T.Walls-A1   A9:W>b1    B9:G/31    C9:G/31
+J.Iglesi-C9                        
+                                   
+
+

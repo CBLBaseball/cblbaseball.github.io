@@ -1,0 +1,220 @@
+[1]BOXSCORE: 2026 Oakland Athletics At 2026 Toronto Blue Jays         10/13/2025
+Updated W/L Records: Oakland(3-3) Toronto(3-3)
+
+[1]  Athletics          AB  R  H RBI AVG     Blue Jays          AB  R  H RBI AVG
+  M.Andujar LF,RF     3  1  0  0 .125     I.Collins LF        4  2  2  0 .235  
+B-N.Kurtz PH          0  0  0  0 .235   C-C.Thomas PH,LF      0  0  0  0 .000  
+  J.Lopez P           0  0  0  0 ----   H-B.Johnson PH,LF     2  0  1  0 .333  
+E-S.Murphy PH         1  0  0  0 .000     B.Turang 2B         7  2  3  3 .222  
+  M.Miller P          0  0  0  0 ----     V.Guerrero Jr 1B    6  0  1  1 .259  
+  J.Ginn P            1  1  1  01.000     T.Heineman C        5  0  1  1 .375  
+  J.Wilson SS         6  1  1  0 .185   J-A.Kirk PH,C         2  0  0  0 .263  
+F-N.Allen SS          0  0  0  0 .143     B.Bichette DH       6  2  2  2 .333  
+  S.Langeliers C      7  1  2  1 .182     E.Clement 3B        7  1  1  0 .269  
+  B.Rooker DH&RF      6  2  2  3 .263     A.Thomas RF,CF      7  0  4  1 .333  
+  M.Olson 1B          7  2  4  4 .333     T.Story SS          4  0  0  0 .333  
+  M.Chapman 3B        5  0  1  0 .238     M.Straw CF          4  1  0  0 .182  
+  R.Laureano RF,CF    6  1  0  0 .091   G-L.Raley PH          0  0  0  0 .286  
+  D.Hernaiz 2B        3  0  1  0 .200   I-D.Hamilton PR       0  1  0  0 .000  
+D-D.Lemahieu PH,2B    2  0  0  0 .000   K-A.Call RF           1  0  0  0 .417  
+  J.Marsee CF         2  1  1  0 .111                                          
+A-T.Soderstrom PH,LF  3  1  2  2 .333                                          
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      52 11 15 10                 Totals      55  9 15  8
+
+A-Pinch Hit For Marsee In 5th Inning
+B-Pinch Hit For Andujar In 8th Inning
+C-Pinch Hit For Collins In 8th Inning
+D-Pinch Hit For Hernaiz In 10th Inning
+E-Pinch Hit For Lopez In 10th Inning
+F-Subbed Defensively (SS) For Wilson In 10th Inning
+G-Pinch Hit For Straw In 10th Inning
+H-Pinch Hit For Thomas In 10th Inning
+I-Pinch Ran For Raley In 10th Inning
+J-Pinch Hit For Heineman In 10th Inning
+K-Subbed Defensively (RF) For Hamilton In 11th Inning
+
+Athletics....... 2 5 0  0 1 0  0 0 0  1 0 0  2 - 11 15  3
+Blue Jays....... 2 2 2  1 0 1  0 0 0  1 0 0  0 -  9 15  1
+
+[1]Athletics (3-3)          IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+C.Bassitt                   4       9   7   4   1   1   0   3.27  A1 C6
+M.Rodriguez                 2       2   1   1   1   0   1  10.13  C7 D6
+D.Dodd                      1       1   0   0   0   0   0   0.00  D7 D9
+J.Lopez                     2       0   0   0   1   3   0   0.00  E1 E7
+M.Miller BS(1st)            1       1   1   1   1   2   0   6.00  E8 F4
+J.Ginn WIN(1-1)             3       2   0   0   1   1   0   2.45  F5
+[1]Totals                   13      15   9   6   5   7   1
+
+[1]Blue Jays (3-3)          IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+E.Lauer                      1 1/3   4   3   3   1   0   1   5.06  A1 A9
+L.Varland                    1       3   4   4   1   0   1  13.50  B1 B8
+M.Englert                    1 2/3   0   0   0   0   0   0   0.00  B9 C4
+B.Little                     0 1/3   2   1   0   1   1   0   0.00  C5 C9
+B.Fisher                     3       1   0   0   1   2   0   0.00  D1 D9
+A.Blubaugh                   1 2/3   0   0   0   1   1   0   0.00  E1 E6
+J.Hoffman LOSS(0-1)          3       3   3   3   1   4   1   7.20  E7 G1
+Y.Kikuchi                    1       2   0   0   1   2   0   2.25  G2
+[1]Totals                   13      15  11  10   7  10   3
+
+ATTENDANCE- 36,142 DATE- Monday, October 13th 2025 TIME- Night 
+UMPIRES- Cory Blaser, Manny Gonzalez, Nestor Ceja, Todd Tichenor
+T- 4:53
+LEFT ON BASE- Athletics:11  Blue Jays:13
+DOUBLE PLAYS- Athletics: 2  Blue Jays: 2
+ERRORS- M.Chapman-2, C.Bassitt, B.Little
+DOUBLES- S.Langeliers(2nd), B.Rooker(1st), M.Olson(1st), D.Hernaiz(1st),
+         T.Soderstrom(2nd), I.Collins(1st), B.Johnson(1st), A.Thomas(1st)
+HOME RUNS- B.Rooker(4th), M.Olson(1st), T.Soderstrom(3rd), B.Bichette(1st)
+RBIs- S.Langeliers(2nd), B.Rooker-3(6th), M.Olson-4(5th), T.Soderstrom-2(6th),
+      B.Turang-3(3rd), V.Guerrero Jr(1st), T.Heineman(3rd), B.Bichette-2(3rd),
+      A.Thomas(1st)
+STOLEN BASES- R.Laureano(1st), D.Hernaiz(1st), I.Collins(1st), B.Turang(1st),
+              A.Thomas(2nd), T.Story(2nd), D.Hamilton(1st)
+SACRIFICE HITS- N.Allen
+WALKS- N.Kurtz, B.Rooker, M.Chapman-2, R.Laureano, D.Hernaiz, T.Soderstrom,
+       C.Thomas, V.Guerrero Jr, B.Bichette, T.Story-2
+HIT BY PITCH- M.Andujar, L.Raley
+STRIKE OUTS- J.Wilson-2, S.Langeliers, M.Olson-3, M.Chapman, R.Laureano-2,
+             D.Lemahieu, B.Johnson, V.Guerrero Jr, B.Bichette, E.Clement,
+             A.Thomas, T.Story, M.Straw
+GIDP- M.Andujar, T.Story
+WILD PITCHES- M.Miller
+2-out RBI- B.Rooker-3, M.Olson-4, B.Bichette, B.Turang
+RLISP 2-out- R.Laureano-3, A.Thomas-2, T.Heineman, M.Andujar, E.Clement,
+             B.Turang, S.Langeliers-2, J.Wilson, A.Kirk-2, A.Call
+TEAM RISP- Athletics: 6 for 22  Blue Jays: 6 for 24
+IBB- N.Kurtz (by A.Blubaugh, 8th inning)
+
+Matt Olson had 4 hits as the Oakland Athletics beat the Toronto Blue Jays in
+13 innings by a score of 11 to 9.
+
+The game was deadlocked at 8 after nine full innings.  Oakland won it in the
+13th inning.  Tyler Soderstrom started the attack as he cracked a solo
+homerun.  J.T. Ginn came next and he ripped a base-knock.  Nick Allen then
+laid down a sacrifice bunt.  Shea Langeliers was up next and he hit a single
+scoring the final run of the inning.  This was a game of many highs and lows
+for the home town fans, as the lead kept changing - 5 times in all.
+
+Ginn(1-1) went 3 innings allowing no runs for the victory. Jeff Hoffman(0-1)
+was charged with the loss in relief.  He gave up 3 runs and 3 hits in 3
+innings.  
+
+[2]
+[1]SCORESHEET: 2026 Oakland Athletics at 2026 Toronto Blue Jays
+M.Anduja-A1  A1:G/43    B1:HBP>12  C1:G/63    D1:G-DP/6  E1:IW>b1   F1:G/63
+N.Kurtz-E1                                    43>1o                 
+J.Lopez-E4+                                                         
+J.Wilson-A1  A2:G/63    B2:Si>23   *4*:G/31   *6*:K      E2:G/3>23  F2:K
+N.Allen-F3              12                               12         
+                                                                    
+S.Langel-A1  A3:Do      B3:F/8     C3:F/7     D3:K       E3:P/6     *11*:F/7
+                                                                    
+                                                                    
+B.Rooker-A1  A4:HR>2#   B4:W>3# 2  C4:F/8     D4:P/5     *9*:G/53   F4:F/9
+             b#         3 12 b1                                     
+                                                                    
+M.Olson-A1   A5:Si      B5:HR>3#   *5*:Do     *7*:Si     E5:K       F5:K
+                        2# 1# b#                                    
+                                                                    
+M.Chapma-A1  A6:W>12 b  B6:F/8     C6:Si>23   D6:G/43>1  E6:F/8     *12*:K
+             1                                2                     
+                                                                    
+R.Laurea-A1  A7:Force/  *3*:L/6    C7:K       D7:L-DP/5  *10*:W>b1  F7:G/63
+             64>1o b1                         4>2o                  
+                                                                    
+D.Hernai-A1  *2*:G/31   B8:Do      C8:E/1>3#  *8*:W>b1   E8:SB>12   F8:K
+D.Lemahi-E8                        12                    L/6        
+                                                                    
+J.Marsee-A1  A9:Si      B9:F/7     C9:W>23 1  D9:SB>12   E9:Do>2#   *13*:HR>b
+T.Soders-C9                        2 b1       G/63                  #
+                                                                    
+
+I.Collin-A1  A1:Si      B1:Do>13   *4*:E/5    D1:FC/42>  *8*:W>b1   F1:SB>12
+C.Thomas-E1                                   3o 23                 WP>23 K
+B.Johnso-F1                                                         
+B.Turang-A1  A2:SB>12   B2:Si>3#   C2:Si>13   D2:F/8     E2:P/3     F2:Si>3#
+             E/5>23     2#                                          
+                                                                    
+V.Guerre-A1  A3:Si>3#   B3:G/3>12  C3:SB>12   *6*:FO/2   E3:K       F3:W>12 b
+             12                    FC/52>3o                         1
+                                   23                               
+T.Heinem-A1  A4:F/8     B4:F/8     C4:Si>3#   D4:P/5     E4:G/13    F4:G/43
+A.Kirk-F4                          13                               
+                                                                    
+B.Bichet-A1  A5:Si>2#   *3*:W>b1   C5:L/6     D5:HR>b#   *9*:L/6    *11*:G/13
+             13                                                     
+                                                                    
+E.Clemen-A1  A6:G/13>1  B6:Si>12   C6:F/8     D6:L/6     E6:K       F6:F/8
+             2                                                      
+                                                                    
+A.Thomas-A1  A7:G/13    B7:Si>2#   *5*:Si     *7*:Si     E7:K       F7:Do
+                        13                                          
+                                                                    
+T.Story-A1   *2*:L/6    B8:G-DP/4  C8:W>12 b  D8:L/6     *10*:K     F8:W>b1
+                        63>3# 1o   1                                
+                                                                    
+M.Straw-A1   A9:E/1     B9:K       C9:SB>23   D9:L-DP/6  E9:HBP     F9:F/9
+L.Raley-E9                         12 FO/3    3>1o                  
+D.Hamilt-F1+                                                        
+
+
+[2]
+[1]SCORESHEET: 2026 Oakland Athletics at 2026 Toronto Blue Jays
+M.Anduja-A1  G1:Si
+N.Kurtz-E1   
+J.Lopez-E4+  
+J.Wilson-A1  G2:Sac/54
+N.Allen-F3   >12
+             
+S.Langel-A1  G3:Si>2#
+             
+             
+B.Rooker-A1  G4:Do>13
+             
+             
+M.Olson-A1   G5:K
+             
+             
+M.Chapma-A1  G6:W>b1
+             
+             
+R.Laurea-A1  G7:K
+             
+             
+D.Hernai-A1
+D.Lemahi-E8
+
+J.Marsee-A1
+T.Soders-C9
+
+
+I.Collin-A1  *12*:Do
+C.Thomas-E1  
+B.Johnso-F1  
+B.Turang-A1  G2:L/4
+             
+             
+V.Guerre-A1  G3:G/43>2
+             3
+             
+T.Heinem-A1  G4:F/8
+A.Kirk-F4    
+             
+B.Bichet-A1  *13*:K
+             
+             
+E.Clemen-A1  G6:P/6
+             
+             
+A.Thomas-A1  G7:G/13
+             
+             
+T.Story-A1
+
+
+M.Straw-A1
+L.Raley-E9
+D.Hamilt-F1+
+
+

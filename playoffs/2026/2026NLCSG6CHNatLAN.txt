@@ -1,0 +1,136 @@
+[1]BOXSCORE: 2026 Chicago (NL) Cubs At 2026 Los Angeles(NL) Dodgers   10/23/2025
+Updated W/L Records: Chicago (NL)(7-4) Los Angeles(NL)(7-4)
+
+[1]  Cubs               AB  R  H RBI AVG     Dodgers            AB  R  H RBI AVG
+  P.Crow-Armstrong CF 4  0  0  0 .167     G.Perdomo SS        4  2  4  3 .386  
+  N.Hoerner 2B        5  1  1  0 .289     A.Pages RF          4  1  1  1 .250  
+  K.Schwarber DH      2  0  0  0 .243     M.Busch 1B          4  0  0  0 .234  
+  P.Goldschmidt 1B    3  0  0  0 .150     M.Vargas 3B         4  0  1  1 .161  
+  S.Suzuki RF         3  1  1  1 .237     W.Smith C           3  1  2  1 .433  
+  I.Happ LF           3  1  1  0 .222   B-M.Muncy PH          0  1  0  0 .375  
+  Y.Diaz C            4  1  2  2 .256   D-A.Rosario 2B        0  0  0  0 .500  
+  E.Duran SS          3  0  0  1 .375     C.Seager DH         4  2  2  2 .174  
+  R.Urias 3B          3  0  1  0 .207     T.O'Neill LF        2  0  0  0 .100  
+E-M.Shaw PH           1  0  0  0 .000   A-B.Marsh PH,LF       2  0  0  0 .259  
+                                          H.Bader CF          2  2  0  0 .243  
+                                          T.Edman 2B          3  0  0  0 .154  
+                                        C-J.McCann PH,C       1  0  0  0 .429  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      31  4  6  4                 Totals      33  9 10  8
+
+A-Pinch Hit For O'Neill In 6th Inning
+B-Pinch Hit For Smith In 8th Inning
+C-Pinch Hit For Edman In 8th Inning
+D-Subbed Defensively (2B) For Muncy In 9th Inning
+E-Pinch Hit For Urias In 9th Inning
+
+Cubs............ 0 2 0  1 1 0  0 0 0  -  4  6  0
+Dodgers......... 1 0 1  2 2 0  0 3    -  9 10  0
+
+[1]Cubs (7-4)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+S.Imanaga LOSS(0-2)          4 2/3   7   6   6   0   5   2   5.00  A1 C4
+J.Assad                      2 1/3   1   0   0   0   2   0   0.00  C5 D4
+T.Beck                       1       2   3   3   2   2   0  10.80  D5
+[1]Totals                    8      10   9   9   2   9   2
+
+[1]Dodgers (7-4)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+E.Cabrera                    4 1/3   6   4   4   3   3   1   5.17  A1 C5
+Y.Rodriguez WIN(2-0)         4 2/3   0   0   0   2   4   0   0.93  C6
+[1]Totals                    9       6   4   4   5   7   1
+
+ATTENDANCE- 54,710 DATE- Thursday, October 23rd 2025 TIME- Night 
+UMPIRES- Manny Gonzalez, Nestor Ceja, Todd Tichenor, Cory Blaser
+T- 3:10
+LEFT ON BASE- Cubs: 7  Dodgers: 5
+DOUBLE PLAYS- Cubs: 0  Dodgers: 1
+DOUBLES- S.Suzuki(3rd), Y.Diaz(3rd)
+TRIPLES- G.Perdomo(1st)
+HOME RUNS- Y.Diaz(1st), G.Perdomo(3rd), C.Seager(1st)
+RBIs- S.Suzuki(9th), Y.Diaz-2(2nd), E.Duran(2nd), G.Perdomo-3(9th),
+      A.Pages(6th), M.Vargas(1st), W.Smith(5th), C.Seager-2(3rd)
+STOLEN BASES- G.Perdomo(2nd)
+SACRIFICE FLIES- E.Duran, A.Pages
+WALKS- P.Crow-Armstrong, K.Schwarber-2, S.Suzuki, I.Happ, M.Muncy, H.Bader
+HIT BY PITCH- P.Goldschmidt, G.Perdomo, H.Bader
+STRIKE OUTS- N.Hoerner, K.Schwarber-2, P.Goldschmidt-2, S.Suzuki, I.Happ,
+             M.Busch-2, M.Vargas, C.Seager, T.O'Neill, B.Marsh-2, H.Bader,
+             J.McCann
+GIDP- Y.Diaz
+WILD PITCHES- T.Beck-2
+2-out RBI- M.Vargas, W.Smith, G.Perdomo-2
+RLISP 2-out- N.Hoerner-2, Y.Diaz-2, C.Seager, M.Vargas, A.Pages
+TEAM RISP- Cubs: 3 for 6  Dodgers: 4 for 12
+
+Geraldo Perdomo had 4 hits and 3 RBI at Dodger Stadium where the Los
+Angeles(NL) Dodgers beat the Chicago (NL) Cubs 9 to 4.
+
+The home town fans were very appreciative of the fine hitting performance
+provided by Perdomo.  He blasted a solo shot in the 1st inning, banged out a
+single in the 3rd inning, lined a one-base hit in the 5th inning and tripled
+bringing home two baserunners in the 8th inning.  The score went
+back-and-forth with the lead changing 5 times.  
+
+The victory was credited to Yariel Rodriguez(2-0) who went 4 and 2/3 innings,
+allowing no runs. Shota Imanaga(0-2) was charged with the loss.  Los
+Angeles(NL) knocked him around a bit, as he gave up 6 runs in 4 and 2/3
+innings.  
+
+[2]
+[1]SCORESHEET: 2026 Chicago (NL) Cubs at 2026 Los Angeles(NL) Dodgers
+P.Crow-A-A1  A1:F/8     B1:W>12 b  *5*:G/43   D1:G/13    E1:P/3
+                        1                                
+                                                         
+N.Hoerne-A1  A2:G/63    B2:L/6     C2:Si      *7*:K      E2:P/4
+                                                         
+                                                         
+K.Schwar-A1  A3:K       *3*:K      C3:W>12 b  D3:W>b1
+                                   1          
+                                              
+P.Goldsc-A1  *2*:K      B4:F/9     C4:HBP>23  D4:K
+                                   12         
+                                              
+S.Suzuki-A1  A5:Do      B5:L/6     C5:W>3# 2  D5:K
+                                   3 12 b1    
+                                              
+I.Happ-A1    A6:Si>23   *4*:G/43   C6:K       *8*:W>b1
+                                              
+                                              
+Y.Diaz-A1    A7:Do>3#   B7:HR>b#   C7:P/2     D7:G-DP/5
+             13                               43>1o
+                                              
+E.Duran-A1   A8:SF/8>3  B8:G/63    *6*:F/7    D8:F/8
+             #                                
+                                              
+R.Urias-A1   A9:Si>23   B9:F/9     C9:F/8     *9*:L/6
+M.Shaw-D9                                     
+                                              
+
+G.Perdom-A1  A1:HR>b#   B1:Si>13   C1:Si      *7*:HBP    E1:Tr>2#
+                                                         1#
+                                                         
+A.Pages-A1   A2:F/8     B2:SF/8>3  C2:Si>13   D2:SB>12   E2:G/13
+                        #                     G/43>23    
+                                                         
+M.Busch-A1   A3:G/43    B3:K       C3:K       D3:G/3
+                                              
+                                              
+M.Vargas-A1  A4:G/43    *4*:K      C4:Si>3#   D4:G/43
+                                   13         
+                                              
+W.Smith-A1   *2*:G/43   B5:Si      C5:Si>3#   *8*:W>b1
+M.Muncy-D5                         12         
+A.Rosari-E3                                   
+C.Seager-A1  A6:F/9     B6:HR>1#   C6:K       D6:WP>12
+                        b#                    Si>23
+                                              
+T.O'Neil-A1  A7:F/9     B7:K       *6*:K      D7:WP>3#
+B.Marsh-C7                                    12 K
+                                              
+H.Bader-A1   *3*:HBP    B8:K       C8:L/5     D8:W>b1
+                                              
+                                              
+T.Edman-A1   A9:F/7     *5*:G/13   C9:F/7     D9:K
+J.McCann-D9                                   
+                                              
+
+
