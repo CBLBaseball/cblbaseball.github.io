@@ -1,345 +1,79 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>2026 CBL Playoffs</title>
-<style>
-  :root{
-    --bg:#f4efe3;
-    --ink:#111;
-    --card:#fff;
-    --border:#222;
-    --accent:#7a1f1f;
-    --accent2:#0b4a7d;
-    --muted:#555;
-    --shadow:0 8px 20px rgba(0,0,0,.15);
-  }
-  *{box-sizing:border-box}
-  body{margin:0;font-family:Georgia,serif;background:var(--bg);color:var(--ink);}
-  header{text-align:center;padding:40px 20px 26px;border-bottom:4px double #333;}
-  h1{margin:0;font-size:44px;font-weight:900;letter-spacing:.02em;}
-  .sub{margin-top:8px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
-  .wrap{max-width:1100px;margin:0 auto;padding:26px 18px 60px;}
-
-  .section-title{margin:28px 0 10px;display:flex;align-items:center;justify-content:center;gap:12px;}
-  .section-title h2{margin:0;font-size:22px;font-weight:900;letter-spacing:.02em;}
-  .rule{height:2px;flex:1;max-width:220px;background:rgba(0,0,0,.18);border-radius:999px;}
-
-  .hero{
-    background:var(--card);
-    border:2px solid var(--border);
-    border-radius:18px;
-    box-shadow:var(--shadow);
-    padding:22px;
-    display:grid;
-    grid-template-columns:1fr;
-    gap:16px;
-    margin-top:18px;
-  }
-  .hero img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:14px;border:1px solid rgba(0,0,0,.10);background:#fff;}
-  .hero .headline{font-size:28px;font-weight:900;text-align:center;margin:0;}
-  .note{margin:0;text-align:center;color:var(--muted);font-weight:900;}
-
-  .series-line{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;font-weight:900;}
-  .logo{width:64px;height:64px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #ccc;border-radius:12px;padding:6px;}
-  .logo img{max-width:100%;max-height:100%;object-fit:contain;}
-  .score{font-size:34px;line-height:1}
-  .vs{font-size:28px}
-
-  .links{margin:6px 0 0;text-align:center;color:var(--muted);line-height:1.7}
-  .links a{color:inherit;text-decoration:none;border-bottom:1px dotted rgba(0,0,0,.35);}
-  .links a:hover{color:var(--accent);border-bottom-color:var(--accent);}
-  .links .lbl{font-weight:900;color:var(--ink);}
-
-  .grid{margin-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;}
-  .card{background:var(--card);border:2px solid var(--border);border-radius:18px;box-shadow:var(--shadow);overflow:hidden;}
-  .card .top{padding:14px 16px;border-bottom:1px solid rgba(0,0,0,.08);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
-  .pill{background:var(--accent);color:#fff;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:900;letter-spacing:.02em;white-space:nowrap;}
-  .pill.navy{background:var(--accent2);}
-  .card h3{margin:0;font-size:18px;font-weight:900;}
-  .card .body{padding:16px;}
-  .photo{width:100%;height:auto;display:block;border-radius:14px;border:1px solid rgba(0,0,0,.10);background:#fff;}
-  footer{text-align:center;padding:30px 12px;font-size:12px;color:#666;border-top:1px solid rgba(0,0,0,.10);}
-</style>
-</head>
-<body>
-
-<header>
-  <h1>2026 CBL Playoffs</h1>
-  <div class="sub">The Road to the World Series…</div>
-</header>
-
-<main class="wrap">
-
-  <!-- WORLD SERIES (Top) -->
-  <div class="section-title" aria-hidden="true">
-    <div class="rule"></div><h2>World Series</h2><div class="rule"></div>
-  </div>
-
-  <section class="hero" aria-label="World Series">
-    <img src="2026WS.png" alt="World Series">
-    <p class="headline">Tigers and Cubs meet for the CBL crown!</p>
-
-    <div class="series-line" aria-label="World Series score">
-      <div class="logo"><img src="Detroit.png" alt="Detroit Tigers"></div>
-      <div class="score">–</div>
-      <div class="vs">vs.</div>
-      <div class="logo"><img src="ChicagoCubs.png" alt="Chicago Cubs"></div>
-      <div class="score">–</div>
-    </div>
-
-    <div class="links">
-      <span class="lbl">Box Scores:</span>
-      <span>Results and box scores pending.</span>
-    </div>
-  </section>
-
-  <!-- CHAMPIONSHIP SERIES (Middle) -->
-  <div class="section-title" aria-hidden="true">
-    <div class="rule"></div><h2>Championship Series</h2><div class="rule"></div>
-  </div>
-
-  <section class="grid" aria-label="Championship Series">
-
-    <!-- ALCS (Oakland Athletics vs Detroit Tigers) -->
-    <article class="card">
-      <div class="top">
-        <span class="pill navy">ALCS</span>
-      </div>
-      <div class="body">
-        <h3>Carpenter powers Tigers to the pennant in six!</h3>
-
-        <img class="photo" src="2026ALCS.png" alt="2026 ALCS graphic">
-        <div class="series-line" style="margin-top:14px;">
-          <div class="logo"><img src="Oakland.png" alt="Oakland Athletics"></div>
-          <div class="score">2</div>
-          <div class="vs">vs.</div>
-          <div class="logo"><img src="Detroit.png" alt="Detroit Tigers"></div>
-          <div class="score">4</div>
-        </div>
-        <div class="links" style="margin-top:10px;">
-          <span class="lbl">Box Scores:</span>
-          <a href="2026ALCSG1OAAatDEA.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALCSG2OAAatDEA.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALCSG3DEAatOAA.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALCSG4DEAatOAA.txt">Game 4</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALCSG5DEAatOAA.txt">Game 5</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALCSG6OAAatDEA.txt">Game 6</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- NLCS (Chicago Cubs vs Los Angeles Dodgers) -->
-    <article class="card">
-      <div class="top">
-        <span class="pill">NLCS</span>
-      </div>
-      <div class="body">
-        <h3>Hoerner’s 11th-inning blast wins Game 7!</h3>
-
-        <img class="photo" src="2026NLCS.png" alt="2026 NLCS graphic">
-        <div class="series-line" style="margin-top:14px;">
-          <div class="logo"><img src="ChicagoCubs.png" alt="Chicago Cubs"></div>
-          <div class="score">4</div>
-          <div class="vs">vs.</div>
-          <div class="logo"><img src="LADodgers.png" alt="Los Angeles Dodgers"></div>
-          <div class="score">3</div>
-        </div>
-        <div class="links" style="margin-top:10px;">
-          <span class="lbl">Box Scores:</span>
-          <a href="2026NLCSG1CHNatLAN.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLCSG2CHNatLAN.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLCSG3LANatCHN.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLCSG4LANatCHN.txt">Game 4</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLCSG5LANatCHN.txt">Game 5</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLCSG6CHNatLAN.txt">Game 6</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLCSG7CHNatLAN.txt">Game 7</a>
-        </div>
-      </div>
-    </article>
-
-  </section>
-
-  <!-- DIVISION SERIES (Bottom) -->
-  <div class="section-title" aria-hidden="true">
-    <div class="rule"></div><h2>Division Series</h2><div class="rule"></div>
-  </div>
-
-  <section class="grid" aria-label="Division Series">
-
-    <!-- ALDS (Boston Red Sox vs Detroit Tigers) -->
-    <article class="card">
-      <div class="top">
-        <span class="pill navy">ALDS</span>
-        <h3>Tigers blank Boston in Game 7!</h3>
-      </div>
-      <div class="body">
-        <img class="photo" src="2026ALDS.png" alt="2026 ALDS graphic">
-        <div class="series-line" style="margin-top:14px;">
-          <div class="logo"><img src="Boston.png" alt="Boston Red Sox"></div>
-          <div class="score">3</div>
-          <div class="vs">vs.</div>
-          <div class="logo"><img src="Detroit.png" alt="Detroit Tigers"></div>
-          <div class="score">4</div>
-        </div>
-        <div class="links" style="margin-top:10px;">
-          <span class="lbl">Box Scores:</span>
-          <a href="2026ALDSG1BOAatDEA.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALDSG2BOAatDEA.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALDSG3DEAatBOA.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALDSG4DEAatBOA.txt">Game 4</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALDSG5DEAatBOA.txt">Game 5</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALDSG6BOAatDEA.txt">Game 6</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALDSG7BOAatDEA.txt">Game 7</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- ALDS (Oakland Athletics vs Toronto Blue Jays) -->
-    <article class="card">
-      <div class="top">
-        <span class="pill navy">ALDS</span>
-        <h3>A’s rally from 3–0 down to stun Toronto!</h3>
-      </div>
-      <div class="body">
-        <img class="photo" src="2026ALDS.png" alt="2026 ALDS graphic">
-        <div class="series-line" style="margin-top:4px;">
-          <div class="logo"><img src="Oakland.png" alt="Oakland Athletics"></div>
-          <div class="score">4</div>
-          <div class="vs">vs.</div>
-          <div class="logo"><img src="Toronto.png" alt="Toronto Blue Jays"></div>
-          <div class="score">3</div>
-        </div>
-        <div class="links" style="margin-top:10px;">
-          <span class="lbl">Box Scores:</span>
-          <a href="2026ALDSG1OAAatTOA.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALDSG2OAAatTOA.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALDSG3TOAatOAA.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALDSG4TOAatOAA.txt">Game 4</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALDSG5TOAatOAA.txt">Game 5</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALDSG6OAAatTOA.txt">Game 6</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALDSG7OAAatTOA.txt">Game 7</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- NLDS (Atlanta Braves vs Chicago Cubs) -->
-    <article class="card">
-      <div class="top">
-        <span class="pill">NLDS</span>
-        <h3>Palencia saves three as Cubs advance in five!</h3>
-      </div>
-      <div class="body">
-        <img class="photo" src="2026NLDS.png" alt="2026 NLDS graphic">
-        <div class="series-line" style="margin-top:14px;">
-          <div class="logo"><img src="Atlanta.png" alt="Atlanta Braves"></div>
-          <div class="score">1</div>
-          <div class="vs">vs.</div>
-          <div class="logo"><img src="ChicagoCubs.png" alt="Chicago Cubs"></div>
-          <div class="score">4</div>
-        </div>
-        <div class="links" style="margin-top:10px;">
-          <span class="lbl">Box Scores:</span>
-          <a href="2026NLDSG1ATNatCHN.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLDSG2ATNatCHN.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLDSG3CHNatATN.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLDSG4CHNatATN.txt">Game 4</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLDSG5CHNatATN.txt">Game 5</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- NLDS (New York Mets vs Los Angeles Dodgers) -->
-    <article class="card">
-      <div class="top">
-        <span class="pill">NLDS</span>
-        <h3>Dodgers take three straight at Citi Field!</h3>
-      </div>
-      <div class="body">
-        <img class="photo" src="2026NLDS.png" alt="2026 NLDS graphic">
-        <div class="series-line" style="margin-top:4px;">
-          <div class="logo"><img src="NYMets.png" alt="New York Mets"></div>
-          <div class="score">1</div>
-          <div class="vs">vs.</div>
-          <div class="logo"><img src="LADodgers.png" alt="Los Angeles Dodgers"></div>
-          <div class="score">4</div>
-        </div>
-        <div class="links" style="margin-top:10px;">
-          <span class="lbl">Box Scores:</span>
-          <a href="2026NLDSG1NYNatLAN.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLDSG2NYNatLAN.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLDSG3LANatNYN.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLDSG4LANatNYN.txt">Game 4</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLDSG5LANatNYN.txt">Game 5</a>
-        </div>
-      </div>
-    </article>
-
-  </section>
-
-  <!-- Wild Card Series (Bottom) -->
-  <div class="section-title" aria-hidden="true">
-    <div class="rule"></div><h2>Wild Card Series</h2><div class="rule"></div>
-  </div>
-
-  <section class="grid" aria-label="Wild Card Series">
-
-    <!-- ALWC (Boston Red Sox vs New York Yankees) -->
-    <article class="card">
-      <div class="top">
-        <span class="pill navy">ALWC</span>
-      </div>
-      <div class="body">
-        <!-- requested: text below pill -->
-        <h3>Betts powers Red Sox to a Yankee sweep!</h3>
-        <img class="photo" src="2026ALWildCard.png" alt="2026 WC">
-        <div class="series-line" style="margin-top:14px;">
-          <div class="logo"><img src="Boston.png" alt="Boston Red Sox"></div>
-          <div class="score">3</div>
-          <div class="vs">vs.</div>
-          <div class="logo"><img src="NYYankees.png" alt="New York Yankees"></div>
-          <div class="score">0</div>
-        </div>
-        <div class="links" style="margin-top:10px;">
-          <span class="lbl">Box Scores:</span>
-          <a href="2026ALWCG1BOAatNYA.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALWCG2BOAatNYA.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026ALWCG3NYAatBOA.txt">Game 3</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- NLWC (New York Mets vs San Francisco Giants) -->
-    <article class="card">
-      <div class="top">
-        <span class="pill navy">NLWC</span>
-      </div>
-      <div class="body">
-        <!-- requested: text below pill -->
-        <h3>Rojas drives in four to send Mets through!</h3>
-        <img class="photo" src="2026NLWildCard.png" alt="2026 Wild Card">
-        <div class="series-line" style="margin-top:4px;">
-          <div class="logo"><img src="NYMets.png" alt="New York Mets"></div>
-          <div class="score">3</div>
-          <div class="vs">vs.</div>
-          <div class="logo"><img src="SanFrancisco.png" alt="San Francisco Giants"></div>
-          <div class="score">1</div>
-        </div>
-        <div class="links" style="margin-top:10px;">
-          <span class="lbl">Box Scores:</span>
-          <a href="2026NLWCG1NYNatSFN.txt">Game 1</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLWCG2NYNatSFN.txt">Game 2</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLWCG3SFNatNYN.txt">Game 3</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-          <a href="2026NLWCG4SFNatNYN.txt">Game 4</a>
-        </div>
-      </div>
-    </article>
-
-  </section>
-
-</main>
-
-<footer>Continental Baseball League Historical Archive</footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2026 CBL Playoffs | Continental Baseball League</title><style>
+:root{--navy:#13283c;--navy2:#203b54;--paper:#f3f1e9;--white:#fffefa;--ink:#182a39;--muted:#5b6770;--line:#dcded8;--gold:#e2b866;--al:#28557a;--nl:#973f3c;--green:#286448;--shadow:0 7px 24px #14283c0b}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}a:focus-visible{outline:3px solid #bd822a;outline-offset:3px}img{max-width:100%}[hidden]{display:none!important}.container{width:min(1180px,calc(100% - 48px));margin:auto}.masthead{background:var(--navy);color:white;border-bottom:4px solid var(--gold)}.mast-inner{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:14px}.brand{display:flex;align-items:center;gap:13px}.monogram{width:48px;height:48px;border:1px solid #e2b866a0;display:grid;place-items:center;color:var(--gold);font:900 17px Georgia,serif;letter-spacing:-1px;transform:rotate(-3deg);border-radius:8px}.brand-name{font-weight:750;font-size:15px;letter-spacing:.04em}.brand-sub,.archive{font-size:10px;text-transform:uppercase;letter-spacing:.17em;color:#c1ced9}.archive{border:1px solid #ffffff30;padding:6px 10px;border-radius:4px}.intro{padding:36px 0 22px;display:flex;justify-content:space-between;align-items:end;gap:20px}.eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:var(--muted)}h1,h2,h3,p{margin:0}h1{font:800 clamp(42px,6vw,76px)/.98 Georgia,serif;letter-spacing:-.045em;margin:9px 0 10px}.intro p{color:var(--muted)}.season-mark{font:italic 19px Georgia,serif;color:var(--muted);white-space:nowrap}.nav-wrap{position:sticky;top:0;z-index:10;background:var(--paper);border-block:1px solid var(--line)}.nav{display:flex;gap:4px;overflow-x:auto;white-space:nowrap;padding:6px 0}.nav a{text-decoration:none;font-size:13px;font-weight:750;padding:9px 13px;border-radius:5px}.nav a:first-child{background:var(--navy);color:white}.nav a:hover{background:#dfe4e7;color:var(--navy)}main{padding:26px 0 60px}.hero{background:var(--navy);color:#fff;border-radius:15px;overflow:hidden;box-shadow:0 12px 24px #14283c22;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.hero-main{padding:27px 30px 25px}.hero-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.hero .eyebrow{color:var(--gold)}.pending{font-size:10px;font-weight:750;text-transform:uppercase;letter-spacing:.10em;color:#f5d692;border:1px solid #f5d69255;padding:5px 8px;border-radius:4px}.hero h2{font:700 clamp(25px,3vw,37px)/1.12 Georgia,serif;max-width:620px;margin:12px 0 22px}.matchup{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;gap:14px}.finalist{min-width:0}.team-logo{position:relative;display:inline-grid;place-items:center;flex-shrink:0;width:39px;height:39px;background:white;border:1px solid #dce1e5;border-radius:7px;overflow:hidden}.team-logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:4px;background:white}.logo-fallback{font-size:10px;font-weight:900;color:var(--navy);letter-spacing:-.02em}.hero .team-logo{width:76px;height:76px;border:0;border-radius:12px}.hero .logo-fallback{font-size:20px}.finalist h3{font:700 21px/1.15 Georgia,serif;margin-top:9px}.finalist p{font-size:10px;text-transform:uppercase;letter-spacing:.11em;color:#bfd1df;margin-top:5px}.vs-block{color:var(--gold);font:italic 22px Georgia,serif}.vs-block strong{display:block;color:white;font:700 25px system-ui;margin-bottom:4px}.hero-note{margin-top:19px;padding-top:15px;border-top:1px solid #ffffff26;color:#c9d6e1;font-size:13px}.hero-side{background:var(--navy2);padding:24px;display:flex;flex-direction:column;justify-content:center;gap:14px;border-left:1px solid #ffffff18}.hero-side .series-art{background:transparent;border:0;padding:0;margin:0}.hero-side .series-art img{width:100%;max-height:225px;object-fit:contain;border-radius:7px}.path-head{font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}.path-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.path-row div{font-size:12px;color:#d4e0e8}.path-row strong{display:block;color:white;font-size:13px;margin-bottom:5px}.path-row a{text-decoration:none;display:block;padding:3px 0}.path-row a:hover{text-decoration:underline}.metrics{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--white);margin-top:16px;border-radius:9px;overflow:hidden}.metric{padding:15px 20px;display:flex;align-items:center;gap:12px}.metric+.metric{border-left:1px solid var(--line)}.metric strong{font:700 30px/1 Georgia,serif;color:var(--navy)}.metric span{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}.section-heading{margin:37px 0 14px;display:flex;align-items:end;justify-content:space-between;gap:16px}.section-heading h2{font:700 32px/1.12 Georgia,serif;letter-spacing:-.025em}.section-heading p{font-size:12px;color:var(--muted);text-align:right}.bracket-panel{background:var(--white);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:19px 20px 16px}.bracket-scroll{overflow-x:auto;padding-bottom:5px}.bracket{min-width:850px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:24px repeat(4,104px);gap:12px 36px;position:relative;align-items:center}.colhead{font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:7px;align-self:start}.match{position:relative;background:#fff;border:1px solid var(--line);border-left:3px solid var(--al);border-radius:7px;display:block;padding:6px 8px;text-decoration:none;z-index:2;box-shadow:0 2px 6px #00000006}.match.nl{border-left-color:var(--nl)}.match:hover{border-color:#a1844a;box-shadow:0 3px 10px #0002}.match-label{display:flex;justify-content:space-between;font-size:9px;font-weight:850;letter-spacing:.09em;color:var(--al);margin-bottom:3px}.nl .match-label{color:var(--nl)}.match-label span{color:var(--muted);font-weight:650}.match-team{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);padding:3px 4px;border-radius:3px}.match-team .team-logo{width:20px;height:20px;border:0;border-radius:3px}.match-team .team-logo img{padding:1px}.match-team .logo-fallback{font-size:7px}.match-team b{margin-left:auto;font-size:13px;font-variant-numeric:tabular-nums}.match-team.won{background:#e9f0e9;color:var(--ink);font-weight:800}.match-team.won b{color:var(--green)}.wc-a{grid-column:1;grid-row:2}.ds-a1{grid-column:2;grid-row:2}.ds-a2{grid-column:2;grid-row:3}.cs-a{grid-column:3;grid-row:2/4}.wc-n{grid-column:1;grid-row:5}.ds-n1{grid-column:2;grid-row:4}.ds-n2{grid-column:2;grid-row:5}.cs-n{grid-column:3;grid-row:4/6}.bracket-final{grid-column:4;grid-row:2/6;border-left-color:#b48b42;background:#f8f0df;padding:13px 10px}.bracket-final .match-label{color:#79591e}.bracket-final .match-team{color:var(--ink);font-weight:750;padding:7px 4px}.bracket-final .match-team .team-logo{width:29px;height:29px}.bracket-final .final-note{color:#79591e;font-size:10px;text-transform:uppercase;font-weight:750;margin:6px 4px 0}.connector{position:absolute;z-index:0;border-color:#aebac2;border-style:solid;border-width:0;pointer-events:none}.wc-a:after,.wc-n:after,.ds-a1:after,.ds-a2:after,.ds-n1:after,.ds-n2:after,.cs-a:after,.cs-n:after{content:"";position:absolute;left:100%;top:50%;width:19px;border-top:1px solid #aebac2}.wc-a:after,.wc-n:after{width:36px}.ds-a1:before,.ds-n1:before{content:"";position:absolute;left:calc(100% + 18px);top:50%;height:116px;border-left:1px solid #aebac2}.cs-a:before,.cs-n:before,.bracket-final:before{content:"";position:absolute;right:100%;top:50%;width:18px;border-top:1px solid #aebac2}.cs-a .join,.cs-n .join{display:none}.cs-a:after{height:116px;border-right:1px solid #aebac2}.cs-n:after{height:116px;top:auto;bottom:50%;border-top:0;border-bottom:1px solid #aebac2;border-right:1px solid #aebac2}.bracket-foot{display:flex;justify-content:space-between;gap:15px;margin-top:12px;color:var(--muted);font-size:11px}.legend{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.legend i{width:10px;height:10px;background:#e9f0e9;border:1px solid #cbd9cc;border-radius:2px}.league-note{grid-column:1;align-self:center;font-size:12px;color:var(--muted);padding:12px 8px}.league-note b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--al);margin-bottom:2px}.league-note.nl b{color:var(--nl)}.league-note.al{grid-row:3}.league-note.nl{grid-row:4}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.series-card{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--al);border-radius:10px;padding:19px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px;scroll-margin-top:8px}.series-card.nl{border-top-color:var(--nl)}.series-meta{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted);font-weight:700}.series-label{letter-spacing:.1em;font-size:12px;color:var(--al)}.nl .series-label{color:var(--nl)}.series-card h3{font:700 24px/1.18 Georgia,serif;letter-spacing:-.02em;min-height:2.36em}.team-table{border:1px solid var(--line);border-radius:7px;overflow:hidden}.team-row{display:flex;align-items:center;gap:10px;padding:8px 11px;background:#fff;color:var(--muted)}.team-row+.team-row{border-top:1px solid var(--line)}.team-row.winner{background:#eaf1e9;color:var(--ink);font-weight:750}.team-name{flex:1}.advance{font-size:9px;color:var(--green);letter-spacing:.09em;font-weight:850}.wins{font:750 25px/1 system-ui;font-variant-numeric:tabular-nums;min-width:18px;text-align:right}.winner .wins{color:var(--green)}.result{font-size:12px;font-weight:750;color:var(--green)}.series-art{background:#f6f7f4;border:1px solid var(--line);border-radius:7px;padding:5px;display:grid;place-items:center;overflow:hidden}.series-art img{display:block;width:100%;height:auto;max-height:260px;object-fit:contain}.game-list{margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}.games{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.games a{font-size:12px;font-weight:700;text-decoration:none;background:#f0f2f3;border:1px solid #dce1e3;border-radius:5px;padding:7px 9px}.games a span{font-size:10px;color:#657687}.games a:hover{background:var(--navy);color:white}.games a:hover span{color:white}.footer{background:var(--navy);color:#c6d0d9;padding:22px 0;font-size:12px}.footer .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.footer a{text-decoration:none;color:var(--gold)}@media(max-width:780px){.container{width:calc(100% - 28px)}.intro{padding:25px 0 18px}.season-mark{display:none}.hero{grid-template-columns:1fr}.hero-main{padding:22px 19px}.hero-side{border-left:0;border-top:1px solid #ffffff22;padding:18px 19px}.hero-side .series-art img{max-height:190px}.metrics{grid-template-columns:repeat(2,1fr)}.metric{padding:13px}.metric:nth-child(3){border-left:0}.metric:nth-child(n+3){border-top:1px solid var(--line)}.cards{grid-template-columns:1fr}.series-card h3{min-height:0}.section-heading{align-items:start;flex-direction:column;gap:5px}.section-heading p{text-align:left}.bracket-panel{padding:13px}.bracket-foot{flex-direction:column;gap:5px}.archive{display:none}.nav a{font-size:12px;padding:8px 10px}.hero .team-logo{width:65px;height:65px}.finalist h3{font-size:19px}.metric strong{font-size:27px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.nav-wrap,.footer a{display:none}.hero,.footer{print-color-adjust:exact}.series-card{break-inside:avoid}.bracket-scroll{overflow:visible}.bracket{min-width:0;gap:12px 18px}.container{width:100%}}
+</style></head>
+<body id="top"><header class="masthead"><div class="container mast-inner"><div class="brand"><div class="monogram" aria-hidden="true">CBL</div><div><div class="brand-name">Continental Baseball League</div><div class="brand-sub">Historical archive · Postseason</div></div></div><span class="archive">2026 season</span></div></header>
+<div class="container intro"><div><div class="eyebrow">The road to the World Series</div><h1>2026 CBL Playoffs</h1><p>Follow every series, from the Wild Card round to the CBL crown.</p></div><div class="season-mark">October baseball. CBL style.</div></div>
+<div class="nav-wrap"><nav class="container nav" aria-label="Playoff sections"><a href="#world-series">World Series</a><a href="#bracket">Playoff bracket</a><a href="#championship">Championship Series</a><a href="#division">Division Series</a><a href="#wild-card">Wild Card Series</a></nav></div>
+<main class="container">
+<!-- WORLD SERIES: Update headline, series wins, status, and box-score links as results arrive. -->
+<section class="hero" id="world-series" aria-labelledby="ws-heading"><div class="hero-main"><div class="hero-top"><span class="eyebrow">2026 World Series</span><span class="pending">Results pending</span></div><h2 id="ws-heading">Tigers and Cubs meet for the CBL crown!</h2><div class="matchup"><div class="finalist"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">DET</span><img src="Detroit.png" alt="" onerror="this.hidden=true"></span><h3>Detroit Tigers</h3><p>American League champion</p></div><div class="vs-block"><strong>– : –</strong>vs.</div><div class="finalist"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">CHC</span><img src="ChicagoCubs.png" alt="" onerror="this.hidden=true"></span><h3>Chicago Cubs</h3><p>National League champion</p></div></div><p class="hero-note"><b>Box scores:</b> Results and box scores pending.</p></div><div class="hero-side"><div class="series-art "><img src="2026WS.png" alt="2026 World Series graphic" onerror="this.parentElement.hidden=true"></div><div class="path-head">Road to the World Series</div><div class="path-row"><div><strong>Detroit · 8 wins</strong><a href="#alds-bos-det">ALDS: Boston 4–3</a><a href="#alcs">ALCS: Oakland 4–2</a></div><div><strong>Chicago · 8 wins</strong><a href="#nlds-atl-chc">NLDS: Atlanta 4–1</a><a href="#nlcs">NLCS: LA Dodgers 4–3</a></div></div></div></section>
+<!-- Summary counts reflect the completed rounds in this edition. -->
+<div class="metrics" aria-label="Postseason statistics"><div class="metric"><strong>10</strong><span>Playoff teams</span></div><div class="metric"><strong>8</strong><span>Completed series</span></div><div class="metric"><strong>44</strong><span>Games played</span></div><div class="metric"><strong>3</strong><span>Game 7s</span></div></div>
+<section id="bracket" aria-labelledby="bracket-heading"><div class="section-heading"><h2 id="bracket-heading">The playoff bracket</h2><p>Select any matchup to jump to its recap and box scores.</p></div><div class="bracket-panel"><div class="bracket-scroll" tabindex="0" role="region" aria-label="Playoff bracket; scroll horizontally on smaller screens"><div class="bracket"><div class="colhead" style="grid-column:1;grid-row:1">Wild Card</div><div class="colhead" style="grid-column:2;grid-row:1">Division Series</div><div class="colhead" style="grid-column:3;grid-row:1">Championship Series</div><div class="colhead" style="grid-column:4;grid-row:1">World Series</div>
+<a class="match wc-a al" href="#alwc" aria-label="ALWC, Betts powers Red Sox to a Yankee sweep! View series"><span class="match-label">ALWC <span>FINAL</span></span><span class="match-team won"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">BOS</span><img src="Boston.png" alt="" onerror="this.hidden=true"></span><span>Boston</span><b>3</b></span><span class="match-team "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">NYY</span><img src="NYYankees.png" alt="" onerror="this.hidden=true"></span><span>NY Yankees</span><b>0</b></span></a><a class="match ds-a1 al" href="#alds-bos-det" aria-label="ALDS, Tigers blank Boston in Game 7! View series"><span class="match-label">ALDS <span>FINAL</span></span><span class="match-team "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">BOS</span><img src="Boston.png" alt="" onerror="this.hidden=true"></span><span>Boston</span><b>3</b></span><span class="match-team won"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">DET</span><img src="Detroit.png" alt="" onerror="this.hidden=true"></span><span>Detroit</span><b>4</b></span></a><a class="match ds-a2 al" href="#alds-oak-tor" aria-label="ALDS, A’s rally from 3–0 down to stun Toronto! View series"><span class="match-label">ALDS <span>FINAL</span></span><span class="match-team won"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">OAK</span><img src="Oakland.png" alt="" onerror="this.hidden=true"></span><span>Oakland</span><b>4</b></span><span class="match-team "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">TOR</span><img src="Toronto.png" alt="" onerror="this.hidden=true"></span><span>Toronto</span><b>3</b></span></a><a class="match cs-a al" href="#alcs" aria-label="ALCS, Carpenter powers Tigers to the pennant in six! View series"><span class="match-label">ALCS <span>FINAL</span></span><span class="match-team "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">OAK</span><img src="Oakland.png" alt="" onerror="this.hidden=true"></span><span>Oakland</span><b>2</b></span><span class="match-team won"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">DET</span><img src="Detroit.png" alt="" onerror="this.hidden=true"></span><span>Detroit</span><b>4</b></span></a>
+<div class="league-note al"><b>American League</b>Two division series feed the ALCS.</div>
+<a class="match wc-n nl" href="#nlwc" aria-label="NLWC, Rojas drives in four to send Mets through! View series"><span class="match-label">NLWC <span>FINAL</span></span><span class="match-team won"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">NYM</span><img src="NYMets.png" alt="" onerror="this.hidden=true"></span><span>NY Mets</span><b>3</b></span><span class="match-team "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">SF</span><img src="SanFrancisco.png" alt="" onerror="this.hidden=true"></span><span>San Francisco</span><b>1</b></span></a><a class="match ds-n1 nl" href="#nlds-atl-chc" aria-label="NLDS, Palencia saves three as Cubs advance in five! View series"><span class="match-label">NLDS <span>FINAL</span></span><span class="match-team "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">ATL</span><img src="Atlanta.png" alt="" onerror="this.hidden=true"></span><span>Atlanta</span><b>1</b></span><span class="match-team won"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">CHC</span><img src="ChicagoCubs.png" alt="" onerror="this.hidden=true"></span><span>Chicago Cubs</span><b>4</b></span></a><a class="match ds-n2 nl" href="#nlds-nym-lad" aria-label="NLDS, Dodgers take three straight at Citi Field! View series"><span class="match-label">NLDS <span>FINAL</span></span><span class="match-team "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">NYM</span><img src="NYMets.png" alt="" onerror="this.hidden=true"></span><span>NY Mets</span><b>1</b></span><span class="match-team won"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">LAD</span><img src="LADodgers.png" alt="" onerror="this.hidden=true"></span><span>LA Dodgers</span><b>4</b></span></a><a class="match cs-n nl" href="#nlcs" aria-label="NLCS, Hoerner’s 11th-inning blast wins Game 7! View series"><span class="match-label">NLCS <span>FINAL</span></span><span class="match-team won"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">CHC</span><img src="ChicagoCubs.png" alt="" onerror="this.hidden=true"></span><span>Chicago Cubs</span><b>4</b></span><span class="match-team "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">LAD</span><img src="LADodgers.png" alt="" onerror="this.hidden=true"></span><span>LA Dodgers</span><b>3</b></span></a>
+<div class="league-note nl"><b>National League</b>Two division series feed the NLCS.</div>
+<a class="match bracket-final" href="#world-series"><span class="match-label">CBL CROWN</span><span class="match-team"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">DET</span><img src="Detroit.png" alt="" onerror="this.hidden=true"></span><span>Detroit</span><b>–</b></span><span class="match-team"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">CHC</span><img src="ChicagoCubs.png" alt="" onerror="this.hidden=true"></span><span>Chicago Cubs</span><b>–</b></span><div class="final-note">Results pending</div></a></div></div><div class="bracket-foot"><span class="legend"><i></i> Series winner / advanced <span>·</span> Blue: AL <span>·</span> Red: NL</span><span>Numbers represent series wins, not individual game scores.</span></div></div></section>
+<!-- SERIES RECAPS: all original headlines, series results, graphics and box-score URLs retained. -->
+<section id="championship"><div class="section-heading"><h2>Championship Series</h2><p>The battle for the pennants</p></div><div class="cards"><article class="series-card al" id="alcs">
+    <div class="series-meta"><span class="series-label">ALCS</span><span>Final · 6 games</span></div>
+    <h3>Carpenter powers Tigers to the pennant in six!</h3>
+    <div class="team-table"><div class="team-row "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">OAK</span><img src="Oakland.png" alt="" onerror="this.hidden=true"></span><span class="team-name">Oakland Athletics</span><strong class="wins">2</strong></div><div class="team-row winner"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">DET</span><img src="Detroit.png" alt="" onerror="this.hidden=true"></span><span class="team-name">Detroit Tigers</span><span class=advance>ADV</span><strong class="wins">4</strong></div></div>
+    <p class="result">Detroit Tigers win series 4–2</p>
+    <div class="series-art "><img src="2026ALCS.png" alt="ALCS series graphic" onerror="this.parentElement.hidden=true"></div>
+    <div class="game-list"><span class="eyebrow">Box scores</span><div class="games"><a href="2026ALCSG1OAAatDEA.txt" aria-label="ALCS: Oakland Athletics vs Detroit Tigers, Game 1">Game 1 <span aria-hidden="true">↗</span></a><a href="2026ALCSG2OAAatDEA.txt" aria-label="ALCS: Oakland Athletics vs Detroit Tigers, Game 2">Game 2 <span aria-hidden="true">↗</span></a><a href="2026ALCSG3DEAatOAA.txt" aria-label="ALCS: Oakland Athletics vs Detroit Tigers, Game 3">Game 3 <span aria-hidden="true">↗</span></a><a href="2026ALCSG4DEAatOAA.txt" aria-label="ALCS: Oakland Athletics vs Detroit Tigers, Game 4">Game 4 <span aria-hidden="true">↗</span></a><a href="2026ALCSG5DEAatOAA.txt" aria-label="ALCS: Oakland Athletics vs Detroit Tigers, Game 5">Game 5 <span aria-hidden="true">↗</span></a><a href="2026ALCSG6OAAatDEA.txt" aria-label="ALCS: Oakland Athletics vs Detroit Tigers, Game 6">Game 6 <span aria-hidden="true">↗</span></a></div></div>
+    </article><article class="series-card nl" id="nlcs">
+    <div class="series-meta"><span class="series-label">NLCS</span><span>Final · 7 games</span></div>
+    <h3>Hoerner’s 11th-inning blast wins Game 7!</h3>
+    <div class="team-table"><div class="team-row winner"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">CHC</span><img src="ChicagoCubs.png" alt="" onerror="this.hidden=true"></span><span class="team-name">Chicago Cubs</span><span class=advance>ADV</span><strong class="wins">4</strong></div><div class="team-row "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">LAD</span><img src="LADodgers.png" alt="" onerror="this.hidden=true"></span><span class="team-name">Los Angeles Dodgers</span><strong class="wins">3</strong></div></div>
+    <p class="result">Chicago Cubs win series 4–3</p>
+    <div class="series-art "><img src="2026NLCS.png" alt="NLCS series graphic" onerror="this.parentElement.hidden=true"></div>
+    <div class="game-list"><span class="eyebrow">Box scores</span><div class="games"><a href="2026NLCSG1CHNatLAN.txt" aria-label="NLCS: Chicago Cubs vs Los Angeles Dodgers, Game 1">Game 1 <span aria-hidden="true">↗</span></a><a href="2026NLCSG2CHNatLAN.txt" aria-label="NLCS: Chicago Cubs vs Los Angeles Dodgers, Game 2">Game 2 <span aria-hidden="true">↗</span></a><a href="2026NLCSG3LANatCHN.txt" aria-label="NLCS: Chicago Cubs vs Los Angeles Dodgers, Game 3">Game 3 <span aria-hidden="true">↗</span></a><a href="2026NLCSG4LANatCHN.txt" aria-label="NLCS: Chicago Cubs vs Los Angeles Dodgers, Game 4">Game 4 <span aria-hidden="true">↗</span></a><a href="2026NLCSG5LANatCHN.txt" aria-label="NLCS: Chicago Cubs vs Los Angeles Dodgers, Game 5">Game 5 <span aria-hidden="true">↗</span></a><a href="2026NLCSG6CHNatLAN.txt" aria-label="NLCS: Chicago Cubs vs Los Angeles Dodgers, Game 6">Game 6 <span aria-hidden="true">↗</span></a><a href="2026NLCSG7CHNatLAN.txt" aria-label="NLCS: Chicago Cubs vs Los Angeles Dodgers, Game 7">Game 7 <span aria-hidden="true">↗</span></a></div></div>
+    </article></div></section>
+<section id="division"><div class="section-heading"><h2>Division Series</h2><p>Four matchups · two leagues</p></div><div class="cards"><article class="series-card al" id="alds-bos-det">
+    <div class="series-meta"><span class="series-label">ALDS</span><span>Final · 7 games</span></div>
+    <h3>Tigers blank Boston in Game 7!</h3>
+    <div class="team-table"><div class="team-row "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">BOS</span><img src="Boston.png" alt="" onerror="this.hidden=true"></span><span class="team-name">Boston Red Sox</span><strong class="wins">3</strong></div><div class="team-row winner"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">DET</span><img src="Detroit.png" alt="" onerror="this.hidden=true"></span><span class="team-name">Detroit Tigers</span><span class=advance>ADV</span><strong class="wins">4</strong></div></div>
+    <p class="result">Detroit Tigers win series 4–3</p>
+    <div class="series-art "><img src="2026ALDS.png" alt="ALDS series graphic" onerror="this.parentElement.hidden=true"></div>
+    <div class="game-list"><span class="eyebrow">Box scores</span><div class="games"><a href="2026ALDSG1BOAatDEA.txt" aria-label="ALDS: Boston Red Sox vs Detroit Tigers, Game 1">Game 1 <span aria-hidden="true">↗</span></a><a href="2026ALDSG2BOAatDEA.txt" aria-label="ALDS: Boston Red Sox vs Detroit Tigers, Game 2">Game 2 <span aria-hidden="true">↗</span></a><a href="2026ALDSG3DEAatBOA.txt" aria-label="ALDS: Boston Red Sox vs Detroit Tigers, Game 3">Game 3 <span aria-hidden="true">↗</span></a><a href="2026ALDSG4DEAatBOA.txt" aria-label="ALDS: Boston Red Sox vs Detroit Tigers, Game 4">Game 4 <span aria-hidden="true">↗</span></a><a href="2026ALDSG5DEAatBOA.txt" aria-label="ALDS: Boston Red Sox vs Detroit Tigers, Game 5">Game 5 <span aria-hidden="true">↗</span></a><a href="2026ALDSG6BOAatDEA.txt" aria-label="ALDS: Boston Red Sox vs Detroit Tigers, Game 6">Game 6 <span aria-hidden="true">↗</span></a><a href="2026ALDSG7BOAatDEA.txt" aria-label="ALDS: Boston Red Sox vs Detroit Tigers, Game 7">Game 7 <span aria-hidden="true">↗</span></a></div></div>
+    </article><article class="series-card al" id="alds-oak-tor">
+    <div class="series-meta"><span class="series-label">ALDS</span><span>Final · 7 games</span></div>
+    <h3>A’s rally from 3–0 down to stun Toronto!</h3>
+    <div class="team-table"><div class="team-row winner"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">OAK</span><img src="Oakland.png" alt="" onerror="this.hidden=true"></span><span class="team-name">Oakland Athletics</span><span class=advance>ADV</span><strong class="wins">4</strong></div><div class="team-row "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">TOR</span><img src="Toronto.png" alt="" onerror="this.hidden=true"></span><span class="team-name">Toronto Blue Jays</span><strong class="wins">3</strong></div></div>
+    <p class="result">Oakland Athletics win series 4–3</p>
+    <div class="series-art "><img src="2026ALDS.png" alt="ALDS series graphic" onerror="this.parentElement.hidden=true"></div>
+    <div class="game-list"><span class="eyebrow">Box scores</span><div class="games"><a href="2026ALDSG1OAAatTOA.txt" aria-label="ALDS: Oakland Athletics vs Toronto Blue Jays, Game 1">Game 1 <span aria-hidden="true">↗</span></a><a href="2026ALDSG2OAAatTOA.txt" aria-label="ALDS: Oakland Athletics vs Toronto Blue Jays, Game 2">Game 2 <span aria-hidden="true">↗</span></a><a href="2026ALDSG3TOAatOAA.txt" aria-label="ALDS: Oakland Athletics vs Toronto Blue Jays, Game 3">Game 3 <span aria-hidden="true">↗</span></a><a href="2026ALDSG4TOAatOAA.txt" aria-label="ALDS: Oakland Athletics vs Toronto Blue Jays, Game 4">Game 4 <span aria-hidden="true">↗</span></a><a href="2026ALDSG5TOAatOAA.txt" aria-label="ALDS: Oakland Athletics vs Toronto Blue Jays, Game 5">Game 5 <span aria-hidden="true">↗</span></a><a href="2026ALDSG6OAAatTOA.txt" aria-label="ALDS: Oakland Athletics vs Toronto Blue Jays, Game 6">Game 6 <span aria-hidden="true">↗</span></a><a href="2026ALDSG7OAAatTOA.txt" aria-label="ALDS: Oakland Athletics vs Toronto Blue Jays, Game 7">Game 7 <span aria-hidden="true">↗</span></a></div></div>
+    </article><article class="series-card nl" id="nlds-atl-chc">
+    <div class="series-meta"><span class="series-label">NLDS</span><span>Final · 5 games</span></div>
+    <h3>Palencia saves three as Cubs advance in five!</h3>
+    <div class="team-table"><div class="team-row "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">ATL</span><img src="Atlanta.png" alt="" onerror="this.hidden=true"></span><span class="team-name">Atlanta Braves</span><strong class="wins">1</strong></div><div class="team-row winner"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">CHC</span><img src="ChicagoCubs.png" alt="" onerror="this.hidden=true"></span><span class="team-name">Chicago Cubs</span><span class=advance>ADV</span><strong class="wins">4</strong></div></div>
+    <p class="result">Chicago Cubs win series 4–1</p>
+    <div class="series-art "><img src="2026NLDS.png" alt="NLDS series graphic" onerror="this.parentElement.hidden=true"></div>
+    <div class="game-list"><span class="eyebrow">Box scores</span><div class="games"><a href="2026NLDSG1ATNatCHN.txt" aria-label="NLDS: Atlanta Braves vs Chicago Cubs, Game 1">Game 1 <span aria-hidden="true">↗</span></a><a href="2026NLDSG2ATNatCHN.txt" aria-label="NLDS: Atlanta Braves vs Chicago Cubs, Game 2">Game 2 <span aria-hidden="true">↗</span></a><a href="2026NLDSG3CHNatATN.txt" aria-label="NLDS: Atlanta Braves vs Chicago Cubs, Game 3">Game 3 <span aria-hidden="true">↗</span></a><a href="2026NLDSG4CHNatATN.txt" aria-label="NLDS: Atlanta Braves vs Chicago Cubs, Game 4">Game 4 <span aria-hidden="true">↗</span></a><a href="2026NLDSG5CHNatATN.txt" aria-label="NLDS: Atlanta Braves vs Chicago Cubs, Game 5">Game 5 <span aria-hidden="true">↗</span></a></div></div>
+    </article><article class="series-card nl" id="nlds-nym-lad">
+    <div class="series-meta"><span class="series-label">NLDS</span><span>Final · 5 games</span></div>
+    <h3>Dodgers take three straight at Citi Field!</h3>
+    <div class="team-table"><div class="team-row "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">NYM</span><img src="NYMets.png" alt="" onerror="this.hidden=true"></span><span class="team-name">New York Mets</span><strong class="wins">1</strong></div><div class="team-row winner"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">LAD</span><img src="LADodgers.png" alt="" onerror="this.hidden=true"></span><span class="team-name">Los Angeles Dodgers</span><span class=advance>ADV</span><strong class="wins">4</strong></div></div>
+    <p class="result">Los Angeles Dodgers win series 4–1</p>
+    <div class="series-art "><img src="2026NLDS.png" alt="NLDS series graphic" onerror="this.parentElement.hidden=true"></div>
+    <div class="game-list"><span class="eyebrow">Box scores</span><div class="games"><a href="2026NLDSG1NYNatLAN.txt" aria-label="NLDS: New York Mets vs Los Angeles Dodgers, Game 1">Game 1 <span aria-hidden="true">↗</span></a><a href="2026NLDSG2NYNatLAN.txt" aria-label="NLDS: New York Mets vs Los Angeles Dodgers, Game 2">Game 2 <span aria-hidden="true">↗</span></a><a href="2026NLDSG3LANatNYN.txt" aria-label="NLDS: New York Mets vs Los Angeles Dodgers, Game 3">Game 3 <span aria-hidden="true">↗</span></a><a href="2026NLDSG4LANatNYN.txt" aria-label="NLDS: New York Mets vs Los Angeles Dodgers, Game 4">Game 4 <span aria-hidden="true">↗</span></a><a href="2026NLDSG5LANatNYN.txt" aria-label="NLDS: New York Mets vs Los Angeles Dodgers, Game 5">Game 5 <span aria-hidden="true">↗</span></a></div></div>
+    </article></div></section>
+<section id="wild-card"><div class="section-heading"><h2>Wild Card Series</h2><p>The opening round</p></div><div class="cards"><article class="series-card al" id="alwc">
+    <div class="series-meta"><span class="series-label">ALWC</span><span>Final · 3 games</span></div>
+    <h3>Betts powers Red Sox to a Yankee sweep!</h3>
+    <div class="team-table"><div class="team-row winner"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">BOS</span><img src="Boston.png" alt="" onerror="this.hidden=true"></span><span class="team-name">Boston Red Sox</span><span class=advance>ADV</span><strong class="wins">3</strong></div><div class="team-row "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">NYY</span><img src="NYYankees.png" alt="" onerror="this.hidden=true"></span><span class="team-name">New York Yankees</span><strong class="wins">0</strong></div></div>
+    <p class="result">Boston Red Sox win series 3–0</p>
+    <div class="series-art "><img src="2026ALWildCard.png" alt="ALWC series graphic" onerror="this.parentElement.hidden=true"></div>
+    <div class="game-list"><span class="eyebrow">Box scores</span><div class="games"><a href="2026ALWCG1BOAatNYA.txt" aria-label="ALWC: Boston Red Sox vs New York Yankees, Game 1">Game 1 <span aria-hidden="true">↗</span></a><a href="2026ALWCG2BOAatNYA.txt" aria-label="ALWC: Boston Red Sox vs New York Yankees, Game 2">Game 2 <span aria-hidden="true">↗</span></a><a href="2026ALWCG3NYAatBOA.txt" aria-label="ALWC: Boston Red Sox vs New York Yankees, Game 3">Game 3 <span aria-hidden="true">↗</span></a></div></div>
+    </article><article class="series-card nl" id="nlwc">
+    <div class="series-meta"><span class="series-label">NLWC</span><span>Final · 4 games</span></div>
+    <h3>Rojas drives in four to send Mets through!</h3>
+    <div class="team-table"><div class="team-row winner"><span class="team-logo "><span class="logo-fallback" aria-hidden="true">NYM</span><img src="NYMets.png" alt="" onerror="this.hidden=true"></span><span class="team-name">New York Mets</span><span class=advance>ADV</span><strong class="wins">3</strong></div><div class="team-row "><span class="team-logo "><span class="logo-fallback" aria-hidden="true">SF</span><img src="SanFrancisco.png" alt="" onerror="this.hidden=true"></span><span class="team-name">San Francisco Giants</span><strong class="wins">1</strong></div></div>
+    <p class="result">New York Mets win series 3–1</p>
+    <div class="series-art "><img src="2026NLWildCard.png" alt="NLWC series graphic" onerror="this.parentElement.hidden=true"></div>
+    <div class="game-list"><span class="eyebrow">Box scores</span><div class="games"><a href="2026NLWCG1NYNatSFN.txt" aria-label="NLWC: New York Mets vs San Francisco Giants, Game 1">Game 1 <span aria-hidden="true">↗</span></a><a href="2026NLWCG2NYNatSFN.txt" aria-label="NLWC: New York Mets vs San Francisco Giants, Game 2">Game 2 <span aria-hidden="true">↗</span></a><a href="2026NLWCG3SFNatNYN.txt" aria-label="NLWC: New York Mets vs San Francisco Giants, Game 3">Game 3 <span aria-hidden="true">↗</span></a><a href="2026NLWCG4SFNatNYN.txt" aria-label="NLWC: New York Mets vs San Francisco Giants, Game 4">Game 4 <span aria-hidden="true">↗</span></a></div></div>
+    </article></div></section>
+</main><footer class="footer"><div class="container"><span>Continental Baseball League · Historical Archive · 2026 Postseason</span><a href="#top">Back to top ↑</a></div></footer></body></html>
