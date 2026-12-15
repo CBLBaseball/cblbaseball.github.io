@@ -5,6 +5,25 @@
     "phase": "",
     "teams": [
       {
+        "name": "Braves",
+        "items": [
+          "NYN DP (1st)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Nasim Nunez"
+        ]
+      }
+    ]
+  },
+  {
+    "leftDate": "12/15/2026",
+    "rightDate": "",
+    "phase": "",
+    "teams": [
+      {
         "name": "Royals",
         "items": [
           "Eury Pérez",
