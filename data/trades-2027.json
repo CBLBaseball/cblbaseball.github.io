@@ -1,5 +1,27 @@
 [
   {
+    "leftDate": "12/15/2026",
+    "rightDate": "",
+    "phase": "",
+    "teams": [
+      {
+        "name": "Royals",
+        "items": [
+          "Eury Pérez",
+          "WAN DP (5th)"
+        ]
+      },
+      {
+        "name": "Nationals",
+        "items": [
+          "Connelly Early",
+          "KCA DP (1st)",
+          "KCA DP (2nd)"
+        ]
+      }
+    ]
+  },
+  {
     "leftDate": "12/11/2026",
     "rightDate": "",
     "phase": "Three-team trade",
