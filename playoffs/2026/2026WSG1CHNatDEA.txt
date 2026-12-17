@@ -1,0 +1,128 @@
+[1]BOXSCORE: 2026 Chicago (NL) Cubs At 2026 Detroit Tigers            10/26/2025
+Updated W/L Records: Chicago (NL)(8-5) Detroit(9-5)
+
+[1]  Cubs               AB  R  H RBI AVG     Tigers             AB  R  H RBI AVG
+  P.Crow-Armstrong CF 4  1  1  0 .154     C.Raleigh C         4  2  2  2 .182  
+  P.Goldschmidt 1B    4  0  0  0 .143     S.Torkelson 1B      4  0  2  0 .346  
+  N.Hoerner 2B        5  1  3  2 .345     W.Perez RF          3  1  1  1 .316  
+  S.Suzuki RF         3  0  1  0 .222     M.Trout DH          4  1  2  2 .167  
+  K.Schwarber DH      4  0  0  0 .222     T.Grisham CF        4  1  1  0 .192  
+  I.Happ LF           3  0  1  0 .214     G.Arias SS          3  0  0  0 .138  
+  Y.Diaz C            4  0  0  0 .217     L.Rengifo 2B        4  0  1  1 .219  
+  M.Dubon SS          4  0  1  0 .207     J.Baez 3B           3  0  1  0 .233  
+  E.Duran 3B          4  0  1  0 .350   A-R.Greene PH,LF      1  0  1  0 .238  
+                                          W.Castro LF         3  1  1  0 .444  
+                                        B-C.Keith PH          1  0  0  0 .304  
+                                        C-B.Williamson 3B     0  0  0  0 .235  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      35  2  8  2                 Totals      34  6 12  6
+
+A-Pinch Hit For Baez In 8th Inning
+B-Pinch Hit For Castro In 8th Inning
+C-Subbed Defensively (3B) For Keith In 9th Inning
+
+Cubs............ 0 0 1  0 0 0  1 0 0  -  2  8  0
+Tigers.......... 1 0 0  0 0 0  0 5    -  6 12  0
+
+[1]Cubs (8-5)               IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+M.Boyd LOSS(3-1)             7       8   4   4   0   8   1   2.25  A1 D2
+T.Beck                       1       4   2   2   0   1   1  10.13  D3
+[1]Totals                    8      12   6   6   0   9   2
+
+[1]Tigers (9-5)             IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+T.Skubal WIN(2-2)            8       7   2   2   4  16   1   2.54  A1 E1
+R.Henriquez                  1       1   0   0   0   1   0   0.00  E2
+[1]Totals                    9       8   2   2   4  17   1
+
+ATTENDANCE- 38,530 DATE- Sunday, October 26th 2025 TIME- Night 
+UMPIRES- Cory Blaser, Manny Gonzalez, Nestor Ceja, Todd Tichenor
+T- 2:57
+LEFT ON BASE- Cubs:12  Tigers: 6
+DOUBLE PLAYS- Cubs: 0  Tigers: 0
+DOUBLES- P.Crow-Armstrong(3rd), N.Hoerner(4th)
+HOME RUNS- N.Hoerner(2nd), C.Raleigh(4th), M.Trout(2nd)
+RBIs- N.Hoerner-2(6th), C.Raleigh-2(7th), W.Perez(2nd), M.Trout-2(5th),
+      L.Rengifo(4th)
+STOLEN BASES- P.Crow-Armstrong(4th)
+SACRIFICE HITS- G.Arias
+SACRIFICE FLIES- W.Perez
+WALKS- S.Suzuki-2, K.Schwarber, I.Happ
+HIT BY PITCH- P.Crow-Armstrong, P.Goldschmidt
+STRIKE OUTS- P.Crow-Armstrong-2, P.Goldschmidt-3, N.Hoerner, K.Schwarber-2,
+             I.Happ-2, Y.Diaz-3, M.Dubon, E.Duran-3, C.Raleigh, S.Torkelson,
+             M.Trout, G.Arias-3, L.Rengifo, W.Castro, C.Keith
+2-out RBI- L.Rengifo
+RLISP 2-out- K.Schwarber-2, I.Happ, T.Grisham, Y.Diaz-2, P.Crow-Armstrong,
+             C.Keith
+TEAM RISP- Cubs: 1 for 12  Tigers: 1 for 3
+
+Tarik Skubal reeled off a total of 16 strikeouts as the Detroit Tigers beat
+the Chicago (NL) Cubs by a score of 6 to 2.
+
+Skubal(2-2) looked very much in control throughout the night.  He didn't give
+up much, just 7 hits and 4 walks in 8 innings.  For the game Detroit out-hit
+Chicago (NL) 12 to 8.  
+
+Matt Boyd(3-1) took the loss.  Brian Comfort was asked about the performance
+of Skubal, 'He had his good stuff out there tonight.  The fans really get
+into it when the strikeouts start mounting up - and that seems to give him
+even more adrenalin.'
+[2]
+[1]SCORESHEET: 2026 Chicago (NL) Cubs at 2026 Detroit Tigers
+P.Crow-A-A1  A1:HBP     *3*:Do     C1:K       D1:K       E1:F/7
+                                                         
+                                                         
+P.Goldsc-A1  A2:SB>12   B2:K       *5*:HBP    *7*:K      *9*:K
+             G/53                                        
+                                                         
+N.Hoerne-A1  A3:G/3>23  B3:Si>2#   C3:K       D3:HR>b#   E3:Do
+                                                         
+                                                         
+S.Suzuki-A1  A4:W>b1    B4:W>12 b  C4:Si>12   D4:G/43    E4:L/6
+                        1                                
+                                                         
+K.Schwar-A1  A5:K       B5:K       C5:W>23 1  D5:G/31    E5:F/7
+                                   2 b1                  
+                                                         
+I.Happ-A1    *2*:W>b1   B6:K       C6:K       *8*:Si
+                                              
+                                              
+Y.Diaz-A1    A7:K       *4*:G/43   C7:K       D7:K
+                                              
+                                              
+M.Dubon-A1   A8:F/9     B8:Si      *6*:F/9    D8:K
+                                              
+                                              
+E.Duran-A1   A9:K       B9:K       C9:K       D9:Si>12
+                                              
+                                              
+
+C.Raleig-A1  A1:Si      *3*:F/8    C1:K       D1:HR>1#
+                                              b#
+                                              
+S.Torkel-A1  A2:Si>13   B2:K       C2:F/9     D2:Si
+                                              
+                                              
+W.Perez-A1   A3:SF/7>3  B3:Si      *6*:G/63   D3:Force/
+             #                                36>1o b1
+                                              
+M.Trout-A1   A4:K       B4:Si>12   C4:G/43    D4:HR>1#
+                                              b#
+                                              
+T.Grisha-A1  A5:F/8     B5:F/9     C5:P/3     D5:Si
+                                              
+                                              
+G.Arias-A1   *2*:K      *4*:K      *7*:K      D6:Sac/34
+                                              >12
+                                              
+L.Rengif-A1  A7:K       B7:G/63    C7:L/6     D7:Si>2#
+                                              
+                                              
+J.Baez-A1    A8:Si      B8:G/13    C8:F/9     D8:Si>13
+R.Greene-D8                                   
+                                              
+W.Castro-A1  A9:K       *5*:G/43   *8*:Si     D9:K
+C.Keith-D9                                    
+B.Willia-E1                                   
+
+

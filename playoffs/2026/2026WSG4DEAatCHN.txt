@@ -1,0 +1,143 @@
+[1]BOXSCORE: 2026 Detroit Tigers At 2026 Chicago (NL) Cubs            10/30/2025
+Updated W/L Records: Detroit(10-7) Chicago (NL)(10-6)
+
+[1]  Tigers             AB  R  H RBI AVG     Cubs               AB  R  H RBI AVG
+  C.Raleigh C         4  1  1  1 .197     N.Hoerner 2B        4  1  2  0 .369  
+  S.Torkelson 1B      5  1  1  1 .323     P.Crow-Armstrong CF 4  0  0  1 .159  
+  W.Perez RF          4  0  2  0 .296     P.Goldschmidt 1B    4  0  1  0 .180  
+D-K.Carpenter PH,RF   1  1  1  0 .286     K.Schwarber DH      4  1  1  1 .218  
+  M.Trout DH          5  1  1  0 .167     S.Suzuki RF         4  0  0  0 .193  
+  T.Grisham CF        4  2  2  0 .217     I.Happ LF           3  0  1  0 .231  
+  G.Arias 2B          3  0  0  0 .118     Y.Diaz C            4  0  1  0 .237  
+A-L.Rengifo PH,2B     2  1  1  1 .225     M.Dubon SS          3  0  0  0 .200  
+  B.Williamson 3B     3  1  1  1 .227     R.Urias 3B          3  0  0  0 .200  
+C-C.Keith PH,3B       2  1  1  2 .250                                          
+  W.Castro LF         2  1  1  3 .440                                          
+B-R.Greene LF         2  1  1  2 .250                                          
+  J.Baez SS           3  0  1  0 .250                                          
+E-T.Skubal PH         1  0  0  0 .000                                          
+F-A.Monasterio SS     0  0  0  0 .300                                          
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      41 11 14 11                 Totals      33  2  6  2
+
+A-Pinch Hit For Arias In 7th Inning
+B-Subbed Defensively (LF) For Castro In 7th Inning
+C-Pinch Hit For Williamson In 8th Inning
+D-Pinch Hit For Perez In 9th Inning
+E-Pinch Hit For Baez In 9th Inning
+F-Subbed Defensively (SS) For Skubal In 9th Inning
+
+Tigers.......... 0 0 0  4 0 0  2 0 5  - 11 14  0
+Cubs............ 0 0 0  1 0 0  0 0 1  -  2  6  0
+
+[1]Tigers (10-7)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+T.Mahle WIN(1-1)             5 1/3   3   1   1   0   5   0   6.16  A1 C1
+B.Sousa HOLD(2nd)            1 1/3   0   0   0   1   0   0   0.00  C2 C6
+T.Melton                     1       1   0   0   0   1   0   0.00  C7 D1
+H.Dobbins                    1 1/3   2   1   1   0   3   1  15.43  D2
+[1]Totals                    9       6   2   2   1   9   1
+
+[1]Cubs (10-6)              IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+S.Imanaga LOSS(0-3).         6 1/3   9   6   6   2   8   3   5.92  A1 D4
+J.Assad                      2 2/3   5   5   5   1   3   1   9.00  D5
+[1]Totals                    9      14  11  11   3  11   4
+
+ATTENDANCE- 39,557 DATE- Thursday, October 30th 2025 TIME- Night 
+UMPIRES- Erich Bacchus, Laz Diaz, Tripp Gibson, Mike Estabrook
+T- 2:46
+LEFT ON BASE- Tigers: 7  Cubs: 5
+DOUBLE PLAYS- Tigers: 0  Cubs: 0
+DOUBLES- W.Perez(2nd), K.Carpenter(1st), I.Happ(4th)
+TRIPLES- C.Keith(1st), N.Hoerner(3rd)
+HOME RUNS- C.Raleigh(5th), S.Torkelson(4th), W.Castro(2nd), R.Greene(3rd),
+           K.Schwarber(3rd)
+RBIs- C.Raleigh(8th), S.Torkelson(9th), L.Rengifo(6th), B.Williamson(2nd),
+      C.Keith-2(5th), W.Castro-3(5th), R.Greene-2(4th), P.Crow-Armstrong(5th),
+      K.Schwarber(4th)
+WALKS- C.Raleigh, T.Grisham, J.Baez, I.Happ
+HIT BY PITCH- W.Castro
+STRIKE OUTS- C.Raleigh, S.Torkelson-3, W.Perez, M.Trout-2, T.Grisham-2,
+             G.Arias-2, N.Hoerner, P.Crow-Armstrong, P.Goldschmidt,
+             K.Schwarber-2, S.Suzuki-2, Y.Diaz, M.Dubon
+BALKS- T.Mahle
+WILD PITCHES- B.Sousa, J.Assad
+PASSED BALLS- Y.Diaz
+2-out RBI- B.Williamson, W.Castro-3, L.Rengifo, C.Keith-2, R.Greene-2
+RLISP 2-out- S.Torkelson, S.Suzuki, P.Goldschmidt, L.Rengifo, M.Dubon, Y.Diaz
+TEAM RISP- Tigers: 6 for 12  Cubs: 0 for 6
+WEB GEMS- Bot 7th: Javier Baez robbed Kyle Schwarber of a base hit.
+
+Trent Grisham had 2 base hits as the Detroit Tigers topped the Chicago (NL)
+Cubs by a score of 11 to 2 at Wrigley Field.
+
+Detroit took the lead for good in the 4th inning when they tallied 4 runs on 5
+hits.  The biggest moment was provided by Willi Castro who deflated the mood
+of the partisan fans when he belted a three-run homer.  Chicago (NL) was
+out-hit by Detroit, 14 hits to 6.  
+
+Tyler Mahle(1-1) picked up the victory, allowing 1 run in 5 and 1/3 innings.
+Shota Imanaga(0-3) absorbed the loss.  He allowed 3 homeruns in 6 and 1/3
+innings of work.  
+
+The win by Detroit was very good news as they had been 2-8 of late.  Now their
+seasonal record improves to 10-7.  Chicago (NL) has a record of 10-6 after
+the loss.
+[2]
+[1]SCORESHEET: 2026 Detroit Tigers at 2026 Chicago (NL) Cubs
+C.Raleig-A1  A1:F/7     B1:K       C1:W>12 b  *7*:HR>b#  E1:FO/2
+                                   1                     
+                                                         
+S.Torkel-A1  A2:K       B2:G/43    C2:K       D2:HR>b#   *9*:K
+                                                         
+                                                         
+W.Perez-A1   A3:K       *4*:F/8    *5*:Si     D3:Do      E3:Do
+K.Carpen-E3                                              
+                                                         
+M.Trout-A1   *2*:G/63   B4:Si      C4:K       D4:G/63    E4:K
+                                                         
+                                                         
+T.Grisha-A1  A5:W>b1    B5:Si>12   C5:K       D5:K       E5:Si>23
+                                                         
+                                                         
+G.Arias-A1   A6:F/8     B6:K       C6:K       D6:G/63    E6:Si>3#
+L.Rengif-D6                                              12
+                                                         
+B.Willia-A1  A7:F/9     B7:PB>23   *6*:G/43   *8*:F/8    E7:WP>23
+C.Keith-D7              12 Si>3#                         12 Tr>3#
+                        23                               2#
+W.Castro-A1  *3*:HBP    B8:HR>3#   C8:G/63    D8:G/43    E8:HR>3#
+R.Greene-D7             1# b#                            b#
+                                                         
+J.Baez-A1    A9:Force/  B9:Si      C9:G/43    D9:W>b1    E9:G/53
+T.Skubal-E9  46>1o b1                                    
+A.Monast-F1                                              
+
+N.Hoerne-A1  A1:F/9     *4*:Tr     C1:Si      D1:K
+                                              
+                                              
+P.Crow-A-A1  A2:P/3     B2:G/43>3  C2:WP>12   D2:K
+                        #          P/6        
+                                              
+P.Goldsc-A1  A3:G/31    B3:Si      C3:G/53    *9*:K
+                                              
+                                              
+K.Schwar-A1  *2*:K      B4:K       *7*:G/63   D4:HR>b#
+                                              
+                                              
+S.Suzuki-A1  A5:G/53    B5:Bk>12   C5:L/6     D5:K
+                        K                     
+                                              
+I.Happ-A1    A6:F/9     *5*:L/4    C6:W>b1    D6:Do
+                                              
+                                              
+Y.Diaz-A1    *3*:P/6    B7:K       C7:Si>13   D7:P/2
+                                              
+                                              
+M.Dubon-A1   A8:G/63    B8:K       C8:P/4
+                                   
+                                   
+R.Urias-A1   A9:L/6     *6*:F/9    *8*:G/63
+                                   
+                                   
+
+

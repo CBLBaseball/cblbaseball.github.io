@@ -1,0 +1,127 @@
+[1]BOXSCORE: 2026 Chicago (NL) Cubs At 2026 Detroit Tigers             11/2/2025
+Updated W/L Records: Chicago (NL)(12-6) Detroit(10-9)
+
+[1]  Cubs               AB  R  H RBI AVG     Tigers             AB  R  H RBI AVG
+  P.Crow-Armstrong CF 5  0  1  0 .153     C.Keith 3B          4  1  2  0 .278  
+  N.Hoerner 2B        4  1  0  0 .342     T.Grisham CF        4  0  1  0 .209  
+  K.Schwarber DH      5  2  3  1 .238     C.Raleigh C         4  0  0  0 .176  
+  S.Suzuki RF         5  1  1  1 .215     R.Greene LF         4  1  3  0 .288  
+  P.Goldschmidt 1B    4  1  1  2 .179     K.Carpenter RF      4  0  2  1 .308  
+  I.Happ LF           3  1  1  0 .220     M.Trout DH          4  0  1  0 .164  
+  Y.Diaz C            3  1  2  2 .246     S.Torkelson 1B      3  0  0  0 .319  
+  M.Dubon SS          4  0  1  0 .214     L.Rengifo 2B        4  0  1  1 .227  
+  R.Urias 3B          4  0  0  0 .182     J.Baez SS           3  0  0  0 .214  
+                                        A-W.Perez PH          1  0  0  0 .290  
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      37  7 10  6                 Totals      35  2 10  2
+
+A-Pinch Hit For Baez In 9th Inning
+
+Cubs............ 0 2 0  0 1 0  0 4 0  -  7 10  0
+Tigers.......... 0 0 0  1 1 0  0 0 0  -  2 10  0
+
+[1]Cubs (12-6)              IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+C.Horton                     4 2/3   9   2   2   0   4   0   2.55  A1 C5
+I.Hamilton WIN(1-0)          3 1/3   1   0   0   0   6   0   0.00  C6 D6
+D.Palencia                   1       0   0   0   0   2   0   4.91  D7
+[1]Totals                    9      10   2   2   0  12   0
+
+[1]Tigers (10-9)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+D.Rasmussen LOSS(1-3)        6 2/3   7   3   3   0   3   2   3.71  A1 C9
+B.Sousa                      0 1/3   1   2   2   1   0   0   4.91  D1 D3
+R.Henriquez                  2       2   2   2   1   4   0   1.50  D4
+[1]Totals                    9      10   7   7   2   7   2
+
+ATTENDANCE- 37,436 DATE- Sunday, November 2nd 2025 TIME- Night 
+UMPIRES- Tony Randazzo, Alex Tosi, Dan Bellino, Phil Cuzzi
+T- 2:40
+LEFT ON BASE- Cubs: 6  Tigers: 7
+DOUBLE PLAYS- Cubs: 2  Tigers: 0
+DOUBLES- S.Suzuki(5th), P.Goldschmidt(3rd)
+HOME RUNS- K.Schwarber(4th), Y.Diaz(2nd)
+RBIs- K.Schwarber(5th), S.Suzuki(12th), P.Goldschmidt-2(5th), Y.Diaz-2(6th),
+      K.Carpenter(8th), L.Rengifo(7th)
+WALKS- N.Hoerner, I.Happ
+HIT BY PITCH- Y.Diaz, S.Torkelson
+STRIKE OUTS- P.Crow-Armstrong, N.Hoerner, K.Schwarber-2, S.Suzuki, I.Happ,
+             M.Dubon, C.Keith, T.Grisham, C.Raleigh-2, R.Greene, K.Carpenter,
+             M.Trout-2, S.Torkelson-2, L.Rengifo, W.Perez
+GIDP- M.Trout
+BALKS- R.Henriquez
+WILD PITCHES- B.Sousa
+2-out RBI- L.Rengifo, K.Schwarber, K.Carpenter
+RLISP 2-out- K.Carpenter, R.Urias, J.Baez, M.Trout, P.Crow-Armstrong-2
+TEAM RISP- Cubs: 3 for 7  Tigers: 2 for 5
+IBB- I.Happ (by R.Henriquez, 8th inning)
+
+At Comerica Park the Detroit Tigers were battered 7 to 2 by the Chicago (NL)
+Cubs.
+
+In the 2nd inning Chicago (NL) went on top for good when they scored 2 runs on
+2 hits.  The crucial at-bat was provided by Yainer Diaz who quieted the home
+crowd when he popped a two-run clout over the fence.  Chicago (NL) and
+Detroit each finished the night with 10 hits.  
+
+Ian Hamilton(1-0) allowed no runs in 3 and 1/3 innings, and picked up the
+victory. Drew Rasmussen(1-3) took the loss.  The Chicago (NL) ballclub's
+record now stands at a league leading 12-6.  Detroit has been sputtering
+along lately and are 2-8 lately and 10-9 on the year.
+[2]
+[1]SCORESHEET: 2026 Chicago (NL) Cubs at 2026 Detroit Tigers
+P.Crow-A-A1  A1:Si      *3*:FO/2   *5*:K      D1:F/8     E1:G/13
+                                                         
+                                                         
+N.Hoerne-A1  A2:Force/  B2:G/63    C2:P/6     *8*:W>b1   *9*:K
+             46>1o b1                                    
+                                                         
+K.Schwar-A1  A3:K       B3:Si      C3:HR>b#   D3:WP>12   E3:K
+                                              Si>23      
+                                                         
+S.Suzuki-A1  A4:Force/  B4:F/9     C4:G/13    D4:Do>3#   E4:K
+             54>1o b1                         13         
+                                                         
+P.Goldsc-A1  *2*:F/7    *4*:G/31   *6*:G/43   D5:Do>3#
+                                              2#
+                                              
+I.Happ-A1    A6:Si      B6:L/4     C6:K       D6:IW>b1
+                                              
+                                              
+Y.Diaz-A1    A7:HR>1#   B7:Si      C7:F/8     D7:HBP>23
+             b#                               12 
+                                              
+M.Dubon-A1   A8:F/8     B8:Si>13   *7*:G/63   D8:K
+                                              
+                                              
+R.Urias-A1   A9:F/7     B9:G/63    C9:G/63    D9:Bk>3#
+                                              23 12 L/6
+                                              
+
+C.Keith-A1   A1:Si      B1:L/4     *5*:Si     *7*:K
+                                              
+                                              
+T.Grisha-A1  A2:F/9     B2:Si      C2:L/4     D2:K
+                                              
+                                              
+C.Raleig-A1  A3:K       B3:G/43    C3:K       D3:G/3
+                                              
+                                              
+R.Greene-A1  A4:Si>12   *4*:Si     C4:Si>12   *8*:K
+                                              
+                                              
+K.Carpen-A1  A5:F/8     B5:K       C5:Si>2#   D5:Si
+                                   12         
+                                              
+M.Trout-A1   *2*:Si     B6:K       C6:K       D6:G-DP/6
+                                              43>1o
+                                              
+S.Torkel-A1  A7:L/5     B7:HBP>12  *6*:K      *9*:K
+                                              
+                                              
+L.Rengif-A1  A8:L-DP/4  B8:Si>2#   C8:K       D8:G/43
+             3>1o       13                    
+                                              
+J.Baez-A1    *3*:L/6    B9:G/63    C9:F/8     D9:K
+W.Perez-D9                                    
+                                              
+
+

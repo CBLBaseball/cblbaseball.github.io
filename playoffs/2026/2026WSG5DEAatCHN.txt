@@ -1,0 +1,118 @@
+[1]BOXSCORE: 2026 Detroit Tigers At 2026 Chicago (NL) Cubs            10/31/2025
+Updated W/L Records: Detroit(10-8) Chicago (NL)(11-6)
+
+[1]  Tigers             AB  R  H RBI AVG     Cubs               AB  R  H RBI AVG
+  C.Raleigh C         4  0  0  0 .186     N.Hoerner 2B        4  0  1  0 .362  
+  S.Torkelson 1B      4  1  2  1 .333     P.Crow-Armstrong CF 4  0  0  0 .149  
+  A.Slater LF         4  0  0  0 .000     P.Goldschmidt 1B    2  0  0  0 .175  
+  M.Trout DH          3  0  0  0 .158     I.Happ LF           4  0  0  0 .214  
+  W.Perez RF          3  0  1  0 .300     K.Schwarber DH      3  0  0  0 .207  
+  T.Grisham CF        3  0  0  0 .206     S.Suzuki RF         3  2  2  2 .217  
+A-A.Monasterio PH     1  0  0  0 .273     Y.Diaz C            3  0  0  0 .226  
+  B.Williamson 3B     3  0  1  0 .240     M.Dubon SS          3  1  1  0 .211  
+  W.Castro 2B         3  0  0  0 .393     M.Shaw 3B           3  0  1  1 .091  
+  J.Baez SS           3  0  0  0 .231                                          
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      31  1  4  1                 Totals      29  3  5  3
+
+A-Pinch Hit For Grisham In 9th Inning
+
+Tigers.......... 1 0 0  0 0 0  0 0 0  -  1  4  0
+Cubs............ 0 1 1  1 0 0  0 0    -  3  5  0
+
+[1]Tigers (10-8)            IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+T.Skubal LOSS(2-3)           8       5   3   3   2  12   2   2.68  A1
+[1]Totals                    8       5   3   3   2  12   2
+
+[1]Cubs (11-6)              IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+M.Boyd WIN(4-1)              9       4   1   1   2   7   1   1.91  A1
+[1]Totals                    9       4   1   1   2   7   1
+
+ATTENDANCE- 37,946 DATE- Friday, October 31st 2025 TIME- Night 
+UMPIRES- Paul Emmel, Andy Fletcher, Mike Muchlinski, Jansen Visconti
+T- 2:21
+LEFT ON BASE- Tigers: 5  Cubs: 4
+DOUBLE PLAYS- Tigers: 0  Cubs: 0
+DOUBLES- S.Torkelson(4th), N.Hoerner(5th), M.Dubon(4th), M.Shaw(1st)
+HOME RUNS- S.Torkelson(5th), S.Suzuki-2(5th)
+RBIs- S.Torkelson(10th), S.Suzuki-2(11th), M.Shaw(1st)
+WALKS- M.Trout, W.Perez, P.Goldschmidt-2
+STRIKE OUTS- C.Raleigh-3, M.Trout, T.Grisham, B.Williamson, W.Castro, N.Hoerner,
+             P.Crow-Armstrong-2, I.Happ-2, S.Suzuki, Y.Diaz-2, M.Dubon-2,
+             M.Shaw-2
+2-out RBI- S.Suzuki
+RLISP 2-out- A.Slater, I.Happ-2, W.Castro
+TEAM RISP- Tigers: 0 for 4  Cubs: 1 for 6
+IBB- P.Goldschmidt (by T.Skubal, 3rd inning)
+     P.Goldschmidt (by T.Skubal, 5th inning)
+WEB GEMS- Bot 4th: Austin Slater robbed Kyle Schwarber of an extra base hit.
+
+Seiya Suzuki ripped 2 homeruns and Matt Boyd had an impressive outing at
+Wrigley Field where the Chicago (NL) Cubs beat the Detroit Tigers 3 to
+1.
+
+Boyd(4-1) looked very much in control throughout the night.  He was stingy on
+the mound, allowing just 4 hits and 2 walks in 9 innings lowering his ERA to
+1.91.  Neither team managed to score after the 4th inning.  
+
+Tarik Skubal(2-3) was tagged with the loss.  Although losing the contest, he
+whiffed 12 batters in 8 innings.
+[2]
+[1]SCORESHEET: 2026 Detroit Tigers at 2026 Chicago (NL) Cubs
+C.Raleig-A1  A1:K       B1:FO/2    *6*:K      D1:K
+                                              
+                                              
+S.Torkel-A1  A2:HR>b#   B2:Do      C2:F/7     D2:G/63
+                                              
+                                              
+A.Slater-A1  A3:L/6     B3:G/53    C3:G/43    *9*:F/7
+                                              
+                                              
+M.Trout-A1   A4:F/9     *4*:K      *7*:W>b1   D4:F/8
+                                              
+                                              
+W.Perez-A1   *2*:F/7    B5:G/63    C5:W>12 b  D5:Si
+                                   1          
+                                              
+T.Grisha-A1  A6:P/3     B6:G/43    C6:K       D6:G/43
+A.Monast-D6                                   
+                                              
+B.Willia-A1  A7:Si      *5*:K      C7:L/6
+                                   
+                                   
+W.Castro-A1  A8:P/4     B8:G/43    C8:K
+                                   
+                                   
+J.Baez-A1    *3*:F/8    B9:G/31    *8*:FO/3
+                                   
+                                   
+
+N.Hoerne-A1  A1:G/43    B1:F/8     C1:Do      D1:K
+                                              
+                                              
+P.Crow-A-A1  A2:K       B2:K       C2:F/9     *8*:P/4
+                                              
+                                              
+P.Goldsc-A1  A3:F/7     B3:IW>b1   C3:IW>b1   D3:F/8
+                                              
+                                              
+I.Happ-A1    *2*:K      B4:L/5     C4:G/43    D4:K
+                                              
+                                              
+K.Schwar-A1  A5:L/4     *4*:F/7    *6*:G/31
+                                   
+                                   
+S.Suzuki-A1  A6:HR>b#   B6:HR>b#   C6:K
+                                   
+                                   
+Y.Diaz-A1    A7:F/9     B7:K       C7:K
+                                   
+                                   
+M.Dubon-A1   *3*:Do     B8:K       *7*:K
+                                   
+                                   
+M.Shaw-A1    A9:Do>2#   *5*:K      C9:K
+                                   
+                                   
+
+

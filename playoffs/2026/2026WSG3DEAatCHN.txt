@@ -1,0 +1,139 @@
+[1]BOXSCORE: 2026 Detroit Tigers At 2026 Chicago (NL) Cubs            10/29/2025
+Updated W/L Records: Detroit(9-7) Chicago (NL)(10-5)
+
+[1]  Tigers             AB  R  H RBI AVG     Cubs               AB  R  H RBI AVG
+  C.Raleigh C         4  0  2  0 .194     N.Hoerner 2B        3  1  2  2 .361  
+  S.Torkelson 1B      3  0  0  0 .333     P.Crow-Armstrong CF 4  1  2  0 .169  
+  W.Castro LF,SS      3  0  0  0 .435     P.Goldschmidt 1B    4  1  2  1 .175  
+F-K.Carpenter PH      1  0  0  0 .265     K.Schwarber DH      3  1  0  0 .216  
+  M.Trout DH          3  1  0  0 .163     S.Suzuki RF         4  2  1  0 .208  
+  W.Perez RF          3  0  0  0 .261     I.Happ LF           3  0  0  2 .224  
+G-D.Rasmussen PH      1  0  0  0 .000     Y.Diaz C            5  2  2  2 .236  
+  L.Rengifo 2B        4  0  1  1 .211     M.Dubon SS          3  1  1  1 .219  
+  B.Williamson 3B     2  0  0  0 .211   D-B.Teodosio PH       1  0  0  0 .500  
+A-C.Keith PH,3B       2  0  0  0 .233   E-E.Duran SS          0  0  0  0 .333  
+  J.Baez CF           2  0  1  0 .242     R.Urias 3B          4  1  1  1 .216  
+B-T.Grisham PH,CF     1  0  0  0 .196                                          
+  A.Monasterio SS     2  1  1  1 .300                                          
+C-R.Greene PH,LF      1  0  1  0 .239                                          
+                     -- -- -- ---                            -- -- -- ---      
+[1]         Totals      32  2  6  2                 Totals      34 10 11  9
+
+A-Pinch Hit For Williamson In 8th Inning
+B-Pinch Hit For Baez In 8th Inning
+C-Pinch Hit For Monasterio In 8th Inning
+D-Pinch Hit For Dubon In 8th Inning
+E-Subbed Defensively (SS) For Teodosio In 9th Inning
+F-Pinch Hit For Castro In 9th Inning
+G-Pinch Hit For Perez In 9th Inning
+
+Tigers.......... 0 0 1  0 0 0  0 0 1  -  2  6  2
+Cubs............ 2 0 0  1 2 0  3 2    - 10 11  0
+
+[1]Tigers (9-7)             IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+R.Olson LOSS(1-1).           4 2/3   6   5   3   8   0   0   2.40  A1 D1
+J.Dreyer                     1 1/3   1   0   0   0   2   0   0.00  D2 D6
+H.Dobbins                    1       4   3   3   0   0   0  27.00  D7 E3
+A.Uribe                      1       0   2   0   1   0   0   3.38  E4
+[1]Totals                    8      11  10   6   9   2   0
+
+[1]Cubs (10-5)              IP       H   R  ER  BB  SO  HR    ERA  SCORESHEET
+C.Sanchez WIN(3-2)           8       5   1   1   0   8   1   1.98  A1 D2
+R.Yarbrough                  1       1   1   1   0   2   0  10.80  D3
+[1]Totals                    9       6   2   2   0  10   1
+
+ATTENDANCE- 40,833 DATE- Wednesday, October 29th 2025 TIME- Night 
+UMPIRES- Mark Ripperger, Roberto Ortiz, Alfonso Marquez, Lance Barrett
+T- 2:52
+LEFT ON BASE- Tigers: 5  Cubs:10
+DOUBLE PLAYS- Tigers: 1  Cubs: 1
+ERRORS- W.Castro, B.Williamson
+DOUBLES- C.Raleigh(1st), L.Rengifo(1st), P.Crow-Armstrong(4th), S.Suzuki(4th),
+         Y.Diaz(4th), M.Dubon(3rd), R.Urias(3rd)
+HOME RUNS- A.Monasterio(1st)
+RBIs- L.Rengifo(5th), A.Monasterio(1st), N.Hoerner-2(8th), P.Goldschmidt(3rd),
+      I.Happ-2(9th), Y.Diaz-2(4th), M.Dubon(10th), R.Urias(4th)
+SACRIFICE FLIES- I.Happ
+WALKS- N.Hoerner-2, P.Crow-Armstrong, P.Goldschmidt, K.Schwarber-2, S.Suzuki,
+       I.Happ, M.Dubon
+HIT BY PITCH- S.Torkelson, M.Trout
+STRIKE OUTS- C.Raleigh, S.Torkelson-2, K.Carpenter, M.Trout, W.Perez,
+             D.Rasmussen, B.Williamson, T.Grisham, A.Monasterio, S.Suzuki,
+             I.Happ
+GIDP- W.Castro, P.Goldschmidt
+WILD PITCHES- J.Dreyer
+2-out RBI- I.Happ, Y.Diaz, P.Goldschmidt, N.Hoerner, L.Rengifo
+RLISP 2-out- M.Trout, P.Goldschmidt-2, K.Schwarber, P.Crow-Armstrong-2,
+             S.Torkelson, C.Keith
+TEAM RISP- Tigers: 0 for 5  Cubs: 5 for 13
+
+Cristopher Sanchez had a strong outing as the Chicago (NL) Cubs outscored the
+Detroit Tigers 10 to 2.
+
+Chicago (NL) drew first blood jumping out to an early lead in the first inning
+as they scored 2 runs on 2 base hits.  Chicago (NL) finished with 11 hits
+while Detroit ended up with 6.  
+
+Sanchez(3-2) was the winner allowing 1 run in 8 innings. Reese Olson(1-1)
+suffered the loss.  He couldn't find the plate, issuing 8 walks in 4 and 2/3
+innings.  
+
+[2]
+[1]SCORESHEET: 2026 Detroit Tigers at 2026 Chicago (NL) Cubs
+C.Raleig-A1  A1:Do      B1:G/63    *6*:K      D1:Si>12
+                                              
+                                              
+S.Torkel-A1  A2:K       B2:L/5     C2:HBP     D2:K
+                                              
+                                              
+W.Castro-A1  A3:G/3>23  *4*:L/5    C3:G-DP/6  *9*:K
+K.Carpen-D3                        43>1o      
+                                              
+M.Trout-A1   A4:G/13    B4:G/43    *7*:K      D4:HBP
+                                              
+                                              
+W.Perez-A1   *2*:F/9    B5:K       C5:G/13    D5:K
+D.Rasmus-D5                                   
+                                              
+L.Rengif-A1  A6:F/8     *5*:L/5    C6:F/9     D6:Do>1#
+                                              
+                                              
+B.Willia-A1  A7:K       B7:G/43    *8*:P/4    D7:L/4
+C.Keith-C7                                    
+                                              
+J.Baez-A1    *3*:L/6    B8:Si      C8:K
+T.Grisha-C8                        
+                                   
+A.Monast-A1  A9:HR>b#   B9:K       C9:Si
+R.Greene-C9                        
+                                   
+
+N.Hoerne-A1  A1:F/8     B1:Si      C1:W>b1    D1:W>3# 2  E1:Si>2#
+                                              3 12 b1    
+                                                         
+P.Crow-A-A1  A2:Si      B2:Do>13   C2:W>12 b  D2:WP>3#   E2:F/9
+                                   1          23 12 P/4  
+                                                         
+P.Goldsc-A1  A3:W>12 b  B3:P/6     C3:Si>2#   *6*:Si     E3:G-DP/6
+             1                     13                    43>1o
+                                                         
+K.Schwar-A1  A4:L/3     *3*:W>b1   C4:F/9     D4:F/8     *8*:W>b1
+                                                         
+                                                         
+S.Suzuki-A1  A5:W>23 1  B5:F/8     *5*:Do     D5:K       E5:E/6>13
+             2 b1                                        b2 
+                                                         
+I.Happ-A1    A6:W>3# 2  B6:F/7     C6:L/3     D6:K       E6:SF/9>3
+             3 12 b1                                     # 23
+                                                         
+Y.Diaz-A1    A7:Si>3#   B7:G/43    C7:E/5>23  *7*:Do     E7:G/63>3
+             2o 12                                       #
+                                                         
+M.Dubon-A1   *2*:L/6    *4*:G/43   C8:W>12 b  D8:Do>2#   E8:G/43
+B.Teodos-E8                        1                     
+E.Duran-E9                                               
+R.Urias-A1   A9:L/6     B9:FO/2    C9:P/6     D9:Do>2#
+                                              
+                                              
+
+
