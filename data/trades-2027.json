@@ -1,5 +1,27 @@
 [
   {
+    "leftDate": "12/17/2026",
+    "rightDate": "",
+    "phase": "",
+    "teams": [
+      {
+        "name": "Red Sox",
+        "items": [
+          "Willson Contreras",
+          "Shane Baz",
+          "SLN DP (6th)"
+        ]
+      },
+      {
+        "name": "Cardinals",
+        "items": [
+          "Rafael Devers",
+          "Walker Buehler"
+        ]
+      }
+    ]
+  },
+  {
     "leftDate": "12/15/2026",
     "rightDate": "12/15/2026",
     "phase": "",
