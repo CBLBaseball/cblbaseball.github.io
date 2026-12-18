@@ -1,0 +1,50 @@
+name: Sync CBL roster JSON
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Excel Rosters/2027_CBL_Rosters.xlsx'
+      - 'tools/build_rosters.py'
+      - '.github/workflows/sync-rosters.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: cbl-roster-sync-main
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Regenerate and commit roster JSON
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 tools/build_rosters.py 'Excel Rosters/2027_CBL_Rosters.xlsx' data/rosters-2027.json
+            git add -- data/rosters-2027.json
+            if git diff --cached --quiet; then
+              echo 'Roster JSON already current.'
+              exit 0
+            fi
+            git commit -m 'Sync 2027 CBL roster JSON from Excel'
+            if git push origin HEAD:main; then exit 0; fi
+            echo 'Concurrent repository change or push failure; retrying against latest main.'
+            sleep 3
+          done
+          echo 'Could not publish roster JSON.' >&2
+          exit 1
+      - name: Request GitHub Pages rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
