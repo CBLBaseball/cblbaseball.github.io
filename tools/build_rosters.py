@@ -14,7 +14,7 @@ def num(x):
         v=float(x);return (int(v) if v.is_integer() else v) if math.isfinite(v) else None
     except (TypeError,ValueError):return None
 def build(path):
-    teams={}
+    teams={}; draft_pool=None
     with zipfile.ZipFile(path) as z:
         wb=ET.fromstring(z.read('xl/workbook.xml'))
         rels={x.get('Id'):x.get('Target') for x in ET.fromstring(z.read('xl/_rels/workbook.xml.rels'))}
@@ -23,7 +23,7 @@ def build(path):
             ss=[''.join(t.text or '' for t in si.findall('.//s:t',NS)) for si in ET.fromstring(z.read('xl/sharedStrings.xml'))]
         for sh in wb.findall('.//s:sheet',NS):
             code=sh.get('name')
-            if code not in CODES:continue
+            if code not in CODES and code != "CBL Free Agent Draft Pool":continue
             target=rels[sh.get(REL)]; target=target.lstrip('/') if target.startswith('/') else posixpath.normpath('xl/'+target)
             rows={}
             for row in ET.fromstring(z.read(target)).findall('.//s:row',NS):
@@ -47,11 +47,15 @@ def build(path):
                 rec=dict(id=int(pid),name=name,carded=card,pos=pos,role=role,gs=num(r.get('F')),actual=num(r.get('G')),allow=num(r.get('I')),usedgs=num(r.get('J')),used=num(r.get('K')))
                 if role!='Uncarded' and (rec['allow'] is None or rec['gs'] is None):raise ValueError(f'{code} row {i}: missing cached allowance/starts for {name}; recalculate workbook')
                 (claims if claim else roster).append(rec)
+            if code == "CBL Free Agent Draft Pool":
+                draft_pool=roster
+                continue
             if not roster:raise ValueError(f'{code}: empty roster')
             if len({(p['id'],p['role']) for p in roster})!=len(roster):print(f'WARNING: {code}: repeated player ID and role; retaining source rows')
             teams[code]={'name':rows[1]['B'],'manager':rows[1].get('G'),'cutdown':num(rows[1].get('L')),'roster':roster,'claims':claims}
     if set(teams)!=CODES:raise ValueError(f'Missing teams: {CODES-set(teams)}')
-    return {'schemaVersion':1,'season':2027,'generatedAt':datetime.now(timezone.utc).isoformat(timespec='seconds'),'sourceWorkbookSha256':hashlib.sha256(Path(path).read_bytes()).hexdigest(),'teams':teams}
+    if draft_pool is None:raise ValueError("Missing CBL Free Agent Draft Pool worksheet")
+    return {'draftPool':draft_pool,'draftPoolSource':"CBL Free Agent Draft Pool",'schemaVersion':1,'season':2027,'generatedAt':datetime.now(timezone.utc).isoformat(timespec='seconds'),'sourceWorkbookSha256':hashlib.sha256(Path(path).read_bytes()).hexdigest(),'teams':teams}
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('workbook');p.add_argument('output');a=p.parse_args()
     data=build(a.workbook);dest=Path(a.output);dest.parent.mkdir(parents=True,exist_ok=True)
