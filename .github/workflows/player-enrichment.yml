@@ -28,7 +28,10 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git fetch origin main
           git reset --hard origin/main
+          # Read the latest workbook locally even if the separate roster sync has not finished.
+          python3 tools/build_rosters.py 'Excel Rosters/2027_CBL_Rosters.xlsx' data/rosters-2027.json
           python3 tools/build_player_enrichment.py
+          git restore -- data/rosters-2027.json
           git add -- data/player-enrichment-2027.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Refresh CBL player ID and eligibility enrichment'
