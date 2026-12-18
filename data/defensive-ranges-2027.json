@@ -6,9 +6,6 @@
     "2396": {
       "1B": 2
     },
-    "2967": {
-      "LF": 4
-    },
     "5273": {
       "C": 3
     },
@@ -261,9 +258,6 @@
       "2B": 3,
       "LF": 4
     },
-    "15271": {
-      "C": 3
-    },
     "15362": {
       "1B": 4,
       "2B": 4,
@@ -312,10 +306,6 @@
       "LF": 1,
       "CF": 3,
       "RF": 2
-    },
-    "16153": {
-      "LF": 3,
-      "RF": 3
     },
     "16252": {
       "SS": 4
@@ -376,22 +366,6 @@
     "16925": {
       "C": 4
     },
-    "16930": {
-      "C": 3,
-      "1B": 4,
-      "3B": 5
-    },
-    "16939": {
-      "LF": 3,
-      "CF": 4,
-      "RF": 3
-    },
-    "16947": {
-      "1B": 5,
-      "LF": 2,
-      "CF": 2,
-      "RF": 2
-    },
     "16953": {
       "C": 3
     },
@@ -410,11 +384,6 @@
     },
     "17232": {
       "3B": 4
-    },
-    "17273": {
-      "2B": 3,
-      "3B": 4,
-      "SS": 3
     },
     "17276": {
       "C": 3,
@@ -559,21 +528,12 @@
       "3B": 3,
       "SS": 4
     },
-    "18819": {
-      "1B": 3,
-      "2B": 3,
-      "3B": 3
-    },
     "18821": {
       "LF": 2,
       "RF": 2
     },
     "18839": {
       "1B": 3
-    },
-    "18848": {
-      "C": 4,
-      "1B": 4
     },
     "18872": {
       "LF": 4,
@@ -622,17 +582,6 @@
       "LF": 4,
       "RF": 4
     },
-    "19339": {
-      "2B": 2,
-      "SS": 3,
-      "LF": 4
-    },
-    "19346": {
-      "2B": 4,
-      "LF": 2,
-      "CF": 2,
-      "RF": 2
-    },
     "19352": {
       "C": 2
     },
@@ -646,10 +595,6 @@
       "3B": 4,
       "LF": 5,
       "RF": 5
-    },
-    "19363": {
-      "LF": 4,
-      "RF": 4
     },
     "19392": {
       "2B": 2,
@@ -687,13 +632,6 @@
     },
     "19556": {
       "LF": 5
-    },
-    "19562": {
-      "2B": 3,
-      "SS": 3
-    },
-    "19566": {
-      "1B": 3
     },
     "19600": {
       "LF": 4,
@@ -762,10 +700,6 @@
       "1B": 4,
       "LF": 4,
       "RF": 4
-    },
-    "19913": {
-      "LF": 5,
-      "RF": 5
     },
     "19918": {
       "LF": 2,
@@ -875,9 +809,6 @@
       "SS": 4,
       "LF": 4
     },
-    "20391": {
-      "1B": 3
-    },
     "20404": {
       "1B": 3,
       "LF": 4
@@ -916,9 +847,6 @@
     "20599": {
       "C": 4,
       "1B": 5
-    },
-    "20626": {
-      "C": 4
     },
     "20958": {
       "C": 4
@@ -959,9 +887,6 @@
     },
     "21523": {
       "2B": 4
-    },
-    "21524": {
-      "C": 4
     },
     "21534": {
       "C": 2
@@ -1009,11 +934,6 @@
       "C": 3,
       "1B": 4
     },
-    "21707": {
-      "3B": 3,
-      "SS": 4,
-      "LF": 4
-    },
     "21711": {
       "CF": 4
     },
@@ -1055,10 +975,6 @@
       "LF": 3,
       "CF": 3,
       "RF": 3
-    },
-    "21865": {
-      "C": 3,
-      "1B": 5
     },
     "21871": {
       "1B": 5,
@@ -1132,15 +1048,6 @@
     "22458": {
       "SS": 1
     },
-    "22505": {
-      "1B": 4,
-      "2B": 4,
-      "3B": 4
-    },
-    "22515": {
-      "LF": 4,
-      "RF": 4
-    },
     "22530": {
       "RF": 4
     },
@@ -1162,12 +1069,6 @@
     "22558": {
       "LF": 3,
       "RF": 3
-    },
-    "22563": {
-      "1B": 3,
-      "2B": 2,
-      "3B": 2,
-      "SS": 2
     },
     "22581": {
       "C": 1
@@ -1214,14 +1115,6 @@
     "23209": {
       "C": 4
     },
-    "23359": {
-      "LF": 4,
-      "RF": 4
-    },
-    "23372": {
-      "C": 3,
-      "1B": 5
-    },
     "23378": {
       "2B": 4,
       "SS": 4
@@ -1256,11 +1149,6 @@
       "3B": 4,
       "LF": 4,
       "RF": 4
-    },
-    "23695": {
-      "LF": 3,
-      "CF": 3,
-      "RF": 3
     },
     "23697": {
       "CF": 3
@@ -1320,11 +1208,6 @@
       "2B": 3,
       "3B": 3
     },
-    "23968": {
-      "LF": 2,
-      "CF": 1,
-      "RF": 2
-    },
     "23985": {
       "2B": 4,
       "3B": 4,
@@ -1367,11 +1250,6 @@
     "24589": {
       "2B": 3,
       "3B": 4,
-      "LF": 4
-    },
-    "24597": {
-      "2B": 4,
-      "SS": 4,
       "LF": 4
     },
     "24598": {
@@ -1474,9 +1352,6 @@
       "2B": 4,
       "LF": 3
     },
-    "25479": {
-      "CF": 1
-    },
     "25483": {
       "1B": 3,
       "2B": 3,
@@ -1506,11 +1381,6 @@
       "CF": 3,
       "RF": 3
     },
-    "25705": {
-      "LF": 4,
-      "CF": 4,
-      "RF": 4
-    },
     "25764": {
       "SS": 1
     },
@@ -1538,11 +1408,6 @@
     },
     "25816": {
       "C": 3
-    },
-    "25817": {
-      "2B": 4,
-      "3B": 3,
-      "SS": 3
     },
     "25845": {
       "1B": 3,
@@ -1742,12 +1607,6 @@
     "26668": {
       "SS": 2
     },
-    "26693": {
-      "2B": 4,
-      "3B": 4,
-      "SS": 4,
-      "RF": 4
-    },
     "26991": {
       "C": 4,
       "2B": 5,
@@ -1774,9 +1633,6 @@
     },
     "27475": {
       "RF": 3
-    },
-    "27478": {
-      "C": 1
     },
     "27479": {
       "SS": 1
@@ -1832,10 +1688,6 @@
     "27569": {
       "LF": 4,
       "RF": 4
-    },
-    "27573": {
-      "2B": 4,
-      "3B": 4
     },
     "27577": {
       "1B": 4,
@@ -1900,12 +1752,6 @@
     },
     "27774": {
       "1B": 4
-    },
-    "27789": {
-      "1B": 4,
-      "3B": 3,
-      "SS": 4,
-      "LF": 4
     },
     "27790": {
       "CF": 1
@@ -2004,10 +1850,6 @@
     "28816": {
       "3B": 2,
       "SS": 3
-    },
-    "28820": {
-      "C": 4,
-      "1B": 5
     },
     "28824": {
       "C": 4,
@@ -2134,10 +1976,6 @@
     "29646": {
       "3B": 1
     },
-    "29668": {
-      "2B": 3,
-      "SS": 4
-    },
     "29695": {
       "2B": 2,
       "SS": 3,
@@ -2178,11 +2016,6 @@
     "29780": {
       "C": 1
     },
-    "29788": {
-      "1B": 4,
-      "2B": 4,
-      "3B": 3
-    },
     "29794": {
       "1B": 4
     },
@@ -2191,10 +2024,6 @@
     },
     "29805": {
       "1B": 2
-    },
-    "29844": {
-      "C": 4,
-      "1B": 4
     },
     "29858": {
       "CF": 1
@@ -2482,11 +2311,6 @@
       "3B": 2,
       "SS": 3
     },
-    "33225": {
-      "1B": 4,
-      "3B": 4,
-      "SS": 4
-    },
     "33252": {
       "3B": 2
     },
@@ -2707,37 +2531,6 @@
     }
   },
   "cardVariants": {
-    "2967": [
-      {
-        "key": "P0127",
-        "league": "AL",
-        "team": "CH",
-        "teamName": "White Sox",
-        "type": "COMP",
-        "ranges": {},
-        "selected": false
-      },
-      {
-        "key": "P1228",
-        "league": "NL",
-        "team": "NM",
-        "teamName": "Mets",
-        "type": "COMP",
-        "ranges": {
-          "LF": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "I0071",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
     "4949": [
       {
         "key": "P0493",
@@ -2777,74 +2570,6 @@
         "selected": true
       }
     ],
-    "15271": [
-      {
-        "key": "P0701",
-        "league": "AL",
-        "team": "TE",
-        "teamName": "Texas",
-        "type": "COMP",
-        "ranges": {
-          "C": 3
-        },
-        "selected": true
-      },
-      {
-        "key": "P0868",
-        "league": "NL",
-        "team": "AT",
-        "teamName": "Atlanta",
-        "type": "COMP",
-        "ranges": {
-          "C": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "I0106",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "16153": [
-      {
-        "key": "P0646",
-        "league": "AL",
-        "team": "TB",
-        "teamName": "Tampa Bay",
-        "type": "COMP",
-        "ranges": {
-          "LF": 3,
-          "RF": 3
-        },
-        "selected": true
-      },
-      {
-        "key": "P1234",
-        "league": "NL",
-        "team": "NM",
-        "teamName": "Mets",
-        "type": "COMP",
-        "ranges": {
-          "LF": 3,
-          "RF": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "I0089",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
     "16578": [
       {
         "key": "P0633",
@@ -2854,152 +2579,6 @@
         "type": "REG",
         "ranges": {},
         "selected": true
-      }
-    ],
-    "16930": [
-      {
-        "key": "P0528",
-        "league": "AL",
-        "team": "OA",
-        "teamName": "Oakland",
-        "type": "REG",
-        "ranges": {
-          "C": 3,
-          "1B": 4,
-          "3B": 5
-        },
-        "selected": true
-      },
-      {
-        "key": "P0852",
-        "league": "NL",
-        "team": "AT",
-        "teamName": "Atlanta",
-        "type": "COMP",
-        "ranges": {
-          "C": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "I0037",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "16939": [
-      {
-        "key": "P0332",
-        "league": "AL",
-        "team": "KR",
-        "teamName": "Kansas City",
-        "type": "MIX",
-        "ranges": {
-          "LF": 3,
-          "CF": 4,
-          "RF": 3
-        },
-        "selected": true
-      },
-      {
-        "key": "P0864",
-        "league": "NL",
-        "team": "AT",
-        "teamName": "Atlanta",
-        "type": "REG",
-        "ranges": {
-          "LF": 3,
-          "RF": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "I0094",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "16947": [
-      {
-        "key": "P0116",
-        "league": "AL",
-        "team": "CH",
-        "teamName": "White Sox",
-        "type": "ADD",
-        "ranges": {
-          "LF": 2,
-          "CF": 2,
-          "RF": 2
-        },
-        "selected": false
-      },
-      {
-        "key": "P1279",
-        "league": "NL",
-        "team": "PH",
-        "teamName": "Philadelphia",
-        "type": "REG",
-        "ranges": {
-          "1B": 5,
-          "LF": 2,
-          "CF": 2,
-          "RF": 2
-        },
-        "selected": true
-      },
-      {
-        "key": "I0039",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "17273": [
-      {
-        "key": "P0640",
-        "league": "AL",
-        "team": "TB",
-        "teamName": "Tampa Bay",
-        "type": "ADD",
-        "ranges": {
-          "2B": 3,
-          "3B": 4,
-          "SS": 3
-        },
-        "selected": true
-      },
-      {
-        "key": "P0858",
-        "league": "NL",
-        "team": "AT",
-        "teamName": "Atlanta",
-        "type": "ADD",
-        "ranges": {
-          "2B": 3,
-          "SS": 3,
-          "LF": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "I0055",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
       }
     ],
     "17484": [
@@ -3026,76 +2605,6 @@
         "selected": true
       }
     ],
-    "18819": [
-      {
-        "key": "P0530",
-        "league": "AL",
-        "team": "OA",
-        "teamName": "Oakland",
-        "type": "COMP",
-        "ranges": {
-          "1B": 3,
-          "2B": 3,
-          "3B": 3
-        },
-        "selected": true
-      },
-      {
-        "key": "P1221",
-        "league": "NL",
-        "team": "NM",
-        "teamName": "Mets",
-        "type": "COMP",
-        "ranges": {
-          "3B": 3,
-          "LF": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "I0042",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "COMP",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "18848": [
-      {
-        "key": "P0021",
-        "league": "AL",
-        "team": "BO",
-        "teamName": "Baltimore",
-        "type": "COMP",
-        "ranges": {
-          "C": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "P1377",
-        "league": "NL",
-        "team": "SC",
-        "teamName": "St. Louis",
-        "type": "COMP",
-        "ranges": {
-          "C": 4,
-          "1B": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "I0074",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
     "19294": [
       {
         "key": "P1432",
@@ -3107,183 +2616,6 @@
         "selected": true
       }
     ],
-    "19339": [
-      {
-        "key": "P0694",
-        "league": "AL",
-        "team": "TE",
-        "teamName": "Texas",
-        "type": "REG",
-        "ranges": {
-          "2B": 2,
-          "SS": 3,
-          "LF": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "P0917",
-        "league": "NL",
-        "team": "CC",
-        "teamName": "Cubs",
-        "type": "COMP",
-        "ranges": {
-          "2B": 2,
-          "3B": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "I0052",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "19346": [
-      {
-        "key": "P0076",
-        "league": "AL",
-        "team": "BR",
-        "teamName": "Boston",
-        "type": "COMP",
-        "ranges": {
-          "2B": 4,
-          "LF": 2,
-          "CF": 2,
-          "RF": 2
-        },
-        "selected": true
-      },
-      {
-        "key": "P0866",
-        "league": "NL",
-        "team": "AT",
-        "teamName": "Atlanta",
-        "type": "ADD",
-        "ranges": {
-          "LF": 2,
-          "CF": 2,
-          "RF": 2
-        },
-        "selected": false
-      },
-      {
-        "key": "I0102",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "19363": [
-      {
-        "key": "P0115",
-        "league": "AL",
-        "team": "CH",
-        "teamName": "White Sox",
-        "type": "COMP",
-        "ranges": {
-          "LF": 4,
-          "RF": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "P1423",
-        "league": "NL",
-        "team": "SD",
-        "teamName": "San Diego",
-        "type": "COMP",
-        "ranges": {
-          "LF": 4,
-          "RF": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "I0036",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "19562": [
-      {
-        "key": "P0226",
-        "league": "AL",
-        "team": "DT",
-        "teamName": "Detroit",
-        "type": "COMP",
-        "ranges": {
-          "2B": 3,
-          "SS": 3
-        },
-        "selected": true
-      },
-      {
-        "key": "P1233",
-        "league": "NL",
-        "team": "NM",
-        "teamName": "Mets",
-        "type": "COMP",
-        "ranges": {
-          "2B": 3,
-          "SS": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "I0087",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "COMP",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "19566": [
-      {
-        "key": "P0175",
-        "league": "AL",
-        "team": "CI",
-        "teamName": "Cleveland",
-        "type": "ADD",
-        "ranges": {
-          "1B": 3
-        },
-        "selected": true
-      },
-      {
-        "key": "P0976",
-        "league": "NL",
-        "team": "CN",
-        "teamName": "Cincinnati",
-        "type": "MIX",
-        "ranges": {
-          "1B": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "I0054",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
     "19755": [
       {
         "key": "P1080",
@@ -3293,205 +2625,6 @@
         "type": "REG",
         "ranges": {},
         "selected": true
-      }
-    ],
-    "19913": [
-      {
-        "key": "P0748",
-        "league": "AL",
-        "team": "TO",
-        "teamName": "Toronto",
-        "type": "MIX",
-        "ranges": {
-          "LF": 5,
-          "RF": 5
-        },
-        "selected": true
-      },
-      {
-        "key": "P0806",
-        "league": "NL",
-        "team": "AR",
-        "teamName": "Arizona",
-        "type": "COMP",
-        "ranges": {},
-        "selected": false
-      },
-      {
-        "key": "I0083",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "20391": [
-      {
-        "key": "P0481",
-        "league": "AL",
-        "team": "NY",
-        "teamName": "Yankees",
-        "type": "REG",
-        "ranges": {
-          "1B": 3
-        },
-        "selected": true
-      },
-      {
-        "key": "P1532",
-        "league": "NL",
-        "team": "WN",
-        "teamName": "Washington",
-        "type": "MIX",
-        "ranges": {
-          "1B": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "I0029",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "20626": [
-      {
-        "key": "P0387",
-        "league": "AL",
-        "team": "LA",
-        "teamName": "Angels",
-        "type": "COMP",
-        "ranges": {
-          "C": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "P1488",
-        "league": "NL",
-        "team": "SF",
-        "teamName": "San Francisco",
-        "type": "COMP",
-        "ranges": {},
-        "selected": false
-      },
-      {
-        "key": "I0073",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "COMP",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "21524": [
-      {
-        "key": "P0110",
-        "league": "AL",
-        "team": "CH",
-        "teamName": "White Sox",
-        "type": "COMP",
-        "ranges": {
-          "C": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "P0847",
-        "league": "NL",
-        "team": "AT",
-        "teamName": "Atlanta",
-        "type": "COMP",
-        "ranges": {
-          "C": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "I0006",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "21707": [
-      {
-        "key": "P0477",
-        "league": "AL",
-        "team": "NY",
-        "teamName": "Yankees",
-        "type": "COMP",
-        "ranges": {
-          "2B": 4,
-          "3B": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "P0968",
-        "league": "NL",
-        "team": "CN",
-        "teamName": "Cincinnati",
-        "type": "COMP",
-        "ranges": {
-          "3B": 3,
-          "SS": 4,
-          "LF": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "I0015",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "COMP",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "21865": [
-      {
-        "key": "P0178",
-        "league": "AL",
-        "team": "CI",
-        "teamName": "Cleveland",
-        "type": "COMP",
-        "ranges": {
-          "C": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "P1174",
-        "league": "NL",
-        "team": "ML",
-        "teamName": "Milwaukee",
-        "type": "COMP",
-        "ranges": {
-          "C": 3,
-          "1B": 5
-        },
-        "selected": true
-      },
-      {
-        "key": "I0065",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
       }
     ],
     "22272": [
@@ -3509,395 +2642,6 @@
         "selected": true
       }
     ],
-    "22505": [
-      {
-        "key": "P0591",
-        "league": "AL",
-        "team": "SM",
-        "teamName": "Seattle",
-        "type": "COMP",
-        "ranges": {
-          "2B": 4,
-          "3B": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "P1480",
-        "league": "NL",
-        "team": "SF",
-        "teamName": "San Francisco",
-        "type": "COMP",
-        "ranges": {
-          "1B": 4,
-          "2B": 4,
-          "3B": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "I0044",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "COMP",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "22515": [
-      {
-        "key": "P0488",
-        "league": "AL",
-        "team": "NY",
-        "teamName": "Yankees",
-        "type": "ADD",
-        "ranges": {
-          "LF": 4,
-          "RF": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "P1489",
-        "league": "NL",
-        "team": "SF",
-        "teamName": "San Francisco",
-        "type": "MIX",
-        "ranges": {
-          "LF": 4,
-          "RF": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "I0075",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "22563": [
-      {
-        "key": "P0162",
-        "league": "AL",
-        "team": "CI",
-        "teamName": "Cleveland",
-        "type": "COMP",
-        "ranges": {
-          "1B": 3,
-          "2B": 2,
-          "3B": 2,
-          "SS": 2
-        },
-        "selected": true
-      },
-      {
-        "key": "P0905",
-        "league": "NL",
-        "team": "CC",
-        "teamName": "Cubs",
-        "type": "COMP",
-        "ranges": {
-          "1B": 3,
-          "2B": 2,
-          "SS": 2
-        },
-        "selected": false
-      },
-      {
-        "key": "I0002",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "23359": [
-      {
-        "key": "P0283",
-        "league": "AL",
-        "team": "HA",
-        "teamName": "Houston",
-        "type": "COMP",
-        "ranges": {
-          "LF": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "P1383",
-        "league": "NL",
-        "team": "SC",
-        "teamName": "St. Louis",
-        "type": "ADD",
-        "ranges": {
-          "LF": 4,
-          "RF": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "I0098",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "23372": [
-      {
-        "key": "P0635",
-        "league": "AL",
-        "team": "TB",
-        "teamName": "Tampa Bay",
-        "type": "ADD",
-        "ranges": {
-          "C": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "P1073",
-        "league": "NL",
-        "team": "LD",
-        "teamName": "Dodgers",
-        "type": "ADD",
-        "ranges": {
-          "C": 3,
-          "1B": 5
-        },
-        "selected": true
-      },
-      {
-        "key": "I0026",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "23695": [
-      {
-        "key": "P0124",
-        "league": "AL",
-        "team": "CH",
-        "teamName": "White Sox",
-        "type": "ADD",
-        "ranges": {
-          "LF": 3,
-          "CF": 3,
-          "RF": 3
-        },
-        "selected": true
-      },
-      {
-        "key": "P1376",
-        "league": "NL",
-        "team": "SC",
-        "teamName": "St. Louis",
-        "type": "COMP",
-        "ranges": {
-          "LF": 3,
-          "CF": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "I0070",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "23968": [
-      {
-        "key": "P0262",
-        "league": "AL",
-        "team": "HA",
-        "teamName": "Houston",
-        "type": "COMP",
-        "ranges": {
-          "LF": 2,
-          "CF": 1
-        },
-        "selected": false
-      },
-      {
-        "key": "P0791",
-        "league": "NL",
-        "team": "AR",
-        "teamName": "Arizona",
-        "type": "COMP",
-        "ranges": {
-          "LF": 2,
-          "CF": 1,
-          "RF": 2
-        },
-        "selected": true
-      },
-      {
-        "key": "I0005",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "24597": [
-      {
-        "key": "P0537",
-        "league": "AL",
-        "team": "OA",
-        "teamName": "Oakland",
-        "type": "COMP",
-        "ranges": {
-          "2B": 4,
-          "SS": 4,
-          "LF": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "P1175",
-        "league": "NL",
-        "team": "ML",
-        "teamName": "Milwaukee",
-        "type": "COMP",
-        "ranges": {
-          "2B": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "I0066",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "COMP",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "25479": [
-      {
-        "key": "P0112",
-        "league": "AL",
-        "team": "CH",
-        "teamName": "White Sox",
-        "type": "REG",
-        "ranges": {
-          "CF": 1
-        },
-        "selected": true
-      },
-      {
-        "key": "P1020",
-        "league": "NL",
-        "team": "CO",
-        "teamName": "Colorado",
-        "type": "ADD",
-        "ranges": {
-          "CF": 1
-        },
-        "selected": false
-      },
-      {
-        "key": "I0022",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "25705": [
-      {
-        "key": "P0268",
-        "league": "AL",
-        "team": "HA",
-        "teamName": "Houston",
-        "type": "COMP",
-        "ranges": {
-          "LF": 4,
-          "RF": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "P1422",
-        "league": "NL",
-        "team": "SD",
-        "teamName": "San Diego",
-        "type": "ADD",
-        "ranges": {
-          "LF": 4,
-          "CF": 4,
-          "RF": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "I0035",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "25817": [
-      {
-        "key": "P0277",
-        "league": "AL",
-        "team": "HA",
-        "teamName": "Houston",
-        "type": "COMP",
-        "ranges": {
-          "2B": 4,
-          "3B": 3,
-          "SS": 3
-        },
-        "selected": true
-      },
-      {
-        "key": "P1181",
-        "league": "NL",
-        "team": "ML",
-        "teamName": "Milwaukee",
-        "type": "COMP",
-        "ranges": {
-          "2B": 4,
-          "3B": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "I0086",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
     "26106": [
       {
         "key": "P0010",
@@ -3907,217 +2651,6 @@
         "type": "COMP",
         "ranges": {},
         "selected": true
-      }
-    ],
-    "26693": [
-      {
-        "key": "P0165",
-        "league": "AL",
-        "team": "CI",
-        "teamName": "Cleveland",
-        "type": "COMP",
-        "ranges": {
-          "2B": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "P0967",
-        "league": "NL",
-        "team": "CN",
-        "teamName": "Cincinnati",
-        "type": "COMP",
-        "ranges": {
-          "2B": 4,
-          "3B": 4,
-          "SS": 4,
-          "RF": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "I0012",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "27478": [
-      {
-        "key": "P0163",
-        "league": "AL",
-        "team": "CI",
-        "teamName": "Cleveland",
-        "type": "REG",
-        "ranges": {
-          "C": 1
-        },
-        "selected": true
-      },
-      {
-        "key": "P1463",
-        "league": "NL",
-        "team": "SF",
-        "teamName": "San Francisco",
-        "type": "ADD",
-        "ranges": {
-          "C": 1
-        },
-        "selected": false
-      },
-      {
-        "key": "I0003",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "27573": [
-      {
-        "key": "P0231",
-        "league": "AL",
-        "team": "DT",
-        "teamName": "Detroit",
-        "type": "COMP",
-        "ranges": {
-          "2B": 4,
-          "3B": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "P1437",
-        "league": "NL",
-        "team": "SD",
-        "teamName": "San Diego",
-        "type": "COMP",
-        "ranges": {
-          "3B": 4,
-          "LF": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "I0105",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "COMP",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "27789": [
-      {
-        "key": "P0286",
-        "league": "AL",
-        "team": "HA",
-        "teamName": "Houston",
-        "type": "COMP",
-        "ranges": {
-          "1B": 4,
-          "3B": 3,
-          "SS": 4,
-          "LF": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "P1493",
-        "league": "NL",
-        "team": "SF",
-        "teamName": "San Francisco",
-        "type": "ADD",
-        "ranges": {
-          "1B": 4,
-          "2B": 4,
-          "3B": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "I0101",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "28820": [
-      {
-        "key": "P0370",
-        "league": "AL",
-        "team": "LA",
-        "teamName": "Angels",
-        "type": "REG",
-        "ranges": {
-          "C": 4,
-          "1B": 5
-        },
-        "selected": true
-      },
-      {
-        "key": "P0906",
-        "league": "NL",
-        "team": "CC",
-        "teamName": "Cubs",
-        "type": "ADD",
-        "ranges": {
-          "C": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "I0004",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "29668": [
-      {
-        "key": "P0068",
-        "league": "AL",
-        "team": "BR",
-        "teamName": "Boston",
-        "type": "MIX",
-        "ranges": {
-          "2B": 3,
-          "SS": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "P1485",
-        "league": "NL",
-        "team": "SF",
-        "teamName": "San Francisco",
-        "type": "COMP",
-        "ranges": {
-          "2B": 3,
-          "3B": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "I0056",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
       }
     ],
     "29767": [
@@ -4133,77 +2666,6 @@
         "selected": true
       }
     ],
-    "29788": [
-      {
-        "key": "P0065",
-        "league": "AL",
-        "team": "BR",
-        "teamName": "Boston",
-        "type": "COMP",
-        "ranges": {
-          "1B": 4,
-          "2B": 4,
-          "3B": 3
-        },
-        "selected": true
-      },
-      {
-        "key": "P1478",
-        "league": "NL",
-        "team": "SF",
-        "teamName": "San Francisco",
-        "type": "COMP",
-        "ranges": {
-          "1B": 4,
-          "3B": 3
-        },
-        "selected": false
-      },
-      {
-        "key": "I0034",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "COMP",
-        "ranges": {},
-        "selected": false
-      }
-    ],
-    "29844": [
-      {
-        "key": "P0638",
-        "league": "AL",
-        "team": "TB",
-        "teamName": "Tampa Bay",
-        "type": "REG",
-        "ranges": {
-          "C": 4,
-          "1B": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "P1125",
-        "league": "NL",
-        "team": "MI",
-        "teamName": "Miami",
-        "type": "MIX",
-        "ranges": {
-          "C": 4,
-          "1B": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "I0038",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
-      }
-    ],
     "31991": [
       {
         "key": "P1325",
@@ -4216,42 +2678,6 @@
           "1B": 4
         },
         "selected": true
-      }
-    ],
-    "33225": [
-      {
-        "key": "P0113",
-        "league": "AL",
-        "team": "CH",
-        "teamName": "White Sox",
-        "type": "ADD",
-        "ranges": {
-          "1B": 4,
-          "3B": 4
-        },
-        "selected": false
-      },
-      {
-        "key": "P1328",
-        "league": "NL",
-        "team": "PI",
-        "teamName": "Pittsburgh",
-        "type": "REG",
-        "ranges": {
-          "1B": 4,
-          "3B": 4,
-          "SS": 4
-        },
-        "selected": true
-      },
-      {
-        "key": "I0031",
-        "league": "INT",
-        "team": "-",
-        "teamName": "Interleague",
-        "type": "ADD",
-        "ranges": {},
-        "selected": false
       }
     ]
   },
@@ -4269,6 +2695,49 @@
     "source": "CBL Orioles 2027 Baseball Operations v3.1 Master Database — Master Player Ratings and Master CBL Rosters; transcribed December 16 Strat-O-Matic preview",
     "added": 45,
     "matchedWithoutRanges": 7,
-    "method": "Selected workbook preview card for each recovered identity, separately retaining other card records; never combine positions across cards. Preview not final. No rating inferred from blank cells."
+    "method": "CBL combined-card-only policy: team-specific variants excluded; combined ranges pending where no verified combined defensive ranges are published. No rating inferred from blank cells.",
+    "combinedPending": 40
+  },
+  "combinedPending": {
+    "2967": true,
+    "15271": true,
+    "16153": true,
+    "16930": true,
+    "16939": true,
+    "16947": true,
+    "17273": true,
+    "18819": true,
+    "18848": true,
+    "19339": true,
+    "19346": true,
+    "19363": true,
+    "19562": true,
+    "19566": true,
+    "19913": true,
+    "20391": true,
+    "20626": true,
+    "21524": true,
+    "21707": true,
+    "21865": true,
+    "22505": true,
+    "22515": true,
+    "22563": true,
+    "23359": true,
+    "23372": true,
+    "23695": true,
+    "23968": true,
+    "24597": true,
+    "25479": true,
+    "25705": true,
+    "25817": true,
+    "26693": true,
+    "27478": true,
+    "27573": true,
+    "27789": true,
+    "28820": true,
+    "29668": true,
+    "29788": true,
+    "29844": true,
+    "33225": true
   }
 }
