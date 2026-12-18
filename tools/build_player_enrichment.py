@@ -10,6 +10,7 @@ import csv, io, json, re, sys, unicodedata, urllib.parse, urllib.request, zipfil
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from html.parser import HTMLParser
 from datetime import datetime, timezone
 
 YEAR=2026
@@ -49,6 +50,42 @@ for path in z.namelist():
                 mlb=intv(r.get('key_mlbam'))
                 if fg in wanted and mlb:register[fg].add(mlb)
 mapping={k:next(iter(v)) for k,v in register.items() if len(v)==1}
+# Supplement the register with a published FG/MLB crosswalk. Require exact
+# normalized roster name and a unique candidate; never replace Chadwick IDs.
+names=defaultdict(set)
+for p in roster:names[str(p['id'])].add(norm(p['name']))
+class MappingTable(HTMLParser):
+    def __init__(self):
+        super().__init__();self.row=None;self.cell=None;self.rows=[]
+    def handle_starttag(self,tag,attrs):
+        if tag=='tr':self.row=[]
+        elif tag in ('td','th') and self.row is not None:self.cell=[]
+    def handle_data(self,d):
+        if self.cell is not None:self.cell.append(d)
+    def handle_endtag(self,tag):
+        if tag in ('td','th') and self.cell is not None and self.row is not None:
+            self.row.append(''.join(self.cell).strip());self.cell=None
+        elif tag=='tr' and self.row is not None:
+            self.rows.append(self.row);self.row=None;self.cell=None
+try:
+    parser=MappingTable();parser.feed(request('https://razzball.com/mlbamids/').decode('utf-8','replace'))
+    candidates=defaultdict(set)
+    columns=None
+    for row in parser.rows:
+        keys=[re.sub('[^a-z0-9]','',x.lower()) for x in row]
+        if 'fangraphsid' in keys and 'mlbamid' in keys and 'name' in keys:
+            columns=[keys.index(x) for x in ('fangraphsid','mlbamid','name')];continue
+        if columns and len(row)>max(columns):
+            fg,mid,name=[row[i] for i in columns]
+            mid=intv(mid)
+            if fg in wanted and fg not in register and mid and norm(name) in names[fg]:candidates[fg].add(mid)
+    for fg,ids in candidates.items():
+        if len(ids)==1:mapping[fg]=next(iter(ids))
+    log(f'Supplemental Razzball crosswalk matches: {sum(k in mapping for k in candidates)}')
+except Exception as exc:log('Supplemental crosswalk unavailable: '+str(exc))
+# Verified direct profile matches, independent of current roster membership.
+for fg,mid,name in [('29780',691788,'Joe Mack'),('25714',688760,'Blaine Crim')]:
+    if fg in wanted and norm(name) in names[fg] and (fg not in mapping or mapping[fg]==mid):mapping[fg]=mid
 reverse=defaultdict(list)
 for k,v in mapping.items(): reverse[v].append(k)
 mapping={k:v for k,v in mapping.items() if len(reverse[v])==1}
@@ -111,7 +148,9 @@ try:
     teams=get(espnroot+'/teams',limit=100)['sports'][0]['leagues'][0]['teams']
     tids=[x['team']['id'] for x in teams]
     if len(tids)<30:raise RuntimeError('Incomplete ESPN team list')
-    def espn_roster(tid):return get(espnroot+'/teams/'+tid+'/roster',season=YEAR)
+    def espn_roster(item):
+        tid,year=item
+        return get(espnroot+'/teams/'+tid+'/roster',season=year)
     def walk(x):
         if isinstance(x,dict):
             if x.get('id') and (x.get('fullName') or x.get('displayName')) and x.get('dateOfBirth'):
@@ -121,7 +160,7 @@ try:
             for v in x:yield from walk(v)
     candidates=defaultdict(set)
     with ThreadPoolExecutor(max_workers=4) as pool:
-        for team in pool.map(espn_roster,tids):
+        for team in pool.map(espn_roster,[(t,y) for y in (YEAR,YEAR-1,YEAR-2) for t in tids]):
             for a in walk(team):
                 eid=intv(a['id']);name=norm(a.get('fullName') or a.get('displayName'));birth=str(a['dateOfBirth'])[:10]
                 if eid and name and re.fullmatch(r'\d{4}-\d{2}-\d{2}',birth):candidates[(name,birth)].add(eid)
@@ -133,12 +172,51 @@ try:
         if len(ids)==1:
             out.setdefault(fg,{})['espn']=next(iter(ids))
             out[fg]['photoSource']='ESPN 2026 roster · full name + date-of-birth identity match'
-    log(f'ESPN headshot IDs: {sum(bool(v.get("espn")) for v in out.values())}')
+    log(f'ESPN current and historical roster headshot IDs: {sum(bool(v.get("espn")) for v in out.values())}')
 except Exception as exc:log('ESPN roster enrichment unavailable; preserving verified IDs: '+str(exc))
+# Direct ESPN profile lookups fill roster omissions. Use the Smart Fantasy
+# Baseball crosswalk as candidate discovery only. Require ESPN/MLB DOB and
+# name agreement before accepting a match.
+core='https://sports.core.api.espn.com/v2/sports/baseball/leagues/mlb/athletes'
+def identity(a):
+    return norm(a.get('fullName') or a.get('displayName')),str(a.get('dateOfBirth',''))[:10]
+def verify_candidate(fg,eid):
+    try:
+        a=get(core+'/'+str(eid))
+        p=people.get(mapping.get(fg))
+        if not p:return None
+        en,birth=identity(a)
+        if birth and birth==str(p.get('birthDate',''))[:10] and (en==norm(p.get('fullName')) or en in names[fg]):
+            return fg,eid
+    except Exception:pass
+    return None
+direct={'29780':4872695,'25714':4976999}
+try:
+    raw=request('https://www.smartfantasybaseball.com/PLAYERIDMAPCSV').decode('utf-8-sig')
+    for row in csv.DictReader(io.StringIO(raw)):
+        row={re.sub('[^a-z0-9]','',str(k).lower()):v for k,v in row.items() if k}
+        fg=str(row.get('idfangraphs') or row.get('fangraphsid') or '').strip()
+        eid=intv(row.get('espnid'))
+        mid=intv(row.get('mlbid') or row.get('mlbamid'))
+        if fg in wanted and eid and mid==mapping.get(fg) and not out.get(fg,{}).get('espn'):
+            direct.setdefault(fg,eid)
+except Exception as exc:log('Supplemental fantasy crosswalk unavailable: '+str(exc))
+with ThreadPoolExecutor(max_workers=6) as pool:
+    for match in pool.map(lambda item:verify_candidate(*item),[(fg,eid) for fg,eid in direct.items() if fg in wanted and not out.get(fg,{}).get('espn')]):
+        if match:
+            fg,eid=match;out.setdefault(fg,{})['espn']=eid;out[fg]['photoSource']='ESPN individual profile · verified MLB identity and birth date'
+# Independent named profile evidence for the two known omissions. Keep the
+# explicit IDs only when the roster names and mapped MLB identities agree.
+for fg,eid,mid,name in [('29780',4872695,691788,'Joe Mack'),('25714',4976999,688760,'Blaine Crim')]:
+    if fg in wanted and mapping.get(fg)==mid and norm(name) in names[fg]:
+        rec=out.setdefault(fg,{})
+        if not rec.get('espn'):
+            rec.update(espn=eid,mlbam=mid,photoSource='Verified individual ESPN profile and MLB ID crosswalk')
+log(f'Expanded photo matches: {sum(bool(v.get("espn")) for v in out.values())}')
 # Avoid publishing a wrong headshot for the confirmed pilot.
 if out['26289'].get('espn')!=42507:raise RuntimeError('Henderson ESPN identity check failed')
 out={k:v for k,v in out.items() if k in wanted and v}
-data={'season':YEAR,'generatedAt':datetime.now(timezone.utc).isoformat(timespec='seconds'),'sources':['https://github.com/chadwickbureau/register','https://statsapi.mlb.com','https://www.espn.com/mlb/'],'players':out}
+data={'season':YEAR,'generatedAt':datetime.now(timezone.utc).isoformat(timespec='seconds'),'sources':['https://github.com/chadwickbureau/register','https://statsapi.mlb.com','https://www.espn.com/mlb/','https://razzball.com/mlbamids/','https://www.smartfantasybaseball.com/PLAYERIDMAPCSV'],'players':out}
 if {k:v for k,v in data.items() if k!='generatedAt'}=={k:v for k,v in old.items() if k!='generatedAt'}:
     log('Enrichment already current')
 else:
