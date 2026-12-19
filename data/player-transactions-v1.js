@@ -45,6 +45,9 @@ function tradeRows(records,src){
  });
  return out;
 }
+// A team bubble identifies the franchise making the selection, not the original pick owner.
+const draftTeamCodes={BAA:'Baltimore Orioles',BOA:'Boston Red Sox',CHA:'Chicago White Sox',CHN:'Chicago Cubs',CIN:'Cincinnati Reds',CLA:'Cleveland',CON:'Colorado Rockies',DEA:'Detroit Tigers',KCA:'Kansas City Royals',LAA:'Los Angeles Angels',LAN:'Los Angeles Dodgers',MNA:'Minnesota Twins',NYA:'New York Yankees',NYN:'New York Mets',OAA:'Oakland Athletics',PHN:'Philadelphia Phillies',PIN:'Pittsburgh Pirates',SDN:'San Diego Padres',SEA:'Seattle Mariners',SFN:'San Francisco Giants',SLN:'St. Louis Cardinals',TOA:'Toronto Blue Jays',WAN:'Washington Nationals',ATN:'Atlanta Braves',MON:'Montreal Expos',HON:'Houston Astros',FLO:'Florida Marlins',MIA:'Miami Marlins',MLN:'Milwaukee Braves',MLA:'Milwaukee Brewers',ARI:'Arizona Diamondbacks',TBA:'Tampa Bay',TEA:'Texas Rangers'};
+function draftTeam(tag){return draftTeamCodes[clean(tag).toUpperCase()]||clean(tag);}
 function draftRows(html,src){
  const doc=new DOMParser().parseFromString(html,'text/html'),tables=[...doc.querySelectorAll('table')],out=[];
  let valid=0,unmatched=0;
@@ -61,7 +64,7 @@ function draftRows(html,src){
     if(!raw||/^(skip|pass|forfeit|none|n\/a|—|-+)$/i.test(raw))continue;
     const tag=raw.match(/^\(([^)]+)\)\s*/);if(tag)raw=raw.slice(tag[0].length);
     const key=parseName(raw);if(!key){unmatched++;continue;}
-    out.push({key,year:src.year,type:src.type,team,round:+rm[1],detail:tag?'Traded-from pick: '+tag[1]:'',source:src.path,sourceLabel:src.year+' '+src.type.toLowerCase(),order:0});
+    out.push({key,year:src.year,type:src.type,team:tag?draftTeam(tag[1]):team,round:+rm[1],detail:tag?'Original draft slot: '+team:'',source:src.path,sourceLabel:src.year+' '+src.type.toLowerCase(),order:0});
    }
   }
  }
