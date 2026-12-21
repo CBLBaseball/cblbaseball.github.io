@@ -1,7 +1,7 @@
 [
   {
     "leftDate": "12/17/2026",
-    "rightDate": "",
+    "rightDate": "12/21/2026",
     "phase": "",
     "teams": [
       {
@@ -17,6 +17,18 @@
         "items": [
           "Rafael Devers",
           "Walker Buehler"
+        ]
+      },
+      {
+        "name": "Orioles",
+        "items": [
+          "NYA DP (3rd)"
+        ]
+      },
+      {
+        "name": "Yankees",
+        "items": [
+          "JJ Bleday"
         ]
       }
     ]
