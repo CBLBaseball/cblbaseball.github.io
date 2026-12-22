@@ -2739,5 +2739,584 @@
     "29788": true,
     "29844": true,
     "33225": true
+  },
+  "provisionalRanges": {
+    "15271": {
+      "C": 3
+    },
+    "16153": {
+      "LF": 3,
+      "RF": 3
+    },
+    "16930": {
+      "C": 3
+    },
+    "16939": {
+      "LF": 3,
+      "RF": 3
+    },
+    "16947": {
+      "LF": 2,
+      "CF": 2,
+      "RF": 2
+    },
+    "17273": {
+      "2B": 3,
+      "SS": 3
+    },
+    "18819": {
+      "3B": 3
+    },
+    "18848": {
+      "C": 4
+    },
+    "19339": {
+      "2B": 2
+    },
+    "19346": {
+      "LF": 2,
+      "CF": 2,
+      "RF": 2
+    },
+    "19363": {
+      "LF": 4,
+      "RF": 4
+    },
+    "19562": {
+      "2B": 3,
+      "SS": 3
+    },
+    "19566": {
+      "1B": 3
+    },
+    "20391": {
+      "1B": 3
+    },
+    "21524": {
+      "C": 4
+    },
+    "21707": {
+      "3B": 3
+    },
+    "21865": {
+      "C": 3
+    },
+    "22505": {
+      "2B": 4,
+      "3B": 4
+    },
+    "22515": {
+      "LF": 4,
+      "RF": 4
+    },
+    "22563": {
+      "1B": 3,
+      "2B": 2,
+      "SS": 2
+    },
+    "23359": {
+      "LF": 4
+    },
+    "23372": {
+      "C": 3
+    },
+    "23695": {
+      "LF": 3,
+      "CF": 3
+    },
+    "23968": {
+      "LF": 2,
+      "CF": 1
+    },
+    "24597": {
+      "2B": 4
+    },
+    "25479": {
+      "CF": 1
+    },
+    "25705": {
+      "LF": 4,
+      "RF": 4
+    },
+    "25817": {
+      "2B": 4,
+      "3B": 3
+    },
+    "26693": {
+      "2B": 4
+    },
+    "27478": {
+      "C": 1
+    },
+    "27573": {
+      "3B": 4
+    },
+    "27789": {
+      "1B": 4,
+      "3B": 3
+    },
+    "28820": {
+      "C": 4
+    },
+    "29668": {
+      "2B": 3
+    },
+    "29788": {
+      "1B": 4,
+      "3B": 3
+    },
+    "29844": {
+      "C": 4,
+      "1B": 4
+    },
+    "33225": {
+      "1B": 4,
+      "3B": 4
+    }
+  },
+  "provisionalRangeAudit": {
+    "date": "2026-12-22",
+    "sourceCommit": "ed3cb4c13219bce8fa43416b0b2e912841887dd7",
+    "method": "Use a provisional positional range only when every team-specific preview record has the identical published numeric range at that position and at least two team cards exist. A blank combined preview does not establish a combined-card rating; omitted or differing team-card positions remain pending. Verified combined ranges and eligibility are unchanged.",
+    "reviewed": 40,
+    "fullAgreement": 11,
+    "partialAgreement": 26,
+    "noAgreement": 3,
+    "players": {
+      "2967": {
+        "name": "Tommy Pham",
+        "status": "pending",
+        "teamCardKeys": [
+          "P0127",
+          "P1228"
+        ],
+        "unresolvedPositions": [
+          "LF"
+        ]
+      },
+      "15271": {
+        "name": "Austin Wynns",
+        "status": "full agreement",
+        "teamCardKeys": [
+          "P0701",
+          "P0868"
+        ],
+        "unresolvedPositions": []
+      },
+      "16153": {
+        "name": "Austin Slater",
+        "status": "full agreement",
+        "teamCardKeys": [
+          "P0646",
+          "P1234"
+        ],
+        "unresolvedPositions": []
+      },
+      "16930": {
+        "name": "Jonah Heim",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0528",
+          "P0852"
+        ],
+        "unresolvedPositions": [
+          "1B",
+          "3B"
+        ]
+      },
+      "16939": {
+        "name": "Lane Thomas",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0332",
+          "P0864"
+        ],
+        "unresolvedPositions": [
+          "CF"
+        ]
+      },
+      "16947": {
+        "name": "Derek Hill",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0116",
+          "P1279"
+        ],
+        "unresolvedPositions": [
+          "1B"
+        ]
+      },
+      "17273": {
+        "name": "Jorge Mateo",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0640",
+          "P0858"
+        ],
+        "unresolvedPositions": [
+          "3B",
+          "LF"
+        ]
+      },
+      "18819": {
+        "name": "Andy Ibanez",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0530",
+          "P1221"
+        ],
+        "unresolvedPositions": [
+          "1B",
+          "2B",
+          "LF"
+        ]
+      },
+      "18848": {
+        "name": "Yohel Pozo",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0021",
+          "P1377"
+        ],
+        "unresolvedPositions": [
+          "1B"
+        ]
+      },
+      "19339": {
+        "name": "Nicky Lopez",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0694",
+          "P0917"
+        ],
+        "unresolvedPositions": [
+          "3B",
+          "SS",
+          "LF"
+        ]
+      },
+      "19346": {
+        "name": "Eli White",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0076",
+          "P0866"
+        ],
+        "unresolvedPositions": [
+          "2B"
+        ]
+      },
+      "19363": {
+        "name": "Austin Hays",
+        "status": "full agreement",
+        "teamCardKeys": [
+          "P0115",
+          "P1423"
+        ],
+        "unresolvedPositions": []
+      },
+      "19562": {
+        "name": "Zack Short",
+        "status": "full agreement",
+        "teamCardKeys": [
+          "P0226",
+          "P1233"
+        ],
+        "unresolvedPositions": []
+      },
+      "19566": {
+        "name": "Nathaniel Lowe",
+        "status": "full agreement",
+        "teamCardKeys": [
+          "P0175",
+          "P0976"
+        ],
+        "unresolvedPositions": []
+      },
+      "19913": {
+        "name": "Jesus Sanchez",
+        "status": "pending",
+        "teamCardKeys": [
+          "P0748",
+          "P0806"
+        ],
+        "unresolvedPositions": [
+          "LF",
+          "RF"
+        ]
+      },
+      "20391": {
+        "name": "Luis Garcia Jr.",
+        "status": "full agreement",
+        "teamCardKeys": [
+          "P0481",
+          "P1532"
+        ],
+        "unresolvedPositions": []
+      },
+      "20626": {
+        "name": "Logan Porter",
+        "status": "pending",
+        "teamCardKeys": [
+          "P0387",
+          "P1488"
+        ],
+        "unresolvedPositions": [
+          "C"
+        ]
+      },
+      "21524": {
+        "name": "Joey Bart",
+        "status": "full agreement",
+        "teamCardKeys": [
+          "P0110",
+          "P0847"
+        ],
+        "unresolvedPositions": []
+      },
+      "21707": {
+        "name": "Oswaldo Cabrera",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0477",
+          "P0968"
+        ],
+        "unresolvedPositions": [
+          "2B",
+          "SS",
+          "LF"
+        ]
+      },
+      "21865": {
+        "name": "Bo Naylor",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0178",
+          "P1174"
+        ],
+        "unresolvedPositions": [
+          "1B"
+        ]
+      },
+      "22505": {
+        "name": "Buddy Kennedy",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0591",
+          "P1480"
+        ],
+        "unresolvedPositions": [
+          "1B"
+        ]
+      },
+      "22515": {
+        "name": "Heliot Ramos",
+        "status": "full agreement",
+        "teamCardKeys": [
+          "P0488",
+          "P1489"
+        ],
+        "unresolvedPositions": []
+      },
+      "22563": {
+        "name": "Gabriel Arias",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0162",
+          "P0905"
+        ],
+        "unresolvedPositions": [
+          "3B"
+        ]
+      },
+      "23359": {
+        "name": "Nelson Velazquez",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0283",
+          "P1383"
+        ],
+        "unresolvedPositions": [
+          "RF"
+        ]
+      },
+      "23372": {
+        "name": "Hunter Feduccia",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0635",
+          "P1073"
+        ],
+        "unresolvedPositions": [
+          "1B"
+        ]
+      },
+      "23695": {
+        "name": "Everson Pereira",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0124",
+          "P1376"
+        ],
+        "unresolvedPositions": [
+          "RF"
+        ]
+      },
+      "23968": {
+        "name": "Jorge Barrosa",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0262",
+          "P0791"
+        ],
+        "unresolvedPositions": [
+          "RF"
+        ]
+      },
+      "24597": {
+        "name": "Jonathan Ornelas",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0537",
+          "P1175"
+        ],
+        "unresolvedPositions": [
+          "SS",
+          "LF"
+        ]
+      },
+      "25479": {
+        "name": "Brenton Doyle",
+        "status": "full agreement",
+        "teamCardKeys": [
+          "P0112",
+          "P1020"
+        ],
+        "unresolvedPositions": []
+      },
+      "25705": {
+        "name": "Dustin Harris",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0268",
+          "P1422"
+        ],
+        "unresolvedPositions": [
+          "CF"
+        ]
+      },
+      "25817": {
+        "name": "Braden Shewmake",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0277",
+          "P1181"
+        ],
+        "unresolvedPositions": [
+          "SS"
+        ]
+      },
+      "26693": {
+        "name": "Juan Brito",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0165",
+          "P0967"
+        ],
+        "unresolvedPositions": [
+          "3B",
+          "SS",
+          "RF"
+        ]
+      },
+      "27478": {
+        "name": "Patrick Bailey",
+        "status": "full agreement",
+        "teamCardKeys": [
+          "P0163",
+          "P1463"
+        ],
+        "unresolvedPositions": []
+      },
+      "27573": {
+        "name": "Gage Workman",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0231",
+          "P1437"
+        ],
+        "unresolvedPositions": [
+          "2B",
+          "LF"
+        ]
+      },
+      "27789": {
+        "name": "Shay Whitcomb",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0286",
+          "P1493"
+        ],
+        "unresolvedPositions": [
+          "2B",
+          "SS",
+          "LF"
+        ]
+      },
+      "28820": {
+        "name": "Moises Ballesteros",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0370",
+          "P0906"
+        ],
+        "unresolvedPositions": [
+          "1B"
+        ]
+      },
+      "29668": {
+        "name": "Marcelo Mayer",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0068",
+          "P1485"
+        ],
+        "unresolvedPositions": [
+          "3B",
+          "SS"
+        ]
+      },
+      "29788": {
+        "name": "Brett Harris",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0065",
+          "P1478"
+        ],
+        "unresolvedPositions": [
+          "2B"
+        ]
+      },
+      "29844": {
+        "name": "Liam Hicks",
+        "status": "full agreement",
+        "teamCardKeys": [
+          "P0638",
+          "P1125"
+        ],
+        "unresolvedPositions": []
+      },
+      "33225": {
+        "name": "Jacob Gonzalez",
+        "status": "partial agreement",
+        "teamCardKeys": [
+          "P0113",
+          "P1328"
+        ],
+        "unresolvedPositions": [
+          "SS"
+        ]
+      }
+    }
   }
 }
