@@ -1,5 +1,24 @@
 [
   {
+    "leftDate": "12/26/2026",
+    "rightDate": "",
+    "phase": "",
+    "teams": [
+      {
+        "name": "Athletics",
+        "items": [
+          "Jack Perkins"
+        ]
+      },
+      {
+        "name": "Guardians",
+        "items": [
+          "OAA DP (7th)"
+        ]
+      }
+    ]
+  },
+  {
     "leftDate": "12/17/2026",
     "rightDate": "12/21/2026",
     "phase": "",
