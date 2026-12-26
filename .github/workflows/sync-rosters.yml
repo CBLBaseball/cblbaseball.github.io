@@ -5,6 +5,7 @@ on:
     paths:
       - 'Excel Rosters/2027_CBL_Rosters.xlsx'
       - 'tools/build_rosters.py'
+      - 'tools/sort_players.py'
       - '.github/workflows/sync-rosters.yml'
   workflow_dispatch:
 permissions:
@@ -31,13 +32,14 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --hard origin/main
+            python3 tools/sort_players.py 'Excel Rosters/2027_CBL_Rosters.xlsx'
             python3 tools/build_rosters.py 'Excel Rosters/2027_CBL_Rosters.xlsx' data/rosters-2027.json
-            git add -- data/rosters-2027.json
+            git add -- 'Excel Rosters/2027_CBL_Rosters.xlsx' data/rosters-2027.json
             if git diff --cached --quiet; then
               echo 'Roster JSON already current.'
               exit 0
             fi
-            git commit -m 'Sync 2027 CBL roster JSON from Excel'
+            git commit -m 'Sort Players by team and H and sync 2027 CBL rosters'
             if git push origin HEAD:main; then exit 0; fi
             echo 'Concurrent repository change or push failure; retrying against latest main.'
             sleep 3
